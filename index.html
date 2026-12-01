@@ -283,7 +283,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <div id="toast" hidden></div>
 <script>
 'use strict';
-const APP_VERSION='v2026.11.30a';
+const APP_VERSION='v2026.12.01a';
 const K={settings:'toeicrd_settings',state:'toeicrd_state',history:'toeicrd_history',review:'toeicrd_review'};
 const DEF_SET={fs:'m',theme:'auto',showTimer:true,practiceTimer:false,practiceDict:true,autoExplain:true,split:0.5};
 const L4=['A','B','C','D'];
@@ -496,6 +496,50 @@ function practiceNos(scope){
   const t=scope.replace('p7','');return PARTS[7].sets.filter(s=>s.type===t).flatMap(s=>s.nos);
 }
 const SCOPE_TITLE={p5:'Part 5 練習',p6:'Part 6 練習',p7:'Part 7 練習',p7single:'Part 7 シングル',p7double:'Part 7 ダブル',p7triple:'Part 7 トリプル',review:'復習'};
+/* 練習のランダム出題: 単位は Part 5 は1問、Part 6・7 は1文書セット（set.id）。出題済みは state.seenSets、周回は state.practiceRounds */
+const SCOPES=[['p5','Part 5'],['p6','Part 6'],['p7','Part 7 すべて'],['p7single','Part 7 シングル'],['p7double','Part 7 ダブル'],['p7triple','Part 7 トリプル']];
+function scopeSetIds(scope){
+  if(scope==='p5')return PARTS[5].sets.map(s=>s.id);
+  if(scope==='p6')return PARTS[6].sets.map(s=>s.id);
+  if(scope==='p7')return PARTS[7].sets.map(s=>s.id);
+  const t=scope.replace('p7','');return PARTS[7].sets.filter(s=>s.type===t).map(s=>s.id);
+}
+function seenSets(){return Array.isArray(state.seenSets)?state.seenSets:[];}
+function scopeRound(scope){return ((state.practiceRounds||{})[scope])||1;}
+function curScope(){return SCOPE_TITLE[settings.practiceScope]&&settings.practiceScope!=='review'?settings.practiceScope:'p5';}
+function countOpts(scope){return scope==='p5'?[5,10,15,20,'all']:[1,2,3,5,'all'];}
+function scopeStatus(scope){
+  const ids=scopeSetIds(scope);const seen=new Set(seenSets());const left=ids.filter(id=>!seen.has(id));
+  return {total:ids.length,done:ids.length-left.length,left:left.length,leftQ:left.reduce((a,id)=>a+SETS[id].nos.length,0)};
+}
+function curCount(scope){
+  const c=settings.practiceCount;if(countOpts(scope).includes(c))return c;
+  if(scope==='p5')return 10;
+  const d=scope==='p6'?2:3;const L=scopeStatus(scope).left;
+  if(L>0&&L<d)return countOpts(scope).includes(L)?L:'all';
+  return d;
+}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function buildPracticeNos(scope,count){
+  const ids=scopeSetIds(scope);const seen=new Set(seenSets());
+  let pool=ids.filter(id=>!seen.has(id));
+  if(!pool.length){
+    /* 使い切ったら確認なしで次の周へ: この範囲の set.id だけを出題済みから外す */
+    state.seenSets=seenSets().filter(id=>!ids.includes(id));
+    state.practiceRounds=state.practiceRounds||{};state.practiceRounds[scope]=scopeRound(scope)+1;
+    pool=ids.slice();
+  }
+  shuffle(pool);
+  const n=count==='all'?pool.length:Math.min(+count||pool.length,pool.length);
+  return pool.slice(0,n).flatMap(id=>SETS[id].nos.slice());
+}
+function markSeen(S,no){
+  /* 練習で、そのセットの（今回の nos に入っている）問いがすべて答え合わせ済みになったら出題済みにする。復習では足さない */
+  if(!S||S.mode!=='practice'||S.scope==='review')return;
+  const set=Q[no].set;const mine=S.nos.filter(n=>Q[n].set===set);
+  if(!mine.every(n=>S.checked[n]))return;
+  const a=seenSets();if(!a.includes(set.id))a.push(set.id);state.seenSets=a;
+}
 function newPractice(scope,nos){
   state.practice={mode:'practice',id:uid(),scope:scope,title:SCOPE_TITLE[scope]||'練習',nos:nos,cur:0,answers:{},checked:{},unsure:{},tabs:{},timers:{},exp:{},startedAt:new Date().toISOString()};
   saveState();
@@ -610,7 +654,7 @@ function homeHTML(){
   h+=E?'<div class="btns"><button class="btn primary" data-act="resume-exam">再開する</button><button class="btn ghost" data-act="start-exam">最初から</button></div>':'<button class="btn primary" data-act="start-exam" style="width:100%">'+ic('play','sm')+'本番モードを始める</button>';
   h+='</div></div>';
   h+='<div class="card"><h2>'+ic('pen','sm')+'<span>Part 別に練習</span></h2><div class="sub">1問ごとに答え合わせと解説。</div>';
-  [[5,'p5'],[6,'p6'],[7,'p7']].forEach(([p,s])=>{const P_=PARTS[p];h+='<button class="listbtn" data-act="start-practice" data-scope="'+s+'"><span class="grow"><span class="t">'+esc(P_.name)+'</span><span class="sub">'+P_.count+'問 ・ 目安 '+P_.guideMinutes+'分</span></span><span class="chev">'+ic('right')+'</span></button>';});
+  [[5,'p5'],[6,'p6'],[7,'p7']].forEach(([p,s])=>{const P_=PARTS[p];h+='<button class="listbtn" data-act="open-practice" data-scope="'+s+'"><span class="grow"><span class="t">'+esc(P_.name)+'</span><span class="sub">'+P_.count+'問 ・ 目安 '+P_.guideMinutes+'分</span></span><span class="chev">'+ic('right')+'</span></button>';});
   h+='</div>';
   h+='<div class="card"><h2>'+ic('chart','sm')+'<span>直近の結果</span></h2>';
   const recent=history.slice(-3).reverse();
@@ -629,10 +673,15 @@ function histRow(r){
 function practiceHTML(){
   let h='';
   if(state.practice){const P=state.practice;h+='<div class="card"><h2>'+ic('play','sm')+'<span>続きから</span></h2><button class="listbtn" data-act="resume-practice"><span class="grow"><span class="t">'+esc(P.title)+'</span><span class="sub">答え合わせ済み '+Object.keys(P.checked).length+' / '+P.nos.length+'</span></span><span class="chev">'+ic('right')+'</span></button></div>';}
-  const item=(scope,t,sub)=>'<button class="listbtn" data-act="start-practice" data-scope="'+scope+'"><span class="grow"><span class="t">'+t+'</span><span class="sub">'+sub+'</span></span><span class="chev">'+ic('right')+'</span></button>';
-  h+='<div class="card"><h2>'+ic('pen','sm')+'<span>Part 5・6</span></h2>'+item('p5','Part 5 短文穴埋め','30問 (101–130)')+item('p6','Part 6 長文穴埋め','16問 (131–146)')+'</div>';
-  const cnt=t=>practiceNos('p7'+t).length;
-  h+='<div class="card"><h2>'+ic('book','sm')+'<span>Part 7 読解</span></h2>'+item('p7','Part 7 すべて','54問 (147–200)')+item('p7single','シングル','1文書 ・ '+cnt('single')+'問')+item('p7double','ダブル','2文書 ・ '+cnt('double')+'問')+item('p7triple','トリプル','3文書 ・ '+cnt('triple')+'問')+'</div>';
+  const sc=curScope();const st=scopeStatus(sc);const doc=sc!=='p5';const u=doc?'文書':'問';const rd=scopeRound(sc);
+  h+='<div class="card"><h2>'+ic('pen','sm')+'<span>範囲</span></h2><div class="filt">'+SCOPES.map(x=>'<button data-act="pscope" data-scope="'+x[0]+'" class="'+(x[0]===sc?'on':'')+'"'+(x[0]===sc?' aria-pressed="true"':' aria-pressed="false"')+'>'+esc(x[1])+'</button>').join('')+'</div>';
+  h+='<div class="sub"><span class="nw">出題済み '+st.done+' / '+st.total+u+'</span><span class="nw">（残り '+st.left+u+(doc?'・'+st.leftQ+'問':'')+'）</span>'+(rd>1?' ・ <span class="nw">'+rd+'周目</span>':'')+'</div>';
+  if(!st.left)h+='<div class="sub" style="margin-top:4px">'+jw('この範囲は全部やりました。始めると'+(rd+1)+'周目に入ります。')+'</div>';
+  h+='</div>';
+  const cc=curCount(sc);
+  h+='<div class="card"><h2>'+ic('doc','sm')+'<span>問題数</span></h2><div class="filt">'+countOpts(sc).map(n=>'<button data-act="pcount" data-n="'+n+'" class="'+(n===cc?'on':'')+'"'+(n===cc?' aria-pressed="true"':' aria-pressed="false"')+'>'+(n==='all'?'残り全部':n+u)+'</button>').join('')+'</div>';
+  h+='<button class="btn primary" style="width:100%;margin-top:6px" data-act="start-practice">'+ic('play','sm')+'練習を始める</button>';
+  h+='<button class="btn ghost" style="width:100%;margin-top:8px" data-act="reset-scope-seen"'+(st.done||rd>1?'':' disabled')+'>この範囲の出題済みをリセット</button></div>';
   h+='<div class="card"><div class="sub">'+jw('制限時間: '+(settings.practiceTimer?'ON（Part ごとの目安時間 ÷ 問題数）':'OFF')+' ・ タップ辞書: '+(settings.practiceDict?'ON':'OFF'))+'<br>'+jw('変更は右上の歯車から。')+'</div></div>';
   return h;
 }
@@ -724,7 +773,8 @@ function settingsHTML(){
   h+='<div class="set">'+tg('practiceTimer','練習の制限時間','Part ごとの目安時間 ÷ 問題数（<span class="nw">Part 5 約'+Math.round(perQSec(5))+'秒</span>・<span class="nw">Part 6 約'+Math.round(perQSec(6))+'秒</span>・<span class="nw">Part 7 約'+Math.round(perQSec(7))+'秒／問</span>）')+'</div>';
   h+='<div class="set">'+tg('practiceDict','練習中のタップ辞書',jw('本番モードでは解答を出すまで使えません'))+'</div>';
   h+='<div class="set">'+tg('autoExplain','練習で解説を自動で開く')+'</div>';
-  h+='</div><div class="card"><div class="set"><div class="lbl">学習記録のリセット</div><div class="sub" style="margin-bottom:10px">'+jw('進行中の解答・履歴・見直し・自信なしを消します（設定は残ります）。')+'</div><button class="btn danger" style="width:100%" data-act="reset">学習記録をリセット</button></div></div>';
+  h+='</div><div class="card"><div class="set"><div class="lbl">練習の出題済み</div><div class="sub" style="margin-bottom:10px">'+jw('すべての範囲を未出題に戻します（履歴・復習・進行中の練習は残ります）。')+'</div><button class="btn ghost" style="width:100%" data-act="reset-seen">練習の出題済みをリセット</button></div>';
+  h+='</div><div class="card"><div class="set"><div class="lbl">学習記録のリセット</div><div class="sub" style="margin-bottom:10px">'+jw('進行中の解答・履歴・見直し・自信なし・練習の出題済みを消します（設定は残ります）。')+'</div><button class="btn danger" style="width:100%" data-act="reset">学習記録をリセット</button></div></div>';
   h+='<div class="sub" style="text-align:center">'+APP_VERSION+' ・ 問題 '+esc(DATA.version)+' ・ 辞書 '+esc(GL.version)+'</div>';
   return h;
 }
@@ -863,7 +913,8 @@ async function startPractice(scope,nos){
   if(state.practice){const ok=await ask('新しい練習を始めますか？','新しく始める',false,['<span class="nw">途中の練習</span><span class="nw">（'+esc(state.practice.title)+'）は</span><span class="nw">終わります。</span>','<span class="nw">答え合わせ済みの問題は、</span><span class="nw">成績に残ります。</span>']);if(!ok)return;
     const P=state.practice;const done=P.nos.filter(n=>P.checked[n]);
     if(done.length){history.push({id:P.id,mode:'practice',title:P.title,date:new Date().toISOString(),nos:done,answers:pick(P.answers,done),flags:{},unsure:pick(P.unsure,done),durationMs:0});saveHistory();}}
-  newPractice(scope,nos||practiceNos(scope));stack=[{name:stack[0].name},{name:'practice'}];render();
+  if(!nos){const cnt=curCount(scope);settings.practiceScope=scope;settings.practiceCount=cnt;saveSettings();nos=buildPracticeNos(scope,cnt);}
+  newPractice(scope,nos);stack=[{name:stack[0].name},{name:'practice'}];render();
 }
 
 document.addEventListener('click',async e=>{
@@ -888,7 +939,16 @@ document.addEventListener('click',async e=>{
       startExam();break;
     case 'resume-exam':if(state.exam)go({name:'exam'});break;
     case 'resume-practice':if(state.practice)go({name:'practice'});break;
-    case 'start-practice':startPractice(a.dataset.scope);break;
+    case 'start-practice':startPractice(curScope());break;
+    case 'open-practice':{const sc=a.dataset.scope;if(settings.practiceScope!==sc){settings.practiceScope=sc;delete settings.practiceCount;saveSettings();}tab('practice-tab');break;}
+    case 'pscope':case 'pcount':{const y=$('#scr')?$('#scr').scrollTop:0;
+      if(act==='pscope'){if(settings.practiceScope!==a.dataset.scope){settings.practiceScope=a.dataset.scope;delete settings.practiceCount;}}
+      else settings.practiceCount=a.dataset.n==='all'?'all':+a.dataset.n;
+      saveSettings();render();const z=$('#scr');if(z)z.scrollTop=y;break;}
+    case 'reset-scope-seen':{const sc=curScope();const ok=await ask('この範囲の出題済みをリセットしますか？','リセットする',false,['<span class="nw">'+esc((SCOPES.find(x=>x[0]===sc)||[,''])[1])+' の問題が</span><span class="nw">また出るようになります。</span>','<span class="nw">履歴・復習・</span><span class="nw">進行中の本番は残ります。</span>']);if(!ok)return;
+      const ids=scopeSetIds(sc);state.seenSets=seenSets().filter(id=>!ids.includes(id));if(state.practiceRounds)delete state.practiceRounds[sc];saveState();toast('この範囲の出題済みをリセットしました');render();break;}
+    case 'reset-seen':{const ok=await ask('練習の出題済みをリセットしますか？','リセットする',false,['<span class="nw">すべての範囲が</span><span class="nw">未出題に戻ります。</span>','<span class="nw">履歴・復習・</span><span class="nw">進行中の本番と練習は残ります。</span>']);if(!ok)return;
+      state.seenSets=[];delete state.practiceRounds;saveState();toast('練習の出題済みをリセットしました');render();break;}
     case 'start-review':{const ns=reviewItems(a.dataset.f||'all');if(ns.length)startPractice('review',ns);break;}
     case 'rfilter':replace({name:'review',f:a.dataset.f});break;
     case 'open-result':go({name:'result',id:a.dataset.id});break;
@@ -906,7 +966,7 @@ document.addEventListener('click',async e=>{
       if(S.mode==='practice'&&S.checked[no])updReview(no,isRight(no,S.answers[no]),false,S.unsure[no]);
       saveState();render();break;}
     case 'check':{if(!S||S.mode!=='practice')return;const no=S.nos[S.cur];if(!S.answers[no])return;
-      S.checked[no]=true;updReview(no,isRight(no,S.answers[no]),false,S.unsure[no]);saveState();
+      S.checked[no]=true;updReview(no,isRight(no,S.answers[no]),false,S.unsure[no]);markSeen(S,no);saveState();
       v.focusEv=true;v.scrollExp=true;closeCard();render();break;}
     case 'show-exp':{if(!S)return;S.exp=S.exp||{};S.exp[S.nos[S.cur]]=true;saveState();render();break;}
     case 'prev':if(S)moveTo(S,S.cur-1,v);break;
