@@ -1,3187 +1,3195 @@
 {
  "version": "2026.11.29a",
- "title": "TOEIC リーディング 模試1（オリジナル問題）",
- "note": "この問題はすべてアプリ用に新しく作ったオリジナル問題です。公式問題集・過去問の問題文は含みません。",
- "test": {
-  "name": "本番モード",
-  "description": "本番と同じ100問75分",
-  "timeLimitMinutes": 75,
-  "questionCount": 100
- },
- "parts": [
+ "format": "exams",
+ "exams": [
   {
-   "part": 5,
-   "name": "Part 5 短文穴埋め",
-   "range": [
-    101,
-    130
-   ],
-   "count": 30,
-   "guideMinutes": 10,
-   "directions": "A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete the sentence.",
-   "sets": [
+   "id": "mock1",
+   "label": "第1回",
+   "version": "2026.11.29a",
+   "title": "TOEIC リーディング 模試1（オリジナル問題）",
+   "note": "この問題はすべてアプリ用に新しく作ったオリジナル問題です。公式問題集・過去問の問題文は含みません。",
+   "test": {
+    "name": "本番モード",
+    "description": "本番と同じ100問75分",
+    "timeLimitMinutes": 75,
+    "questionCount": 100
+   },
+   "parts": [
     {
-     "id": "p5-101",
-     "questions": [
-      {
-       "no": 101,
-       "stem": "The new employee handbook will be ------- to all staff members by Friday.",
-       "choices": [
-        "distributed",
-        "distribution",
-        "distributing",
-        "distributes"
-       ],
-       "explanation": "be動詞の後で「配られる」という受け身。過去分詞 distributed が入る。",
-       "category": "動詞の形（態）",
-       "whyWrong": {
-        "B": "名詞。will be distribution では「手引きが配布そのものだ」となり意味が通らない",
-        "C": "現在分詞。will be distributing は手引きが「配る」側になり、主語と合わない",
-        "D": "三人称単数の現在形。be の後に動詞の現在形は置けない"
-       },
-       "answer": "A"
-      }
-     ]
-    },
-    {
-     "id": "p5-102",
-     "questions": [
-      {
-       "no": 102,
-       "stem": "Ms. Tanaka asked ------- assistant to reserve a conference room for the visiting clients.",
-       "choices": [
-        "she",
-        "hers",
-        "herself",
-        "her"
-       ],
-       "explanation": "名詞 assistant の前に置けるのは所有格の her だけ（「彼女のアシスタント」）。",
-       "category": "代名詞",
-       "whyWrong": {
-        "A": "主格。名詞 assistant の前には置けない",
-        "B": "所有代名詞（彼女のもの）。後ろに名詞を続けられない",
-        "C": "再帰代名詞。名詞の前に置いて「～の」の意味にはならない"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-103",
-     "questions": [
-      {
-       "no": 103,
-       "stem": "Because of the heavy rain, the outdoor concert has been postponed ------- next Saturday.",
-       "choices": [
-        "until",
-        "since",
-        "during",
-        "among"
-       ],
-       "explanation": "postpone A until B で「Bまで延期する」。",
-       "category": "前置詞",
-       "whyWrong": {
-        "B": "since は過去の起点に使う。next Saturday（未来）とは合わない",
-        "C": "during は期間を表す名詞に使い、「延期先」は表せない",
-        "D": "among は3つ以上の「間で」。日付には使わない"
-       },
-       "answer": "A"
-      }
-     ]
-    },
-    {
-     "id": "p5-104",
-     "questions": [
-      {
-       "no": 104,
-       "stem": "The marketing team worked ------- to finish the proposal before the deadline.",
-       "choices": [
-        "diligent",
-        "diligently",
-        "diligence",
-        "more diligent"
-       ],
-       "explanation": "自動詞 worked を修飾するのは副詞 diligently（熱心に）。",
-       "category": "品詞",
-       "whyWrong": {
-        "A": "形容詞。動詞 worked は修飾できない",
-        "C": "名詞。worked の後に置くと目的語になってしまうが、work はここでは自動詞",
-        "D": "形容詞の比較級。動詞を修飾できず、比べる相手もない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-105",
-     "questions": [
-      {
-       "no": 105,
-       "stem": "By the time the shipment arrives, the warehouse staff ------- the storage area.",
-       "choices": [
-        "clear",
-        "will have cleared",
-        "have cleared",
-        "cleared"
-       ],
-       "explanation": "By the time + 現在形（未来の時点）までに完了している動作は未来完了 will have cleared。",
-       "category": "動詞の形（時制など）",
-       "whyWrong": {
-        "A": "現在形。未来のある時点までの完了を表せない",
-        "C": "現在完了。基準が今なので、未来の到着時点までの完了にならない",
-        "D": "過去形。到着は未来なので時制が合わない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-106",
-     "questions": [
-      {
-       "no": 106,
-       "stem": "Applicants must submit a copy of their certificate ------- with the application form.",
-       "choices": [
-        "along",
-        "besides",
-        "apart",
-        "except"
-       ],
-       "explanation": "along with ～ で「～と一緒に」。",
-       "category": "語法・熟語",
-       "whyWrong": {
-        "B": "besides は「～に加えて」。後ろに with をとらない",
-        "C": "apart は apart from（～を除いて）の形で使い、with とは組まない",
-        "D": "except は「～を除いて」。with と組むと意味が通らない"
-       },
-       "answer": "A"
-      }
-     ]
-    },
-    {
-     "id": "p5-107",
-     "questions": [
-      {
-       "no": 107,
-       "stem": "The hotel offers a free shuttle service ------- guests who stay three nights or more.",
-       "choices": [
-        "for",
-        "at",
-        "on",
-        "by"
-       ],
-       "explanation": "「～のための（～向けの）サービス」は for。",
-       "category": "前置詞",
-       "whyWrong": {
-        "B": "at は場所・時点。「客向けの」は表せない",
-        "C": "on は接触・日付など。対象者を表さない",
-        "D": "by は「～によって」。客が提供する意味になってしまう"
-       },
-       "answer": "A"
-      }
-     ]
-    },
-    {
-     "id": "p5-108",
-     "questions": [
-      {
-       "no": 108,
-       "stem": "The quarterly report shows a ------- increase in online sales.",
-       "choices": [
-        "signify",
-        "significant",
-        "significantly",
-        "significance"
-       ],
-       "explanation": "冠詞 a と名詞 increase の間なので形容詞 significant（大幅な）。",
-       "category": "品詞",
-       "whyWrong": {
-        "A": "動詞。名詞の前に置いて修飾できない",
-        "C": "副詞。名詞 increase は修飾できない",
-        "D": "名詞。a significance increase という形にはならない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-109",
-     "questions": [
-      {
-       "no": 109,
-       "stem": "------- the train was delayed, Mr. Lee arrived at the meeting on time.",
-       "choices": [
-        "Despite",
-        "Although",
-        "However",
-        "Because"
-       ],
-       "explanation": "後ろが「主語＋動詞」で、内容が逆接なので接続詞 Although。",
-       "category": "接続詞",
-       "whyWrong": {
-        "A": "前置詞。後ろに「主語＋動詞」の節を置けない",
-        "C": "副詞。2つの節をつなげない（However, ... の形で使う）",
-        "D": "接続詞だが理由を表す。「遅れたので時間どおり着いた」は意味が通らない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-110",
-     "questions": [
-      {
-       "no": 110,
-       "stem": "Please contact the front desk ------- you need extra towels.",
-       "choices": [
-        "unless",
-        "whether",
-        "so",
-        "if"
-       ],
-       "explanation": "「必要なら連絡してください」という条件なので if。",
-       "category": "接続詞",
-       "whyWrong": {
-        "A": "unless は「～でない限り」。必要でないなら連絡、と意味が逆になる",
-        "B": "whether は「～かどうか」。この位置で条件を表さない",
-        "C": "so は「だから」。理由と結果の順が合わない"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-111",
-     "questions": [
-      {
-       "no": 111,
-       "stem": "The architect ------- designed the new library also worked on the city museum.",
-       "choices": [
-        "which",
-        "whose",
-        "whom",
-        "who"
-       ],
-       "explanation": "先行詞が人（The architect）で、後ろに動詞 designed が続くので主格の関係代名詞 who。",
-       "category": "関係詞",
-       "whyWrong": {
-        "A": "which は物に使う。先行詞は人",
-        "B": "whose の後には名詞が必要（whose design など）",
-        "C": "whom は目的格。後ろに主語が欠けた節（動詞から始まる）には使えない"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-112",
-     "questions": [
-      {
-       "no": 112,
-       "stem": "All visitors are required to ------- a badge while in the factory.",
-       "choices": [
-        "dress",
-        "put",
-        "apply",
-        "wear"
-       ],
-       "explanation": "バッジを「身につけている」は wear。",
-       "category": "語彙",
-       "whyWrong": {
-        "A": "dress は「（人に）服を着せる」。物を目的語にとって「身につける」にはならない",
-        "B": "put は put on（身につける）の形が必要で、put a badge だけでは意味が足りない",
-        "C": "apply は「申し込む・塗る」。バッジを身につける意味はない"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-113",
-     "questions": [
-      {
-       "no": 113,
-       "stem": "The board will make a final ------- on the merger next month.",
-       "choices": [
-        "decide",
-        "decisive",
-        "decision",
-        "decided"
-       ],
-       "explanation": "形容詞 final の後で make の目的語になる名詞 decision。",
-       "category": "品詞",
-       "whyWrong": {
-        "A": "動詞。形容詞 final の後に置けない",
-        "B": "形容詞。final の後に名詞が必要",
-        "D": "過去形・過去分詞。名詞の位置に置けない"
-       },
-       "answer": "C"
-      }
-     ]
-    },
-    {
-     "id": "p5-114",
-     "questions": [
-      {
-       "no": 114,
-       "stem": "Mr. Ito has been working at the Osaka branch ------- 2019.",
-       "choices": [
-        "for",
-        "from",
-        "in",
-        "since"
-       ],
-       "explanation": "現在完了進行形と一緒に、起点の年を表すのは since。",
-       "category": "前置詞",
-       "whyWrong": {
-        "A": "for は期間（for five years）に使う。年号の前には置かない",
-        "B": "from は from A to B の形が基本で、現在完了と起点を表すのは since",
-        "C": "in 2019 は過去の一点。現在完了進行形とは合わない"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-115",
-     "questions": [
-      {
-       "no": 115,
-       "stem": "Neither the manager ------- her assistant was available to answer the question.",
-       "choices": [
-        "or",
-        "nor",
-        "and",
-        "but"
-       ],
-       "explanation": "neither A nor B で「AもBも～ない」。",
-       "category": "接続詞",
-       "whyWrong": {
-        "A": "or は either A or B と組む",
-        "C": "and は both A and B と組む",
-        "D": "but は not A but B と組む。neither とは組まない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-116",
-     "questions": [
-      {
-       "no": 116,
-       "stem": "The seminar was so popular that the organizers decided to ------- it for another week.",
-       "choices": [
-        "exceed",
-        "expire",
-        "extend",
-        "explain"
-       ],
-       "explanation": "期間を「延長する」は extend。",
-       "category": "語彙",
-       "whyWrong": {
-        "A": "exceed は「超える」。for another week と合わない",
-        "B": "expire は「期限が切れる」自動詞で、目的語 it をとれない",
-        "D": "explain は「説明する」。人気だから1週間説明する、は意味が通らない"
-       },
-       "answer": "C"
-      }
-     ]
-    },
-    {
-     "id": "p5-117",
-     "questions": [
-      {
-       "no": 117,
-       "stem": "Customers who ------- their membership before December 31 will receive a 10% discount.",
-       "choices": [
-        "renew",
-        "renews",
-        "renewing",
-        "to renew"
-       ],
-       "explanation": "関係代名詞 who の先行詞は複数の Customers なので、動詞は renew。",
-       "category": "動詞の形（時制など）",
-       "whyWrong": {
-        "B": "三人称単数形。先行詞 Customers は複数",
-        "C": "-ing 形だけでは who 節の動詞にならない",
-        "D": "不定詞だけでは who 節の動詞にならない"
-       },
-       "answer": "A"
-      }
-     ]
-    },
-    {
-     "id": "p5-118",
-     "questions": [
-      {
-       "no": 118,
-       "stem": "The new software is ------- easier to use than the previous version.",
-       "choices": [
-        "very",
-        "many",
-        "most",
-        "much"
-       ],
-       "explanation": "比較級 easier を強めるのは much。",
-       "category": "比較",
-       "whyWrong": {
-        "A": "very は原級を強める。比較級は修飾しない",
-        "B": "many は数えられる名詞に使う。比較級の形容詞を強めない",
-        "C": "most は最上級を作る語。easier の前には置けない"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-119",
-     "questions": [
-      {
-       "no": 119,
-       "stem": "Ms. Garcia was ------- the most qualified candidate for the position.",
-       "choices": [
-        "clear",
-        "clearly",
-        "clearing",
-        "clearer"
-       ],
-       "explanation": "名詞句 the most qualified candidate を前から強める副詞 clearly（明らかに）。",
-       "category": "品詞",
-       "whyWrong": {
-        "A": "形容詞。the の前に置いて名詞句を修飾できない",
-        "C": "-ing 形。was clearing（片付けていた）だと後ろの名詞句とつながらない",
-        "D": "比較級の形容詞。the の前に置けない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-120",
-     "questions": [
-      {
-       "no": 120,
-       "stem": "The factory tour must be booked at least two weeks in -------.",
-       "choices": [
-        "front",
-        "ahead",
-        "before",
-        "advance"
-       ],
-       "explanation": "in advance で「前もって」。",
-       "category": "語法・熟語",
-       "whyWrong": {
-        "A": "in front は「前方に」（場所）。時間には使わない",
-        "B": "ahead は in をとらない（ahead of time）",
-        "C": "before は in の後に置けない（two weeks before の形）"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-121",
-     "questions": [
-      {
-       "no": 121,
-       "stem": "Mr. Kim requested that the report ------- to him by noon.",
-       "choices": [
-        "send",
-        "be sent",
-        "is sent",
-        "sending"
-       ],
-       "explanation": "request that ～ の節では動詞の原形を使う。報告書は「送られる」側なので be sent。",
-       "category": "動詞の形（時制など）",
-       "whyWrong": {
-        "A": "原形だが能動。報告書が「送る」ことになり意味が逆",
-        "C": "直説法の現在形。request that の節は原形（仮定法現在）を使う",
-        "D": "-ing 形だけでは節の動詞にならない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-122",
-     "questions": [
-      {
-       "no": 122,
-       "stem": "The museum is closed to the public ------- renovation work is completed.",
-       "choices": [
-        "during",
-        "by",
-        "until",
-        "within"
-       ],
-       "explanation": "後ろが「主語＋動詞」なので接続詞が必要。「完了するまで」の until。",
-       "category": "接続詞",
-       "whyWrong": {
-        "A": "前置詞。後ろに節を置けない",
-        "B": "前置詞。接続詞として使うなら by the time が必要",
-        "D": "前置詞。後ろに節を置けない"
-       },
-       "answer": "C"
-      }
-     ]
-    },
-    {
-     "id": "p5-123",
-     "questions": [
-      {
-       "no": 123,
-       "stem": "Each department is responsible for managing ------- own budget.",
-       "choices": [
-        "its",
-        "it",
-        "it's",
-        "itself"
-       ],
-       "explanation": "own の前には所有格が入る。department を受ける所有格は its。",
-       "category": "代名詞",
-       "whyWrong": {
-        "B": "主格・目的格。own の前には所有格が必要",
-        "C": "it is の短縮形。所有格ではない",
-        "D": "再帰代名詞。own の前に置けない"
-       },
-       "answer": "A"
-      }
-     ]
-    },
-    {
-     "id": "p5-124",
-     "questions": [
-      {
-       "no": 124,
-       "stem": "Our sales representatives are available to assist you ------- business hours.",
-       "choices": [
-        "while",
-        "when",
-        "during",
-        "as"
-       ],
-       "explanation": "後ろが名詞 business hours なので前置詞 during。",
-       "category": "前置詞",
-       "whyWrong": {
-        "A": "接続詞。後ろに節（主語＋動詞）が必要",
-        "B": "接続詞。名詞だけを後ろに置けない",
-        "D": "接続詞・前置詞の as は「～として」で、時間帯は表せない"
-       },
-       "answer": "C"
-      }
-     ]
-    },
-    {
-     "id": "p5-125",
-     "questions": [
-      {
-       "no": 125,
-       "stem": "The proposal was rejected because the estimated costs were ------- high.",
-       "choices": [
-        "exceed",
-        "excessive",
-        "excess",
-        "excessively"
-       ],
-       "explanation": "形容詞 high を修飾するのは副詞 excessively（過度に）。",
-       "category": "品詞",
-       "whyWrong": {
-        "A": "動詞。形容詞の前に置けない",
-        "B": "形容詞。形容詞 high を修飾できない",
-        "C": "名詞・形容詞。形容詞 high を修飾できない"
-       },
-       "answer": "D"
-      }
-     ]
-    },
-    {
-     "id": "p5-126",
-     "questions": [
-      {
-       "no": 126,
-       "stem": "Ms. Wong will ------- the training session in place of Mr. Hara, who is on a business trip.",
-       "choices": [
-        "consist",
-        "conduct",
-        "contain",
-        "confirm"
-       ],
-       "explanation": "研修を「行う・進行する」は conduct。出張中の原さんの代わりに行う。",
-       "category": "語彙",
-       "whyWrong": {
-        "A": "consist は of を伴う自動詞で、目的語をとれない",
-        "C": "contain は「含む」。人が研修を含む、は意味が通らない",
-        "D": "confirm は「確認する」。in place of（代わりに）と組むと、原さんの役目を果たす意味にならない"
-       },
-       "answer": "B"
-      }
-     ]
-    },
-    {
-     "id": "p5-127",
-     "questions": [
-      {
-       "no": 127,
-       "stem": "The company has introduced a flexible work schedule ------- employees can balance work and family life.",
-       "choices": [
-        "so that",
-        "in order to",
-        "because of",
-        "even if"
-       ],
-       "explanation": "後ろが「主語＋can＋動詞」で目的を表すので so that。",
-       "category": "接続詞",
-       "whyWrong": {
-        "B": "in order to の後は動詞の原形。主語のある節は置けない",
-        "C": "前置詞句。後ろに節を置けない",
-        "D": "「たとえ～でも」。制度を入れた目的にならない"
-       },
-       "answer": "A"
-      }
-     ]
-    },
-    {
-     "id": "p5-128",
-     "questions": [
-      {
-       "no": 128,
-       "stem": "If the delivery had arrived on time, we ------- the event as planned.",
-       "choices": [
-        "would hold",
-        "will hold",
-        "would have held",
-        "had held"
-       ],
-       "explanation": "If節が過去完了（仮定法過去完了）なので、主節は would have＋過去分詞。",
-       "category": "動詞の形（時制など）",
-       "whyWrong": {
-        "A": "仮定法過去の形。過去の事実に反する仮定には would have が必要",
-        "B": "直説法の未来。仮定法の主節にならない",
-        "D": "過去完了。主節には would などの助動詞が必要"
-       },
-       "answer": "C"
-      }
-     ]
-    },
-    {
-     "id": "p5-129",
-     "questions": [
-      {
-       "no": 129,
-       "stem": "The survey results were ------- than the research team had expected.",
-       "choices": [
-        "positive",
-        "most positive",
-        "more positive",
-        "positively"
-       ],
-       "explanation": "than があるので比較級 more positive。",
-       "category": "比較",
-       "whyWrong": {
-        "A": "原級。than と組めない",
-        "B": "最上級。than と組めない",
-        "D": "副詞。be動詞の補語にならない"
-       },
-       "answer": "C"
-      }
-     ]
-    },
-    {
-     "id": "p5-130",
-     "questions": [
-      {
-       "no": 130,
-       "stem": "------- interested in volunteering at the festival should register online by May 5.",
-       "choices": [
-        "Whoever",
-        "Each",
-        "Anyone",
-        "Other"
-       ],
-       "explanation": "Anyone (who is) interested in ～ で「～に関心がある人は誰でも」。",
-       "category": "代名詞",
-       "whyWrong": {
-        "A": "Whoever の後には動詞が必要（Whoever is interested）",
-        "B": "Each は of 句か名詞を伴う。Each interested だけでは主語にならない",
-        "D": "Other は単独で主語にならない（Others なら可能だが意味が合わない）"
-       },
-       "answer": "C"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "part": 6,
-   "name": "Part 6 長文穴埋め",
-   "range": [
-    131,
-    146
-   ],
-   "count": 16,
-   "guideMinutes": 8,
-   "directions": "Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the text. Select the best answer to complete the text.",
-   "sets": [
-    {
-     "id": "p6-1",
-     "directions": "Questions 131-134 refer to the following e-mail.",
-     "passages": [
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "All Staff",
-        "From": "Facilities Department",
-        "Date": "May 27",
-        "Subject": "North parking lot repairs"
-       },
-       "text": "Dear Staff,\n\nPlease be aware that the north parking lot will be closed from June 3 to June 7 while the surface is repaved. During this period, employees {{q:131}} in the south lot or at the Riverside Garage on Cole Street. {{q:132}} Employees who use the garage should keep their receipts, as parking fees will be {{q:133}} by the company.\n\nWe apologize for any inconvenience and appreciate your {{q:134}}.\n\nFacilities Department"
-      }
+     "part": 5,
+     "name": "Part 5 短文穴埋め",
+     "range": [
+      101,
+      130
      ],
-     "questions": [
+     "count": 30,
+     "guideMinutes": 10,
+     "directions": "A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete the sentence.",
+     "sets": [
       {
-       "no": 131,
-       "stem": "",
-       "choices": [
-        "may park",
-        "parked",
-        "to park",
-        "parking"
-       ],
-       "explanation": "空所は主語 employees の動詞。これからの工事期間の案内なので may park（駐車してよい）。",
-       "category": "文法",
-       "whyWrong": {
-        "B": "過去形。工事は6月3日からで、これからの期間の案内と合わない",
-        "C": "不定詞だけでは文の動詞にならない",
-        "D": "-ing 形だけでは文の動詞にならない"
-       },
-       "answer": "A",
-       "evidence": [
+       "id": "p5-101",
+       "questions": [
         {
-         "passage": 0,
-         "quote": "will be closed from June 3 to June 7"
-        },
-        {
-         "passage": 0,
-         "quote": "During this period, employees"
-        }
-       ]
-      },
-      {
-       "no": 132,
-       "stem": "",
-       "choices": [
-        "The repairs were completed ahead of schedule.",
-        "The garage is a five-minute walk from the main entrance.",
-        "Our new cafeteria will open next month.",
-        "Please submit your timesheet by Friday."
-       ],
-       "explanation": "直前で代わりの駐車場（Riverside Garage）を案内しているので、その場所の説明が自然。",
-       "category": "文挿入",
-       "whyWrong": {
-        "A": "工事はこれから行うので「完了した」は矛盾する",
-        "C": "駐車場の案内の途中で食堂の話は流れに合わない",
-        "D": "勤務表の提出は駐車場の話と関係がない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "at the Riverside Garage on Cole Street"
-        }
-       ]
-      },
-      {
-       "no": 133,
-       "stem": "",
-       "choices": [
-        "reimbursing",
-        "reimbursed",
-        "reimburse",
-        "reimbursement"
-       ],
-       "explanation": "will be の後で「（会社によって）払い戻される」という受け身。過去分詞 reimbursed。",
-       "category": "文法",
-       "whyWrong": {
-        "A": "will be reimbursing だと料金が「払い戻す」側になり、by the company と合わない",
-        "C": "原形。be の後に置けない",
-        "D": "名詞。will be reimbursement by the company は文にならない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "should keep their receipts"
-        },
-        {
-         "passage": 0,
-         "quote": "by the company"
-        }
-       ]
-      },
-      {
-       "no": 134,
-       "stem": "",
-       "choices": [
-        "cooperation",
-        "operation",
-        "corporation",
-        "cooperative"
-       ],
-       "explanation": "appreciate your cooperation で「ご協力に感謝します」。",
-       "category": "語彙",
-       "whyWrong": {
-        "B": "operation は「操作・運営」。お詫びの後のお礼にならない",
-        "C": "corporation は「会社」。your corporation に感謝、は文脈に合わない",
-        "D": "形容詞。所有格 your の後には名詞が必要"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "We apologize for any inconvenience"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p6-2",
-     "directions": "Questions 135-138 refer to the following notice.",
-     "passages": [
-      {
-       "kind": "notice",
-       "title": "Notice",
-       "text": "The Greenfield Public Library is pleased to announce {{q:135}} extended opening hours. Starting on April 1, the library will remain open until 9 P.M. on weekdays. {{q:136}}, the children's reading room will now open on Sunday mornings.\n\nThese changes are the result of a survey {{q:137}} last fall, in which many residents asked for more evening access. {{q:138}}"
-      }
-     ],
-     "questions": [
-      {
-       "no": 135,
-       "stem": "",
-       "choices": [
-        "their",
-        "its",
-        "his",
-        "it"
-       ],
-       "explanation": "主語 The Greenfield Public Library（単数の組織）を受ける所有格 its。",
-       "category": "文法",
-       "whyWrong": {
-        "A": "複数を受ける所有格。主語の図書館は単数",
-        "C": "人（男性）を受ける所有格。図書館には使わない",
-        "D": "主格・目的格。名詞の前に置いて「～の」の意味にならない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "The Greenfield Public Library is pleased to announce"
-        }
-       ]
-      },
-      {
-       "no": 136,
-       "stem": "",
-       "choices": [
-        "Instead",
-        "Otherwise",
-        "Nevertheless",
-        "In addition"
-       ],
-       "explanation": "平日の延長に続けて日曜朝の開館を加えているので、追加を表す In addition。",
-       "category": "語彙",
-       "whyWrong": {
-        "A": "Instead は「その代わりに」。平日の延長をやめるわけではない",
-        "B": "Otherwise は「そうでなければ」。条件の流れではない",
-        "C": "Nevertheless は「それでも」。逆接の流れではない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "the library will remain open until 9 P.M. on weekdays"
-        },
-        {
-         "passage": 0,
-         "quote": "the children's reading room will now open on Sunday mornings"
-        }
-       ]
-      },
-      {
-       "no": 137,
-       "stem": "",
-       "choices": [
-        "conducting",
-        "conducts",
-        "conducted",
-        "to conduct"
-       ],
-       "explanation": "a survey を後ろから修飾し「行われた調査」なので過去分詞 conducted。",
-       "category": "文法",
-       "whyWrong": {
-        "A": "現在分詞だと調査が「行う」側になる",
-        "B": "動詞の現在形。is the result of a survey の後にもう一つの動詞は置けない",
-        "D": "不定詞だと「これから行う調査」になり、last fall と合わない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "last fall, in which many residents asked for more evening access"
-        }
-       ]
-      },
-      {
-       "no": 138,
-       "stem": "",
-       "choices": [
-        "We thank everyone who shared their opinions.",
-        "The library will be closed permanently.",
-        "Overdue fines must be paid in cash.",
-        "However, the opening hours will remain the same."
-       ],
-       "explanation": "直前で住民の意見（調査）が変更につながったと述べているので、意見を寄せた人へのお礼が自然。",
-       "category": "文挿入",
-       "whyWrong": {
-        "B": "開館時間を延ばす知らせと矛盾する",
-        "C": "延滞料の話は調査結果の流れと関係がない",
-        "D": "開館時間を延ばすと言っているので矛盾する"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "many residents asked for more evening access"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p6-3",
-     "directions": "Questions 139-142 refer to the following advertisement.",
-     "passages": [
-      {
-       "kind": "advertisement",
-       "title": "Advertisement",
-       "text": "Looking for a reliable moving company? Hartley Movers has helped families and businesses relocate {{q:139}} for over 20 years. Our trained staff handle every item with care, and we provide packing materials at no extra charge. {{q:140}}\n\nTo receive a free estimate, simply fill out the form on our Web site. A member of our team will {{q:141}} you within one business day. Book before the end of March and receive 15 percent off your {{q:142}} move."
-      }
-     ],
-     "questions": [
-      {
-       "no": 139,
-       "stem": "",
-       "choices": [
-        "safe",
-        "safety",
-        "safely",
-        "safest"
-       ],
-       "explanation": "動詞 relocate を修飾する副詞 safely（安全に）。",
-       "category": "文法",
-       "whyWrong": {
-        "A": "形容詞。動詞 relocate を修飾できない",
-        "B": "名詞。relocate safety（安全を移転する）は意味が通らない",
-        "D": "最上級の形容詞。動詞を修飾できない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Our trained staff handle every item with care"
-        }
-       ]
-      },
-      {
-       "no": 140,
-       "stem": "",
-       "choices": [
-        "Unfortunately, we no longer accept new customers.",
-        "The concert tickets sold out within an hour.",
-        "Please return the defective item with its receipt.",
-        "We also offer short-term storage for items that cannot be moved right away."
-       ],
-       "explanation": "直前でサービス内容（梱包資材の無料提供）を説明しているので、also で別のサービスを足す文が合う。",
-       "category": "文挿入",
-       "whyWrong": {
-        "A": "直後で見積もりと割引を案内しているので矛盾する",
-        "B": "引っ越し会社の広告と関係がない",
-        "C": "返品の案内で、引っ越しの広告と合わない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "we provide packing materials at no extra charge"
-        }
-       ]
-      },
-      {
-       "no": 141,
-       "stem": "",
-       "choices": [
-        "contacts",
-        "contact",
-        "contacted",
-        "contacting"
-       ],
-       "explanation": "助動詞 will の後は動詞の原形 contact。",
-       "category": "文法",
-       "whyWrong": {
-        "A": "三人称単数形。will の後に置けない",
-        "C": "過去形・過去分詞。will の後に置けない",
-        "D": "-ing 形。will contacting という形はない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "A member of our team will"
-        }
-       ]
-      },
-      {
-       "no": 142,
-       "stem": "",
-       "choices": [
-        "entirety",
-        "entirely",
-        "entire",
-        "enter"
-       ],
-       "explanation": "所有格 your と名詞 move の間なので形容詞 entire（全体の）。",
-       "category": "語彙",
-       "whyWrong": {
-        "A": "名詞。名詞 move の前で修飾できない",
-        "B": "副詞。名詞 move を修飾できない",
-        "D": "動詞。your と move の間に置けない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "receive 15 percent off your"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p6-4",
-     "directions": "Questions 143-146 refer to the following e-mail.",
-     "passages": [
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "Raj Patel",
-        "From": "Laura Benson, Officeline Supplies",
-        "Date": "October 6",
-        "Subject": "Your order No. 4471"
-       },
-       "text": "Dear Mr. Patel,\n\nThank you for your order of 50 office chairs (Order No. 4471). Unfortunately, the model you selected is currently out of stock {{q:143}} unexpectedly high demand. We expect to receive new stock by October 20 and will ship your order {{q:144}} after it arrives. {{q:145}}\n\nIf you would prefer not to wait, you may cancel your order and receive a full refund. Please let us know your {{q:146}} by replying to this e-mail.\n\nSincerely,\nLaura Benson\nCustomer Service, Officeline Supplies"
-      }
-     ],
-     "questions": [
-      {
-       "no": 143,
-       "stem": "",
-       "choices": [
-        "because",
-        "since",
-        "due to",
-        "so that"
-       ],
-       "explanation": "後ろが名詞句 unexpectedly high demand なので、前置詞の働きをする due to。",
-       "category": "文法",
-       "whyWrong": {
-        "A": "接続詞。後ろに節が必要（because of なら可）",
-        "B": "接続詞の since は後ろに節が必要",
-        "D": "so that は目的を表す接続詞で、後ろに節が必要"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "unexpectedly high demand"
-        }
-       ]
-      },
-      {
-       "no": 144,
-       "stem": "",
-       "choices": [
-        "immediate",
-        "immediately",
-        "immediacy",
-        "more immediate"
-       ],
-       "explanation": "after it arrives を前から修飾する副詞 immediately（届いたらすぐに）。",
-       "category": "文法",
-       "whyWrong": {
-        "A": "形容詞。動詞句や after 節を修飾できない",
-        "C": "名詞。ship your order immediacy は文にならない",
-        "D": "形容詞の比較級。動詞句を修飾できない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "will ship your order"
-        }
-       ]
-      },
-      {
-       "no": 145,
-       "stem": "",
-       "choices": [
-        "Your chairs were delivered yesterday.",
-        "Our store has moved to a new location.",
-        "As an apology for the delay, we will cover the shipping costs.",
-        "We are hiring sales staff for the holiday season."
-       ],
-       "explanation": "在庫切れで発送が遅れる連絡なので、お詫びとして送料を負担する文が流れに合う。",
-       "category": "文挿入",
-       "whyWrong": {
-        "A": "まだ発送していないので矛盾する",
-        "B": "店の移転は注文の遅れの話と関係がない",
-        "D": "求人の話は顧客への遅延連絡に合わない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Unfortunately, the model you selected is currently out of stock"
-        }
-       ]
-      },
-      {
-       "no": 146,
-       "stem": "",
-       "choices": [
-        "preference",
-        "prefer",
-        "preferable",
-        "preferably"
-       ],
-       "explanation": "所有格 your の後なので名詞 preference（希望）。",
-       "category": "語彙",
-       "whyWrong": {
-        "B": "動詞。your の後に置けない",
-        "C": "形容詞。your の後に名詞が必要",
-        "D": "副詞。your の後に置けない"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "If you would prefer not to wait, you may cancel your order"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "part": 7,
-   "name": "Part 7 読解",
-   "range": [
-    147,
-    200
-   ],
-   "count": 54,
-   "guideMinutes": 57,
-   "directions": "In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question.",
-   "sets": [
-    {
-     "id": "p7-01",
-     "type": "single",
-     "directions": "Questions 147-148 refer to the following text-message chain.",
-     "passages": [
-      {
-       "kind": "text-chain",
-       "title": "Text-message chain",
-       "messages": [
-        [
-         "Kenji Mori",
-         "9:12 A.M.",
-         "Hi Amy, I'm stuck in traffic on Route 9. I don't think I'll make it to the 10:00 client meeting."
-        ],
-        [
-         "Amy Clarke",
-         "9:14 A.M.",
-         "No problem. Do you want me to start without you?"
-        ],
-        [
-         "Kenji Mori",
-         "9:15 A.M.",
-         "Yes, please. The slides are in the shared folder under \"Brightway Proposal.\""
-        ],
-        [
-         "Amy Clarke",
-         "9:17 A.M.",
-         "Got it. I'll print the handouts as well."
-        ],
-        [
-         "Kenji Mori",
-         "9:18 A.M.",
-         "Thanks. I should be there by 10:30 at the latest."
-        ]
-       ]
-      }
-     ],
-     "questions": [
-      {
-       "no": 147,
-       "stem": "Why did Mr. Mori write to Ms. Clarke?",
-       "choices": [
-        "He cannot find a document.",
-        "He will be late for a meeting.",
-        "He wants to change a meeting room.",
-        "He needs directions to a client's office."
-       ],
-       "explanation": "9:12 に渋滞で10時の会議に間に合わないと書いている。",
-       "category": "目的",
-       "whyWrong": {
-        "A": "資料の場所は森さん自身が教えている",
-        "C": "会議室の変更の話は出ていない",
-        "D": "道順は聞いていない。渋滞で遅れるという連絡"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "I'm stuck in traffic on Route 9. I don't think I'll make it to the 10:00 client meeting."
-        }
-       ]
-      },
-      {
-       "no": 148,
-       "stem": "At 9:17 A.M., what does Ms. Clarke most likely mean when she writes, \"Got it\"?",
-       "choices": [
-        "She has received a package.",
-        "She has booked a taxi.",
-        "She knows where to find the presentation files.",
-        "She has finished printing the handouts."
-       ],
-       "explanation": "直前でスライドの保存場所を教えられ、それを了解した返事。",
-       "category": "意図",
-       "whyWrong": {
-        "A": "荷物の話は出ていない",
-        "B": "タクシーの話は出ていない",
-        "D": "印刷はこれからする（I'll print）"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "The slides are in the shared folder under \"Brightway Proposal.\""
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-02",
-     "type": "single",
-     "directions": "Questions 149-150 refer to the following advertisement.",
-     "passages": [
-      {
-       "kind": "advertisement",
-       "title": "Advertisement",
-       "text": "Sunrise Bakery\nGrand Opening at 52 Elm Street!\n\nCelebrate with us on Saturday, May 10. The first 100 customers will receive a free loaf of our signature sourdough bread. All cakes will be 20 percent off throughout the opening weekend.\n\nWe are open daily from 7 A.M. to 7 P.M., except Mondays. Visit www.sunrisebakery.com to order birthday cakes online."
-      }
-     ],
-     "questions": [
-      {
-       "no": 149,
-       "stem": "What is being advertised?",
-       "choices": [
-        "The opening of a new store",
-        "A cooking class",
-        "A change in business hours",
-        "A delivery service"
-       ],
-       "explanation": "Grand Opening（新規開店）の広告。",
-       "category": "目的",
-       "whyWrong": {
-        "B": "料理教室の案内はない",
-        "C": "営業時間は案内しているが、変更の知らせではない",
-        "D": "配達の話はない（ネット注文のみ）"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Grand Opening at 52 Elm Street!"
-        }
-       ]
-      },
-      {
-       "no": 150,
-       "stem": "What is indicated about Sunrise Bakery?",
-       "choices": [
-        "It sells only bread.",
-        "It is closed on Mondays.",
-        "It gives free cakes to all customers.",
-        "It opens at 8 A.M. on weekends."
-       ],
-       "explanation": "except Mondays とあるので月曜は休み。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "ケーキも売っている",
-        "C": "無料なのはパンで、先着100人だけ",
-        "D": "毎日7時開店"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "except Mondays"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-03",
-     "type": "single",
-     "directions": "Questions 151-152 refer to the following invoice.",
-     "passages": [
-      {
-       "kind": "invoice",
-       "title": "Invoice",
-       "text": "Lakeside Office Supply\n220 Harbor Road, Portland\n\nInvoice No. 58213\nDate: September 4\nBill to: Mina Ortiz, Ortiz Design Studio",
-       "table": {
-        "headers": [
-         "Item",
-         "Quantity",
-         "Amount"
-        ],
-        "rows": [
-         [
-          "Printer paper (A4, box)",
-          "10",
-          "$45.00"
+         "no": 101,
+         "stem": "The new employee handbook will be ------- to all staff members by Friday.",
+         "choices": [
+          "distributed",
+          "distribution",
+          "distributing",
+          "distributes"
          ],
-         [
-          "Ink cartridge (black)",
-          "4",
-          "$96.00"
+         "explanation": "be動詞の後で「配られる」という受け身。過去分詞 distributed が入る。",
+         "category": "動詞の形（態）",
+         "whyWrong": {
+          "B": "名詞。will be distribution では「手引きが配布そのものだ」となり意味が通らない",
+          "C": "現在分詞。will be distributing は手引きが「配る」側になり、主語と合わない",
+          "D": "三人称単数の現在形。be の後に動詞の現在形は置けない"
+         },
+         "answer": "A"
+        }
+       ]
+      },
+      {
+       "id": "p5-102",
+       "questions": [
+        {
+         "no": 102,
+         "stem": "Ms. Tanaka asked ------- assistant to reserve a conference room for the visiting clients.",
+         "choices": [
+          "she",
+          "hers",
+          "herself",
+          "her"
          ],
-         [
-          "Desk lamp",
-          "2",
-          "$58.00"
+         "explanation": "名詞 assistant の前に置けるのは所有格の her だけ（「彼女のアシスタント」）。",
+         "category": "代名詞",
+         "whyWrong": {
+          "A": "主格。名詞 assistant の前には置けない",
+          "B": "所有代名詞（彼女のもの）。後ろに名詞を続けられない",
+          "C": "再帰代名詞。名詞の前に置いて「～の」の意味にはならない"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-103",
+       "questions": [
+        {
+         "no": 103,
+         "stem": "Because of the heavy rain, the outdoor concert has been postponed ------- next Saturday.",
+         "choices": [
+          "until",
+          "since",
+          "during",
+          "among"
          ],
-         [
-          "Subtotal",
-          "",
-          "$199.00"
+         "explanation": "postpone A until B で「Bまで延期する」。",
+         "category": "前置詞",
+         "whyWrong": {
+          "B": "since は過去の起点に使う。next Saturday（未来）とは合わない",
+          "C": "during は期間を表す名詞に使い、「延期先」は表せない",
+          "D": "among は3つ以上の「間で」。日付には使わない"
+         },
+         "answer": "A"
+        }
+       ]
+      },
+      {
+       "id": "p5-104",
+       "questions": [
+        {
+         "no": 104,
+         "stem": "The marketing team worked ------- to finish the proposal before the deadline.",
+         "choices": [
+          "diligent",
+          "diligently",
+          "diligence",
+          "more diligent"
          ],
-         [
-          "Delivery (free for orders over $150)",
-          "",
-          "$0.00"
+         "explanation": "自動詞 worked を修飾するのは副詞 diligently（熱心に）。",
+         "category": "品詞",
+         "whyWrong": {
+          "A": "形容詞。動詞 worked は修飾できない",
+          "C": "名詞。worked の後に置くと目的語になってしまうが、work はここでは自動詞",
+          "D": "形容詞の比較級。動詞を修飾できず、比べる相手もない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-105",
+       "questions": [
+        {
+         "no": 105,
+         "stem": "By the time the shipment arrives, the warehouse staff ------- the storage area.",
+         "choices": [
+          "clear",
+          "will have cleared",
+          "have cleared",
+          "cleared"
          ],
-         [
-          "Total",
-          "",
-          "$199.00"
+         "explanation": "By the time + 現在形（未来の時点）までに完了している動作は未来完了 will have cleared。",
+         "category": "動詞の形（時制など）",
+         "whyWrong": {
+          "A": "現在形。未来のある時点までの完了を表せない",
+          "C": "現在完了。基準が今なので、未来の到着時点までの完了にならない",
+          "D": "過去形。到着は未来なので時制が合わない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-106",
+       "questions": [
+        {
+         "no": 106,
+         "stem": "Applicants must submit a copy of their certificate ------- with the application form.",
+         "choices": [
+          "along",
+          "besides",
+          "apart",
+          "except"
+         ],
+         "explanation": "along with ～ で「～と一緒に」。",
+         "category": "語法・熟語",
+         "whyWrong": {
+          "B": "besides は「～に加えて」。後ろに with をとらない",
+          "C": "apart は apart from（～を除いて）の形で使い、with とは組まない",
+          "D": "except は「～を除いて」。with と組むと意味が通らない"
+         },
+         "answer": "A"
+        }
+       ]
+      },
+      {
+       "id": "p5-107",
+       "questions": [
+        {
+         "no": 107,
+         "stem": "The hotel offers a free shuttle service ------- guests who stay three nights or more.",
+         "choices": [
+          "for",
+          "at",
+          "on",
+          "by"
+         ],
+         "explanation": "「～のための（～向けの）サービス」は for。",
+         "category": "前置詞",
+         "whyWrong": {
+          "B": "at は場所・時点。「客向けの」は表せない",
+          "C": "on は接触・日付など。対象者を表さない",
+          "D": "by は「～によって」。客が提供する意味になってしまう"
+         },
+         "answer": "A"
+        }
+       ]
+      },
+      {
+       "id": "p5-108",
+       "questions": [
+        {
+         "no": 108,
+         "stem": "The quarterly report shows a ------- increase in online sales.",
+         "choices": [
+          "signify",
+          "significant",
+          "significantly",
+          "significance"
+         ],
+         "explanation": "冠詞 a と名詞 increase の間なので形容詞 significant（大幅な）。",
+         "category": "品詞",
+         "whyWrong": {
+          "A": "動詞。名詞の前に置いて修飾できない",
+          "C": "副詞。名詞 increase は修飾できない",
+          "D": "名詞。a significance increase という形にはならない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-109",
+       "questions": [
+        {
+         "no": 109,
+         "stem": "------- the train was delayed, Mr. Lee arrived at the meeting on time.",
+         "choices": [
+          "Despite",
+          "Although",
+          "However",
+          "Because"
+         ],
+         "explanation": "後ろが「主語＋動詞」で、内容が逆接なので接続詞 Although。",
+         "category": "接続詞",
+         "whyWrong": {
+          "A": "前置詞。後ろに「主語＋動詞」の節を置けない",
+          "C": "副詞。2つの節をつなげない（However, ... の形で使う）",
+          "D": "接続詞だが理由を表す。「遅れたので時間どおり着いた」は意味が通らない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-110",
+       "questions": [
+        {
+         "no": 110,
+         "stem": "Please contact the front desk ------- you need extra towels.",
+         "choices": [
+          "unless",
+          "whether",
+          "so",
+          "if"
+         ],
+         "explanation": "「必要なら連絡してください」という条件なので if。",
+         "category": "接続詞",
+         "whyWrong": {
+          "A": "unless は「～でない限り」。必要でないなら連絡、と意味が逆になる",
+          "B": "whether は「～かどうか」。この位置で条件を表さない",
+          "C": "so は「だから」。理由と結果の順が合わない"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-111",
+       "questions": [
+        {
+         "no": 111,
+         "stem": "The architect ------- designed the new library also worked on the city museum.",
+         "choices": [
+          "which",
+          "whose",
+          "whom",
+          "who"
+         ],
+         "explanation": "先行詞が人（The architect）で、後ろに動詞 designed が続くので主格の関係代名詞 who。",
+         "category": "関係詞",
+         "whyWrong": {
+          "A": "which は物に使う。先行詞は人",
+          "B": "whose の後には名詞が必要（whose design など）",
+          "C": "whom は目的格。後ろに主語が欠けた節（動詞から始まる）には使えない"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-112",
+       "questions": [
+        {
+         "no": 112,
+         "stem": "All visitors are required to ------- a badge while in the factory.",
+         "choices": [
+          "dress",
+          "put",
+          "apply",
+          "wear"
+         ],
+         "explanation": "バッジを「身につけている」は wear。",
+         "category": "語彙",
+         "whyWrong": {
+          "A": "dress は「（人に）服を着せる」。物を目的語にとって「身につける」にはならない",
+          "B": "put は put on（身につける）の形が必要で、put a badge だけでは意味が足りない",
+          "C": "apply は「申し込む・塗る」。バッジを身につける意味はない"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-113",
+       "questions": [
+        {
+         "no": 113,
+         "stem": "The board will make a final ------- on the merger next month.",
+         "choices": [
+          "decide",
+          "decisive",
+          "decision",
+          "decided"
+         ],
+         "explanation": "形容詞 final の後で make の目的語になる名詞 decision。",
+         "category": "品詞",
+         "whyWrong": {
+          "A": "動詞。形容詞 final の後に置けない",
+          "B": "形容詞。final の後に名詞が必要",
+          "D": "過去形・過去分詞。名詞の位置に置けない"
+         },
+         "answer": "C"
+        }
+       ]
+      },
+      {
+       "id": "p5-114",
+       "questions": [
+        {
+         "no": 114,
+         "stem": "Mr. Ito has been working at the Osaka branch ------- 2019.",
+         "choices": [
+          "for",
+          "from",
+          "in",
+          "since"
+         ],
+         "explanation": "現在完了進行形と一緒に、起点の年を表すのは since。",
+         "category": "前置詞",
+         "whyWrong": {
+          "A": "for は期間（for five years）に使う。年号の前には置かない",
+          "B": "from は from A to B の形が基本で、現在完了と起点を表すのは since",
+          "C": "in 2019 は過去の一点。現在完了進行形とは合わない"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-115",
+       "questions": [
+        {
+         "no": 115,
+         "stem": "Neither the manager ------- her assistant was available to answer the question.",
+         "choices": [
+          "or",
+          "nor",
+          "and",
+          "but"
+         ],
+         "explanation": "neither A nor B で「AもBも～ない」。",
+         "category": "接続詞",
+         "whyWrong": {
+          "A": "or は either A or B と組む",
+          "C": "and は both A and B と組む",
+          "D": "but は not A but B と組む。neither とは組まない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-116",
+       "questions": [
+        {
+         "no": 116,
+         "stem": "The seminar was so popular that the organizers decided to ------- it for another week.",
+         "choices": [
+          "exceed",
+          "expire",
+          "extend",
+          "explain"
+         ],
+         "explanation": "期間を「延長する」は extend。",
+         "category": "語彙",
+         "whyWrong": {
+          "A": "exceed は「超える」。for another week と合わない",
+          "B": "expire は「期限が切れる」自動詞で、目的語 it をとれない",
+          "D": "explain は「説明する」。人気だから1週間説明する、は意味が通らない"
+         },
+         "answer": "C"
+        }
+       ]
+      },
+      {
+       "id": "p5-117",
+       "questions": [
+        {
+         "no": 117,
+         "stem": "Customers who ------- their membership before December 31 will receive a 10% discount.",
+         "choices": [
+          "renew",
+          "renews",
+          "renewing",
+          "to renew"
+         ],
+         "explanation": "関係代名詞 who の先行詞は複数の Customers なので、動詞は renew。",
+         "category": "動詞の形（時制など）",
+         "whyWrong": {
+          "B": "三人称単数形。先行詞 Customers は複数",
+          "C": "-ing 形だけでは who 節の動詞にならない",
+          "D": "不定詞だけでは who 節の動詞にならない"
+         },
+         "answer": "A"
+        }
+       ]
+      },
+      {
+       "id": "p5-118",
+       "questions": [
+        {
+         "no": 118,
+         "stem": "The new software is ------- easier to use than the previous version.",
+         "choices": [
+          "very",
+          "many",
+          "most",
+          "much"
+         ],
+         "explanation": "比較級 easier を強めるのは much。",
+         "category": "比較",
+         "whyWrong": {
+          "A": "very は原級を強める。比較級は修飾しない",
+          "B": "many は数えられる名詞に使う。比較級の形容詞を強めない",
+          "C": "most は最上級を作る語。easier の前には置けない"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-119",
+       "questions": [
+        {
+         "no": 119,
+         "stem": "Ms. Garcia was ------- the most qualified candidate for the position.",
+         "choices": [
+          "clear",
+          "clearly",
+          "clearing",
+          "clearer"
+         ],
+         "explanation": "名詞句 the most qualified candidate を前から強める副詞 clearly（明らかに）。",
+         "category": "品詞",
+         "whyWrong": {
+          "A": "形容詞。the の前に置いて名詞句を修飾できない",
+          "C": "-ing 形。was clearing（片付けていた）だと後ろの名詞句とつながらない",
+          "D": "比較級の形容詞。the の前に置けない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-120",
+       "questions": [
+        {
+         "no": 120,
+         "stem": "The factory tour must be booked at least two weeks in -------.",
+         "choices": [
+          "front",
+          "ahead",
+          "before",
+          "advance"
+         ],
+         "explanation": "in advance で「前もって」。",
+         "category": "語法・熟語",
+         "whyWrong": {
+          "A": "in front は「前方に」（場所）。時間には使わない",
+          "B": "ahead は in をとらない（ahead of time）",
+          "C": "before は in の後に置けない（two weeks before の形）"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-121",
+       "questions": [
+        {
+         "no": 121,
+         "stem": "Mr. Kim requested that the report ------- to him by noon.",
+         "choices": [
+          "send",
+          "be sent",
+          "is sent",
+          "sending"
+         ],
+         "explanation": "request that ～ の節では動詞の原形を使う。報告書は「送られる」側なので be sent。",
+         "category": "動詞の形（時制など）",
+         "whyWrong": {
+          "A": "原形だが能動。報告書が「送る」ことになり意味が逆",
+          "C": "直説法の現在形。request that の節は原形（仮定法現在）を使う",
+          "D": "-ing 形だけでは節の動詞にならない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-122",
+       "questions": [
+        {
+         "no": 122,
+         "stem": "The museum is closed to the public ------- renovation work is completed.",
+         "choices": [
+          "during",
+          "by",
+          "until",
+          "within"
+         ],
+         "explanation": "後ろが「主語＋動詞」なので接続詞が必要。「完了するまで」の until。",
+         "category": "接続詞",
+         "whyWrong": {
+          "A": "前置詞。後ろに節を置けない",
+          "B": "前置詞。接続詞として使うなら by the time が必要",
+          "D": "前置詞。後ろに節を置けない"
+         },
+         "answer": "C"
+        }
+       ]
+      },
+      {
+       "id": "p5-123",
+       "questions": [
+        {
+         "no": 123,
+         "stem": "Each department is responsible for managing ------- own budget.",
+         "choices": [
+          "its",
+          "it",
+          "it's",
+          "itself"
+         ],
+         "explanation": "own の前には所有格が入る。department を受ける所有格は its。",
+         "category": "代名詞",
+         "whyWrong": {
+          "B": "主格・目的格。own の前には所有格が必要",
+          "C": "it is の短縮形。所有格ではない",
+          "D": "再帰代名詞。own の前に置けない"
+         },
+         "answer": "A"
+        }
+       ]
+      },
+      {
+       "id": "p5-124",
+       "questions": [
+        {
+         "no": 124,
+         "stem": "Our sales representatives are available to assist you ------- business hours.",
+         "choices": [
+          "while",
+          "when",
+          "during",
+          "as"
+         ],
+         "explanation": "後ろが名詞 business hours なので前置詞 during。",
+         "category": "前置詞",
+         "whyWrong": {
+          "A": "接続詞。後ろに節（主語＋動詞）が必要",
+          "B": "接続詞。名詞だけを後ろに置けない",
+          "D": "接続詞・前置詞の as は「～として」で、時間帯は表せない"
+         },
+         "answer": "C"
+        }
+       ]
+      },
+      {
+       "id": "p5-125",
+       "questions": [
+        {
+         "no": 125,
+         "stem": "The proposal was rejected because the estimated costs were ------- high.",
+         "choices": [
+          "exceed",
+          "excessive",
+          "excess",
+          "excessively"
+         ],
+         "explanation": "形容詞 high を修飾するのは副詞 excessively（過度に）。",
+         "category": "品詞",
+         "whyWrong": {
+          "A": "動詞。形容詞の前に置けない",
+          "B": "形容詞。形容詞 high を修飾できない",
+          "C": "名詞・形容詞。形容詞 high を修飾できない"
+         },
+         "answer": "D"
+        }
+       ]
+      },
+      {
+       "id": "p5-126",
+       "questions": [
+        {
+         "no": 126,
+         "stem": "Ms. Wong will ------- the training session in place of Mr. Hara, who is on a business trip.",
+         "choices": [
+          "consist",
+          "conduct",
+          "contain",
+          "confirm"
+         ],
+         "explanation": "研修を「行う・進行する」は conduct。出張中の原さんの代わりに行う。",
+         "category": "語彙",
+         "whyWrong": {
+          "A": "consist は of を伴う自動詞で、目的語をとれない",
+          "C": "contain は「含む」。人が研修を含む、は意味が通らない",
+          "D": "confirm は「確認する」。in place of（代わりに）と組むと、原さんの役目を果たす意味にならない"
+         },
+         "answer": "B"
+        }
+       ]
+      },
+      {
+       "id": "p5-127",
+       "questions": [
+        {
+         "no": 127,
+         "stem": "The company has introduced a flexible work schedule ------- employees can balance work and family life.",
+         "choices": [
+          "so that",
+          "in order to",
+          "because of",
+          "even if"
+         ],
+         "explanation": "後ろが「主語＋can＋動詞」で目的を表すので so that。",
+         "category": "接続詞",
+         "whyWrong": {
+          "B": "in order to の後は動詞の原形。主語のある節は置けない",
+          "C": "前置詞句。後ろに節を置けない",
+          "D": "「たとえ～でも」。制度を入れた目的にならない"
+         },
+         "answer": "A"
+        }
+       ]
+      },
+      {
+       "id": "p5-128",
+       "questions": [
+        {
+         "no": 128,
+         "stem": "If the delivery had arrived on time, we ------- the event as planned.",
+         "choices": [
+          "would hold",
+          "will hold",
+          "would have held",
+          "had held"
+         ],
+         "explanation": "If節が過去完了（仮定法過去完了）なので、主節は would have＋過去分詞。",
+         "category": "動詞の形（時制など）",
+         "whyWrong": {
+          "A": "仮定法過去の形。過去の事実に反する仮定には would have が必要",
+          "B": "直説法の未来。仮定法の主節にならない",
+          "D": "過去完了。主節には would などの助動詞が必要"
+         },
+         "answer": "C"
+        }
+       ]
+      },
+      {
+       "id": "p5-129",
+       "questions": [
+        {
+         "no": 129,
+         "stem": "The survey results were ------- than the research team had expected.",
+         "choices": [
+          "positive",
+          "most positive",
+          "more positive",
+          "positively"
+         ],
+         "explanation": "than があるので比較級 more positive。",
+         "category": "比較",
+         "whyWrong": {
+          "A": "原級。than と組めない",
+          "B": "最上級。than と組めない",
+          "D": "副詞。be動詞の補語にならない"
+         },
+         "answer": "C"
+        }
+       ]
+      },
+      {
+       "id": "p5-130",
+       "questions": [
+        {
+         "no": 130,
+         "stem": "------- interested in volunteering at the festival should register online by May 5.",
+         "choices": [
+          "Whoever",
+          "Each",
+          "Anyone",
+          "Other"
+         ],
+         "explanation": "Anyone (who is) interested in ～ で「～に関心がある人は誰でも」。",
+         "category": "代名詞",
+         "whyWrong": {
+          "A": "Whoever の後には動詞が必要（Whoever is interested）",
+          "B": "Each は of 句か名詞を伴う。Each interested だけでは主語にならない",
+          "D": "Other は単独で主語にならない（Others なら可能だが意味が合わない）"
+         },
+         "answer": "C"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part": 6,
+     "name": "Part 6 長文穴埋め",
+     "range": [
+      131,
+      146
+     ],
+     "count": 16,
+     "guideMinutes": 8,
+     "directions": "Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the text. Select the best answer to complete the text.",
+     "sets": [
+      {
+       "id": "p6-1",
+       "directions": "Questions 131-134 refer to the following e-mail.",
+       "passages": [
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "All Staff",
+          "From": "Facilities Department",
+          "Date": "May 27",
+          "Subject": "North parking lot repairs"
+         },
+         "text": "Dear Staff,\n\nPlease be aware that the north parking lot will be closed from June 3 to June 7 while the surface is repaved. During this period, employees {{q:131}} in the south lot or at the Riverside Garage on Cole Street. {{q:132}} Employees who use the garage should keep their receipts, as parking fees will be {{q:133}} by the company.\n\nWe apologize for any inconvenience and appreciate your {{q:134}}.\n\nFacilities Department"
+        }
+       ],
+       "questions": [
+        {
+         "no": 131,
+         "stem": "",
+         "choices": [
+          "may park",
+          "parked",
+          "to park",
+          "parking"
+         ],
+         "explanation": "空所は主語 employees の動詞。これからの工事期間の案内なので may park（駐車してよい）。",
+         "category": "文法",
+         "whyWrong": {
+          "B": "過去形。工事は6月3日からで、これからの期間の案内と合わない",
+          "C": "不定詞だけでは文の動詞にならない",
+          "D": "-ing 形だけでは文の動詞にならない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "will be closed from June 3 to June 7"
+          },
+          {
+           "passage": 0,
+           "quote": "During this period, employees"
+          }
          ]
-        ]
-       },
-       "note": "Payment due: September 30\nNote: The desk lamps are back-ordered and will be shipped separately by September 12."
-      }
-     ],
-     "questions": [
-      {
-       "no": 151,
-       "stem": "What is true about the order?",
-       "choices": [
-        "It was paid in full on September 4.",
-        "It included color ink cartridges.",
-        "It will be delivered by Ms. Ortiz.",
-        "It qualified for free delivery."
-       ],
-       "explanation": "150ドルを超える注文は配送無料で、合計199ドルなので配送料0ドル。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "9月4日は請求書の日付。支払期限は9月30日",
-        "B": "インクは black（黒）",
-        "C": "Ortiz さんは請求先（客）で、配達する人ではない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Delivery (free for orders over $150)"
         },
         {
-         "passage": 0,
-         "quote": "$199.00"
-        }
-       ]
-      },
-      {
-       "no": 152,
-       "stem": "What will be sent later?",
-       "choices": [
-        "The printer paper",
-        "The ink cartridges",
-        "A receipt",
-        "The desk lamps"
-       ],
-       "explanation": "Note に、デスクランプは取り寄せ中で9月12日までに別送とある。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "別送とされているのはランプだけ",
-        "B": "別送とされているのはランプだけ",
-        "C": "領収書の話はない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "The desk lamps are back-ordered and will be shipped separately by September 12."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-04",
-     "type": "single",
-     "directions": "Questions 153-154 refer to the following online chat discussion.",
-     "passages": [
-      {
-       "kind": "chat",
-       "title": "Online chat",
-       "messages": [
-        [
-         "Lucia Ferreira",
-         "2:03 P.M.",
-         "Daniel, the projector in Room B isn't turning on. Our training session starts at 2:30."
-        ],
-        [
-         "Daniel Okafor",
-         "2:05 P.M.",
-         "Did you check the power switch on the back? It's easy to miss."
-        ],
-        [
-         "Lucia Ferreira",
-         "2:06 P.M.",
-         "Yes, I tried that."
-        ],
-        [
-         "Daniel Okafor",
-         "2:07 P.M.",
-         "Then let's move the session to Room D. It has a new projector, and nobody has booked it this afternoon."
-        ],
-        [
-         "Lucia Ferreira",
-         "2:08 P.M.",
-         "That works. I'll put a sign on the door of Room B."
-        ]
-       ]
-      }
-     ],
-     "questions": [
-      {
-       "no": 153,
-       "stem": "What problem does Ms. Ferreira have?",
-       "choices": [
-        "A room is too small.",
-        "A trainer is absent.",
-        "Some equipment is not working.",
-        "She has lost a key."
-       ],
-       "explanation": "B室のプロジェクターが点かないと書いている。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "部屋の広さの話は出ていない",
-        "B": "講師の欠席の話は出ていない",
-        "D": "鍵の話は出ていない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "the projector in Room B isn't turning on"
-        }
-       ]
-      },
-      {
-       "no": 154,
-       "stem": "At 2:06 P.M., what does Ms. Ferreira mean when she writes, \"Yes, I tried that\"?",
-       "choices": [
-        "She has already booked Room D.",
-        "She has used the projector before.",
-        "She has already made a sign.",
-        "She has already checked the switch."
-       ],
-       "explanation": "直前の「裏の電源スイッチは確認した？」への返事。",
-       "category": "意図",
-       "whyWrong": {
-        "A": "D室への移動はこの後に Okafor さんが提案する",
-        "B": "以前の使用経験の話ではない",
-        "C": "張り紙はこれから貼る（I'll put a sign）"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Did you check the power switch on the back?"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-05",
-     "type": "single",
-     "directions": "Questions 155-157 refer to the following e-mail.",
-     "passages": [
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "New employees",
-        "From": "Rachel Green, Human Resources",
-        "Date": "June 24",
-        "Subject": "Orientation Day"
-       },
-       "text": "Welcome to Norvale Engineering!\n\nYour orientation will take place on Monday, July 1, in the main conference room on the third floor. {{pos:1}} The day will begin at 9:00 A.M. with a short presentation by our CEO, followed by a tour of the facilities. {{pos:2}} Lunch will be provided in the cafeteria.\n\nIn the afternoon, you will meet with your department managers to discuss your first assignments. {{pos:3}} Please bring a photo ID so that we can issue your security badge. {{pos:4}}\n\nIf you have any questions before then, feel free to contact me at extension 214.\n\nRachel Green"
-      }
-     ],
-     "questions": [
-      {
-       "no": 155,
-       "stem": "What is the purpose of the e-mail?",
-       "choices": [
-        "To give details about an orientation event",
-        "To announce the appointment of a new CEO",
-        "To ask employees to choose a lunch menu",
-        "To explain a change in security rules"
-       ],
-       "explanation": "新入社員オリエンテーションの日時・場所・流れを知らせるメール。",
-       "category": "目的",
-       "whyWrong": {
-        "B": "CEO は説明をするだけで、新任の知らせではない",
-        "C": "昼食は用意されるだけで、選ぶよう頼んでいない",
-        "D": "警備のきまりの変更ではなく、バッジ発行の案内"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Your orientation will take place on Monday, July 1"
-        }
-       ]
-      },
-      {
-       "no": 156,
-       "stem": "What are the recipients asked to bring?",
-       "choices": [
-        "A laptop computer",
-        "A form of identification",
-        "Their own lunch",
-        "A copy of their contract"
-       ],
-       "explanation": "photo ID（写真付き身分証）を持参するよう書いている。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "パソコンの持参は書かれていない",
-        "C": "昼食は食堂で用意される",
-        "D": "契約書の持参は書かれていない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Please bring a photo ID"
-        }
-       ]
-      },
-      {
-       "no": 157,
-       "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Without one, you will not be able to enter the building after July 1.\"",
-       "choices": [
-        "[1]",
-        "[2]",
-        "[3]",
-        "[4]"
-       ],
-       "explanation": "one は直前の security badge を指す。バッジ発行の文の直後 [4] が入る。",
-       "category": "文挿入",
-       "whyWrong": {
-        "A": "直前は会場の説明で、one が指すもの（バッジ）がまだ出ていない",
-        "B": "直前は CEO の説明と見学で、one が指すものがない",
-        "C": "直前は午後の面談の話で、one が指すものがない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "so that we can issue your security badge"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-06",
-     "type": "single",
-     "directions": "Questions 158-160 refer to the following article.",
-     "passages": [
-      {
-       "kind": "article",
-       "title": "Article",
-       "text": "MILLBROOK (March 12) — The city council approved a plan on Tuesday to convert the old Hamilton textile factory into a community arts center. The building, which has been empty since 2015, will include studios for local artists, a small theater, and a café.\n\nConstruction is scheduled to begin in June and is expected to take about 18 months. The project will be funded mainly by a grant from the state government, with additional support from local businesses.\n\n\"This building is part of our history,\" said Mayor Joan Pruitt. \"Giving it a new purpose will bring visitors back to the downtown area.\""
-      }
-     ],
-     "questions": [
-      {
-       "no": 158,
-       "stem": "What is the article mainly about?",
-       "choices": [
-        "The reuse of an old building",
-        "The opening of a new factory",
-        "The results of a local election",
-        "The history of the textile industry"
-       ],
-       "explanation": "使われていない工場を芸術センターに改修する計画の記事。",
-       "category": "目的",
-       "whyWrong": {
-        "B": "工場を芸術センターに変える話で、新しい工場ではない",
-        "C": "選挙の話は出ていない",
-        "D": "繊維産業の歴史の記事ではない"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "to convert the old Hamilton textile factory into a community arts center"
-        }
-       ]
-      },
-      {
-       "no": 159,
-       "stem": "In paragraph 3, the word \"purpose\" is closest in meaning to",
-       "choices": [
-        "intention",
-        "use",
-        "reason",
-        "decision"
-       ],
-       "explanation": "Giving it a new purpose は「建物に新しい用途を与える」。ここでの purpose は use（用途・使い道）。",
-       "category": "語彙（同義語）",
-       "whyWrong": {
-        "A": "intention は人の「意図」。建物に意図を与える、は意味が通らない",
-        "C": "reason は「理由」。建物に新しい理由を与える、では通らない",
-        "D": "decision は「決定」。purpose の言い換えにならない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Giving it a new purpose"
-        }
-       ]
-      },
-      {
-       "no": 160,
-       "stem": "According to Mayor Pruitt, what is one expected benefit of the project?",
-       "choices": [
-        "Rents in the city will decrease.",
-        "New factory jobs will be created.",
-        "Local taxes will be reduced.",
-        "More people will visit the downtown area."
-       ],
-       "explanation": "市長は「中心街に人が戻ってくる」と述べている。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "家賃の話は出ていない",
-        "B": "工場は芸術センターになるので工場の雇用ではない",
-        "C": "税金の話は出ていない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "will bring visitors back to the downtown area"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-07",
-     "type": "single",
-     "directions": "Questions 161-163 refer to the following form.",
-     "passages": [
-      {
-       "kind": "form",
-       "title": "Form",
-       "text": "Westfield Community Center\nClass Registration Form",
-       "table": {
-        "headers": [
-         "",
-         ""
-        ],
-        "rows": [
-         [
-          "Name",
-          "Harold Kim"
+         "no": 132,
+         "stem": "",
+         "choices": [
+          "The repairs were completed ahead of schedule.",
+          "The garage is a five-minute walk from the main entrance.",
+          "Our new cafeteria will open next month.",
+          "Please submit your timesheet by Friday."
          ],
-         [
-          "Phone",
-          "555-0148"
-         ],
-         [
-          "E-mail",
-          "hkim@mailbox.net"
-         ],
-         [
-          "Class",
-          "Beginner Watercolor Painting"
-         ],
-         [
-          "Day / Time",
-          "Thursdays, 6:30–8:00 P.M."
-         ],
-         [
-          "Dates",
-          "October 3 – November 21 (8 sessions)"
-         ],
-         [
-          "Fee",
-          "$120 (Members: $96)"
-         ],
-         [
-          "Membership No.",
-          "WC-2207"
-         ],
-         [
-          "Amount paid",
-          "$96"
-         ],
-         [
-          "How did you hear about this class?",
-          "[x] Friend   [ ] Newspaper   [ ] Web site"
+         "explanation": "直前で代わりの駐車場（Riverside Garage）を案内しているので、その場所の説明が自然。",
+         "category": "文挿入",
+         "whyWrong": {
+          "A": "工事はこれから行うので「完了した」は矛盾する",
+          "C": "駐車場の案内の途中で食堂の話は流れに合わない",
+          "D": "勤務表の提出は駐車場の話と関係がない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "at the Riverside Garage on Cole Street"
+          }
          ]
-        ]
-       },
-       "note": "Materials: Students must bring their own brushes. Paper and paints are provided.\nOffice use only — Received by: T. Sato   Date: September 20"
-      }
-     ],
-     "questions": [
-      {
-       "no": 161,
-       "stem": "What is suggested about Mr. Kim?",
-       "choices": [
-        "He teaches a painting class.",
-        "He is a member of the community center.",
-        "He paid the regular fee.",
-        "He has taken the class before."
-       ],
-       "explanation": "会員番号が書かれ、支払額も会員料金の96ドル。",
-       "category": "推測",
-       "whyWrong": {
-        "A": "申込者で、講師ではない",
-        "C": "支払ったのは会員料金の96ドルで、通常料金120ドルではない",
-        "D": "以前に受けたことは書かれていない（Beginner の講座）"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "WC-2207"
         },
         {
-         "passage": 0,
-         "quote": "$120 (Members: $96)"
-        }
-       ]
-      },
-      {
-       "no": 162,
-       "stem": "What must students bring to the class?",
-       "choices": [
-        "Paper",
-        "Brushes",
-        "Paints",
-        "A membership card"
-       ],
-       "explanation": "Materials 欄に「筆は各自持参、紙と絵の具は用意」とある。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "紙は用意される",
-        "C": "絵の具は用意される",
-        "D": "会員証の持参は書かれていない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Students must bring their own brushes."
-        }
-       ]
-      },
-      {
-       "no": 163,
-       "stem": "How did Mr. Kim learn about the class?",
-       "choices": [
-        "From a newspaper",
-        "From an acquaintance",
-        "From a Web site",
-        "From a poster"
-       ],
-       "explanation": "Friend に印が付いている。acquaintance は「知人」。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "Newspaper には印がない",
-        "C": "Web site には印がない",
-        "D": "ポスターは選択肢にない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "[x] Friend"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-08",
-     "type": "single",
-     "directions": "Questions 164-167 refer to the following online chat discussion.",
-     "passages": [
-      {
-       "kind": "chat",
-       "title": "Online chat",
-       "messages": [
-        [
-         "Grace Liu",
-         "10:02 A.M.",
-         "Hi team, the client just asked if we can deliver the brochure designs by Thursday instead of Friday."
-        ],
-        [
-         "Omar Haddad",
-         "10:04 A.M.",
-         "The layouts are almost done. The problem is the photos. The photographer won't send the final images until Wednesday night."
-        ],
-        [
-         "Grace Liu",
-         "10:05 A.M.",
-         "Could we use the draft images for now and replace them later?"
-        ],
-        [
-         "Omar Haddad",
-         "10:06 A.M.",
-         "That's possible, but the client would have to approve the final version again."
-        ],
-        [
-         "Nina Brooks",
-         "10:08 A.M.",
-         "I can call the photographer and ask if she can send them Wednesday morning."
-        ],
-        [
-         "Grace Liu",
-         "10:09 A.M.",
-         "Please do. Let me know as soon as you hear back."
-        ],
-        [
-         "Nina Brooks",
-         "10:21 A.M.",
-         "Good news. She'll send them by 11 A.M. Wednesday."
-        ],
-        [
-         "Omar Haddad",
-         "10:22 A.M.",
-         "Great. That gives me enough time to finish everything by Thursday."
-        ]
-       ]
-      }
-     ],
-     "questions": [
-      {
-       "no": 164,
-       "stem": "What did the client request?",
-       "choices": [
-        "A lower price",
-        "Different photographs",
-        "An earlier deadline",
-        "A larger brochure"
-       ],
-       "explanation": "金曜ではなく木曜に納品できるかと聞いている。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "値段の話は出ていない",
-        "B": "写真を替えるよう頼まれてはいない",
-        "D": "大きさの話は出ていない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "deliver the brochure designs by Thursday instead of Friday"
-        }
-       ]
-      },
-      {
-       "no": 165,
-       "stem": "What is Mr. Haddad concerned about?",
-       "choices": [
-        "The quality of the layouts",
-        "The cost of printing",
-        "When some images will be available",
-        "How to contact the client"
-       ],
-       "explanation": "レイアウトはほぼ完成で、問題は写真が水曜夜まで届かないこと。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "レイアウトはほぼ完成と言っている",
-        "B": "印刷代の話は出ていない",
-        "D": "客への連絡方法の話は出ていない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "The photographer won't send the final images until Wednesday night."
-        }
-       ]
-      },
-      {
-       "no": 166,
-       "stem": "At 10:09 A.M., what does Ms. Liu mean when she writes, \"Please do\"?",
-       "choices": [
-        "She wants Mr. Haddad to use the draft images.",
-        "She wants the client to approve the layouts.",
-        "She wants Ms. Brooks to contact the photographer.",
-        "She wants to cancel the project."
-       ],
-       "explanation": "直前の「写真家に電話して頼んでみる」への返事。",
-       "category": "意図",
-       "whyWrong": {
-        "A": "仮の画像の案は10:05の話で、直前の発言ではない",
-        "B": "客の承認を求める返事ではない",
-        "D": "中止の話は出ていない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "I can call the photographer and ask if she can send them Wednesday morning."
-        }
-       ]
-      },
-      {
-       "no": 167,
-       "stem": "What will most likely happen on Thursday?",
-       "choices": [
-        "The photographer will take new photographs.",
-        "The team will meet with the client in person.",
-        "The brochures will be printed.",
-        "The designs will be delivered to the client."
-       ],
-       "explanation": "写真が水曜午前に届けば木曜までに全部仕上げられると最後に書いている。",
-       "category": "推測",
-       "whyWrong": {
-        "A": "写真は水曜に送られる。撮り直しの話はない",
-        "B": "客と会う話は出ていない",
-        "C": "納品するのはデザインで、印刷の話は出ていない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "That gives me enough time to finish everything by Thursday."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-09",
-     "type": "single",
-     "directions": "Questions 168-171 refer to the following article.",
-     "passages": [
-      {
-       "kind": "article",
-       "title": "Article",
-       "headline": "Riverton Bike Share Expands",
-       "text": "RIVERTON (August 2) — Riverton's bike-sharing program, CityCycle, will add 30 new stations across the city this fall. {{pos:1}} The program started two years ago with just 15 stations downtown, and the number of riders has grown steadily since then. {{pos:2}}\n\nAccording to program manager Felipe Ruiz, about 40 percent of riders use the bikes to commute to work. The new stations will be placed mainly near train stations and university campuses. {{pos:3}}\n\nIn addition, CityCycle will introduce electric bikes, which will cost $1 more per ride than regular bikes. {{pos:4}} Riders can check the location of available bikes using the CityCycle mobile app."
-      }
-     ],
-     "questions": [
-      {
-       "no": 168,
-       "stem": "What is the article mainly about?",
-       "choices": [
-        "The expansion of a transportation service",
-        "The opening of a new train line",
-        "A bicycle race in the city",
-        "A university's new campus"
-       ],
-       "explanation": "自転車シェアの駐輪ステーション増設と電動自転車導入の記事。",
-       "category": "目的",
-       "whyWrong": {
-        "B": "駅の近くに置く話で、新しい路線の話ではない",
-        "C": "レースの話は出ていない",
-        "D": "大学は設置場所として出るだけ"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "will add 30 new stations across the city this fall"
-        }
-       ]
-      },
-      {
-       "no": 169,
-       "stem": "What is indicated about CityCycle?",
-       "choices": [
-        "It has operated for ten years.",
-        "It is used mainly by tourists.",
-        "It will close its downtown stations.",
-        "It began with 15 stations."
-       ],
-       "explanation": "2年前に中心街の15か所で始まったとある。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "始まったのは2年前",
-        "B": "通勤に使う人が約4割で、観光客が主とは書かれていない",
-        "C": "中心街を閉じる話はない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "The program started two years ago with just 15 stations downtown"
-        }
-       ]
-      },
-      {
-       "no": 170,
-       "stem": "In paragraph 3, the word \"introduce\" is closest in meaning to",
-       "choices": [
-        "present",
-        "suggest",
-        "bring in",
-        "describe"
-       ],
-       "explanation": "will introduce electric bikes は「電動自転車を導入する」。bring in（取り入れる）が近い。",
-       "category": "語彙（同義語）",
-       "whyWrong": {
-        "A": "present は「（人を）紹介する・発表する」。新しい自転車を使い始める意味にならない",
-        "B": "suggest は「提案する」。導入が決まっている文と合わない",
-        "D": "describe は「説明する」。料金まで決まった導入の話と合わない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "CityCycle will introduce electric bikes"
-        }
-       ]
-      },
-      {
-       "no": 171,
-       "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Last month alone, riders took more than 25,000 trips.\"",
-       "choices": [
-        "[1]",
-        "[2]",
-        "[3]",
-        "[4]"
-       ],
-       "explanation": "利用者が着実に増えたという文の直後 [2] に、具体的な利用回数を続けるのが自然。",
-       "category": "文挿入",
-       "whyWrong": {
-        "A": "直前は増設の予定で、利用の伸びの話がまだ出ていない",
-        "C": "直前は新しい場所の説明で、利用回数とつながらない",
-        "D": "直前は電動自転車の料金の話で、利用回数とつながらない"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "the number of riders has grown steadily since then"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-10",
-     "type": "single",
-     "directions": "Questions 172-175 refer to the following letter.",
-     "passages": [
-      {
-       "kind": "letter",
-       "title": "Letter",
-       "text": "Dear Ms. Hayashi,\n\nThank you for staying at the Bayview Hotel during your business trip last week. We were sorry to read in your comment card that the air conditioner in your room was noisy at night. Our maintenance team inspected the unit the following morning and replaced a faulty fan.\n\nAs a token of our appreciation for your feedback, we have enclosed a voucher for one free night at any Bayview Hotel location. The voucher is valid until the end of next June and can be used on any day except national holidays.\n\nWe hope to welcome you again soon.\n\nSincerely,\nThomas Reed\nGuest Relations Manager"
-      }
-     ],
-     "questions": [
-      {
-       "no": 172,
-       "stem": "Why was the letter written?",
-       "choices": [
-        "To confirm a hotel reservation",
-        "To announce the opening of a new hotel",
-        "To request payment for a stay",
-        "To respond to a guest's complaint"
-       ],
-       "explanation": "コメントカードに書かれた苦情（騒音）への対応とお礼の手紙。",
-       "category": "目的",
-       "whyWrong": {
-        "A": "予約の確認ではない",
-        "B": "新しいホテルの知らせではない",
-        "C": "支払いの請求ではない（無料宿泊券を送っている）"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "We were sorry to read in your comment card"
-        }
-       ]
-      },
-      {
-       "no": 173,
-       "stem": "What problem did Ms. Hayashi report?",
-       "choices": [
-        "Her room was too cold.",
-        "The staff were unfriendly.",
-        "Her bill was incorrect.",
-        "A device in her room made noise."
-       ],
-       "explanation": "エアコンが夜うるさかったと書いていた。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "寒さではなく音の問題",
-        "B": "従業員の態度の話は出ていない",
-        "C": "請求の誤りの話は出ていない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "the air conditioner in your room was noisy at night"
-        }
-       ]
-      },
-      {
-       "no": 174,
-       "stem": "What was included with the letter?",
-       "choices": [
-        "A refund check",
-        "A hotel brochure",
-        "A voucher",
-        "A survey form"
-       ],
-       "explanation": "we have enclosed a voucher（宿泊券を同封）とある。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "返金の小切手は同封していない",
-        "B": "パンフレットは同封していない",
-        "D": "アンケート用紙は同封していない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "we have enclosed a voucher"
-        }
-       ]
-      },
-      {
-       "no": 175,
-       "stem": "What is a condition of using the voucher?",
-       "choices": [
-        "It can be used only at the hotel where she stayed.",
-        "It must be used within one month.",
-        "It can be used only on weekends.",
-        "It cannot be used on national holidays."
-       ],
-       "explanation": "except national holidays（祝日を除く）とある。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "any Bayview Hotel location（どの店舗でも）使える",
-        "B": "期限は来年6月末まで",
-        "C": "祝日以外ならどの日でも使える"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "can be used on any day except national holidays"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-11",
-     "type": "double",
-     "directions": "Questions 176-180 refer to the following advertisement and e-mail.",
-     "passages": [
-      {
-       "kind": "advertisement",
-       "title": "Advertisement",
-       "text": "Kestrel Publishing is seeking a part-time Editorial Assistant for our Boston office.\n\nResponsibilities include proofreading manuscripts, organizing author files, and scheduling meetings.\n\nRequirements:\n- At least one year of experience in publishing or a related field\n- Excellent written English\n- Familiarity with spreadsheet software\n\nWorking hours: 20 hours per week, Monday to Friday mornings\n\nTo apply, send a résumé and a short writing sample to jobs@kestrelpub.com by April 15."
-      },
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "jobs@kestrelpub.com",
-        "From": "Sofia Martins",
-        "Date": "April 10",
-        "Subject": "Editorial Assistant position"
-       },
-       "text": "Dear Hiring Manager,\n\nI am writing to apply for the part-time Editorial Assistant position advertised on your Web site. For the past 18 months, I have worked as an intern at Lantern Magazine, where I proofread articles and managed the editors' schedules.\n\nI am currently completing a master's degree in English literature. My classes are held in the afternoons, so the working hours suit me well.\n\nI have attached my résumé. I will send a writing sample by the end of this week.\n\nSincerely,\nSofia Martins"
-      }
-     ],
-     "questions": [
-      {
-       "no": 176,
-       "stem": "What is NOT mentioned as a responsibility of the position?",
-       "choices": [
-        "Proofreading manuscripts",
-        "Organizing author files",
-        "Scheduling meetings",
-        "Designing book covers"
-       ],
-       "explanation": "表紙のデザインは仕事内容に書かれていない。",
-       "category": "NOT問題",
-       "whyWrong": {
-        "A": "仕事内容に書かれている",
-        "B": "仕事内容に書かれている",
-        "C": "仕事内容に書かれている"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Responsibilities include proofreading manuscripts, organizing author files, and scheduling meetings."
-        }
-       ]
-      },
-      {
-       "no": 177,
-       "stem": "In the advertisement, the word \"familiarity\" in paragraph 3 is closest in meaning to",
-       "choices": [
-        "friendship",
-        "popularity",
-        "knowledge",
-        "similarity"
-       ],
-       "explanation": "Familiarity with spreadsheet software は「表計算ソフトを使い慣れていること」。knowledge（知識・心得）が近い。",
-       "category": "語彙（同義語）",
-       "whyWrong": {
-        "A": "friendship は人との「親しさ」。ソフトとの関係には使わない",
-        "B": "popularity は「人気」。応募者の条件にならない",
-        "D": "similarity は「似ていること」。familiar（よく知っている）とは別の意味"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Familiarity with spreadsheet software"
-        }
-       ]
-      },
-      {
-       "no": 178,
-       "stem": "How does Ms. Martins meet one of the requirements?",
-       "choices": [
-        "She has more than one year of relevant experience.",
-        "She lives near the Boston office.",
-        "She has already earned a master's degree.",
-        "She has created spreadsheet software."
-       ],
-       "explanation": "広告は1年以上の経験が必要。メールで18か月のインターン経験を書いている（2文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "B": "住んでいる場所は書かれていない",
-        "C": "修士は今まだ取っている途中（currently completing）",
-        "D": "ソフトを作った話はない。条件は使い慣れていること"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "At least one year of experience in publishing or a related field"
+         "no": 133,
+         "stem": "",
+         "choices": [
+          "reimbursing",
+          "reimbursed",
+          "reimburse",
+          "reimbursement"
+         ],
+         "explanation": "will be の後で「（会社によって）払い戻される」という受け身。過去分詞 reimbursed。",
+         "category": "文法",
+         "whyWrong": {
+          "A": "will be reimbursing だと料金が「払い戻す」側になり、by the company と合わない",
+          "C": "原形。be の後に置けない",
+          "D": "名詞。will be reimbursement by the company は文にならない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "should keep their receipts"
+          },
+          {
+           "passage": 0,
+           "quote": "by the company"
+          }
+         ]
         },
         {
-         "passage": 1,
-         "quote": "For the past 18 months, I have worked as an intern at Lantern Magazine"
+         "no": 134,
+         "stem": "",
+         "choices": [
+          "cooperation",
+          "operation",
+          "corporation",
+          "cooperative"
+         ],
+         "explanation": "appreciate your cooperation で「ご協力に感謝します」。",
+         "category": "語彙",
+         "whyWrong": {
+          "B": "operation は「操作・運営」。お詫びの後のお礼にならない",
+          "C": "corporation は「会社」。your corporation に感謝、は文脈に合わない",
+          "D": "形容詞。所有格 your の後には名詞が必要"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "We apologize for any inconvenience"
+          }
+         ]
         }
        ]
       },
       {
-       "no": 179,
-       "stem": "Why does Ms. Martins mention her classes?",
-       "choices": [
-        "To explain why her application is late",
-        "To ask for a change in the work schedule",
-        "To recommend a course to the company",
-        "To show that she is available during the required hours"
-       ],
-       "explanation": "授業が午後なので午前の勤務時間に合うと書いている。",
-       "category": "目的",
-       "whyWrong": {
-        "A": "締め切り（4月15日）より前の4月10日に送っている",
-        "B": "勤務時間はちょうど合うと言っており、変更は頼んでいない",
-        "C": "講座を勧めてはいない"
-       },
-       "answer": "D",
-       "evidence": [
+       "id": "p6-2",
+       "directions": "Questions 135-138 refer to the following notice.",
+       "passages": [
         {
-         "passage": 1,
-         "quote": "My classes are held in the afternoons, so the working hours suit me well."
+         "kind": "notice",
+         "title": "Notice",
+         "text": "The Greenfield Public Library is pleased to announce {{q:135}} extended opening hours. Starting on April 1, the library will remain open until 9 P.M. on weekdays. {{q:136}}, the children's reading room will now open on Sunday mornings.\n\nThese changes are the result of a survey {{q:137}} last fall, in which many residents asked for more evening access. {{q:138}}"
+        }
+       ],
+       "questions": [
+        {
+         "no": 135,
+         "stem": "",
+         "choices": [
+          "their",
+          "its",
+          "his",
+          "it"
+         ],
+         "explanation": "主語 The Greenfield Public Library（単数の組織）を受ける所有格 its。",
+         "category": "文法",
+         "whyWrong": {
+          "A": "複数を受ける所有格。主語の図書館は単数",
+          "C": "人（男性）を受ける所有格。図書館には使わない",
+          "D": "主格・目的格。名詞の前に置いて「～の」の意味にならない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "The Greenfield Public Library is pleased to announce"
+          }
+         ]
         },
         {
-         "passage": 0,
-         "quote": "Monday to Friday mornings"
+         "no": 136,
+         "stem": "",
+         "choices": [
+          "Instead",
+          "Otherwise",
+          "Nevertheless",
+          "In addition"
+         ],
+         "explanation": "平日の延長に続けて日曜朝の開館を加えているので、追加を表す In addition。",
+         "category": "語彙",
+         "whyWrong": {
+          "A": "Instead は「その代わりに」。平日の延長をやめるわけではない",
+          "B": "Otherwise は「そうでなければ」。条件の流れではない",
+          "C": "Nevertheless は「それでも」。逆接の流れではない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "the library will remain open until 9 P.M. on weekdays"
+          },
+          {
+           "passage": 0,
+           "quote": "the children's reading room will now open on Sunday mornings"
+          }
+         ]
+        },
+        {
+         "no": 137,
+         "stem": "",
+         "choices": [
+          "conducting",
+          "conducts",
+          "conducted",
+          "to conduct"
+         ],
+         "explanation": "a survey を後ろから修飾し「行われた調査」なので過去分詞 conducted。",
+         "category": "文法",
+         "whyWrong": {
+          "A": "現在分詞だと調査が「行う」側になる",
+          "B": "動詞の現在形。is the result of a survey の後にもう一つの動詞は置けない",
+          "D": "不定詞だと「これから行う調査」になり、last fall と合わない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "last fall, in which many residents asked for more evening access"
+          }
+         ]
+        },
+        {
+         "no": 138,
+         "stem": "",
+         "choices": [
+          "We thank everyone who shared their opinions.",
+          "The library will be closed permanently.",
+          "Overdue fines must be paid in cash.",
+          "However, the opening hours will remain the same."
+         ],
+         "explanation": "直前で住民の意見（調査）が変更につながったと述べているので、意見を寄せた人へのお礼が自然。",
+         "category": "文挿入",
+         "whyWrong": {
+          "B": "開館時間を延ばす知らせと矛盾する",
+          "C": "延滞料の話は調査結果の流れと関係がない",
+          "D": "開館時間を延ばすと言っているので矛盾する"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "many residents asked for more evening access"
+          }
+         ]
         }
        ]
       },
       {
-       "no": 180,
-       "stem": "What does Ms. Martins say she will do by the end of the week?",
-       "choices": [
-        "Send a writing sample",
-        "Visit the Boston office",
-        "Complete her degree",
-        "Call the hiring manager"
-       ],
-       "explanation": "文章サンプルは今週中に送ると書いている。履歴書は添付済み。",
-       "category": "詳細",
-       "whyWrong": {
-        "B": "事務所を訪ねる話はない",
-        "C": "学位は今まだ取っている途中で、今週中に終える話ではない",
-        "D": "電話する話はない"
-       },
-       "answer": "A",
-       "evidence": [
+       "id": "p6-3",
+       "directions": "Questions 139-142 refer to the following advertisement.",
+       "passages": [
         {
-         "passage": 1,
-         "quote": "I will send a writing sample by the end of this week."
+         "kind": "advertisement",
+         "title": "Advertisement",
+         "text": "Looking for a reliable moving company? Hartley Movers has helped families and businesses relocate {{q:139}} for over 20 years. Our trained staff handle every item with care, and we provide packing materials at no extra charge. {{q:140}}\n\nTo receive a free estimate, simply fill out the form on our Web site. A member of our team will {{q:141}} you within one business day. Book before the end of March and receive 15 percent off your {{q:142}} move."
+        }
+       ],
+       "questions": [
+        {
+         "no": 139,
+         "stem": "",
+         "choices": [
+          "safe",
+          "safety",
+          "safely",
+          "safest"
+         ],
+         "explanation": "動詞 relocate を修飾する副詞 safely（安全に）。",
+         "category": "文法",
+         "whyWrong": {
+          "A": "形容詞。動詞 relocate を修飾できない",
+          "B": "名詞。relocate safety（安全を移転する）は意味が通らない",
+          "D": "最上級の形容詞。動詞を修飾できない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Our trained staff handle every item with care"
+          }
+         ]
+        },
+        {
+         "no": 140,
+         "stem": "",
+         "choices": [
+          "Unfortunately, we no longer accept new customers.",
+          "The concert tickets sold out within an hour.",
+          "Please return the defective item with its receipt.",
+          "We also offer short-term storage for items that cannot be moved right away."
+         ],
+         "explanation": "直前でサービス内容（梱包資材の無料提供）を説明しているので、also で別のサービスを足す文が合う。",
+         "category": "文挿入",
+         "whyWrong": {
+          "A": "直後で見積もりと割引を案内しているので矛盾する",
+          "B": "引っ越し会社の広告と関係がない",
+          "C": "返品の案内で、引っ越しの広告と合わない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "we provide packing materials at no extra charge"
+          }
+         ]
+        },
+        {
+         "no": 141,
+         "stem": "",
+         "choices": [
+          "contacts",
+          "contact",
+          "contacted",
+          "contacting"
+         ],
+         "explanation": "助動詞 will の後は動詞の原形 contact。",
+         "category": "文法",
+         "whyWrong": {
+          "A": "三人称単数形。will の後に置けない",
+          "C": "過去形・過去分詞。will の後に置けない",
+          "D": "-ing 形。will contacting という形はない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "A member of our team will"
+          }
+         ]
+        },
+        {
+         "no": 142,
+         "stem": "",
+         "choices": [
+          "entirety",
+          "entirely",
+          "entire",
+          "enter"
+         ],
+         "explanation": "所有格 your と名詞 move の間なので形容詞 entire（全体の）。",
+         "category": "語彙",
+         "whyWrong": {
+          "A": "名詞。名詞 move の前で修飾できない",
+          "B": "副詞。名詞 move を修飾できない",
+          "D": "動詞。your と move の間に置けない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "receive 15 percent off your"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p6-4",
+       "directions": "Questions 143-146 refer to the following e-mail.",
+       "passages": [
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "Raj Patel",
+          "From": "Laura Benson, Officeline Supplies",
+          "Date": "October 6",
+          "Subject": "Your order No. 4471"
+         },
+         "text": "Dear Mr. Patel,\n\nThank you for your order of 50 office chairs (Order No. 4471). Unfortunately, the model you selected is currently out of stock {{q:143}} unexpectedly high demand. We expect to receive new stock by October 20 and will ship your order {{q:144}} after it arrives. {{q:145}}\n\nIf you would prefer not to wait, you may cancel your order and receive a full refund. Please let us know your {{q:146}} by replying to this e-mail.\n\nSincerely,\nLaura Benson\nCustomer Service, Officeline Supplies"
+        }
+       ],
+       "questions": [
+        {
+         "no": 143,
+         "stem": "",
+         "choices": [
+          "because",
+          "since",
+          "due to",
+          "so that"
+         ],
+         "explanation": "後ろが名詞句 unexpectedly high demand なので、前置詞の働きをする due to。",
+         "category": "文法",
+         "whyWrong": {
+          "A": "接続詞。後ろに節が必要（because of なら可）",
+          "B": "接続詞の since は後ろに節が必要",
+          "D": "so that は目的を表す接続詞で、後ろに節が必要"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "unexpectedly high demand"
+          }
+         ]
+        },
+        {
+         "no": 144,
+         "stem": "",
+         "choices": [
+          "immediate",
+          "immediately",
+          "immediacy",
+          "more immediate"
+         ],
+         "explanation": "after it arrives を前から修飾する副詞 immediately（届いたらすぐに）。",
+         "category": "文法",
+         "whyWrong": {
+          "A": "形容詞。動詞句や after 節を修飾できない",
+          "C": "名詞。ship your order immediacy は文にならない",
+          "D": "形容詞の比較級。動詞句を修飾できない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "will ship your order"
+          }
+         ]
+        },
+        {
+         "no": 145,
+         "stem": "",
+         "choices": [
+          "Your chairs were delivered yesterday.",
+          "Our store has moved to a new location.",
+          "As an apology for the delay, we will cover the shipping costs.",
+          "We are hiring sales staff for the holiday season."
+         ],
+         "explanation": "在庫切れで発送が遅れる連絡なので、お詫びとして送料を負担する文が流れに合う。",
+         "category": "文挿入",
+         "whyWrong": {
+          "A": "まだ発送していないので矛盾する",
+          "B": "店の移転は注文の遅れの話と関係がない",
+          "D": "求人の話は顧客への遅延連絡に合わない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Unfortunately, the model you selected is currently out of stock"
+          }
+         ]
+        },
+        {
+         "no": 146,
+         "stem": "",
+         "choices": [
+          "preference",
+          "prefer",
+          "preferable",
+          "preferably"
+         ],
+         "explanation": "所有格 your の後なので名詞 preference（希望）。",
+         "category": "語彙",
+         "whyWrong": {
+          "B": "動詞。your の後に置けない",
+          "C": "形容詞。your の後に名詞が必要",
+          "D": "副詞。your の後に置けない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "If you would prefer not to wait, you may cancel your order"
+          }
+         ]
         }
        ]
       }
      ]
     },
     {
-     "id": "p7-12",
-     "type": "double",
-     "directions": "Questions 181-185 refer to the following schedule and e-mail.",
-     "passages": [
+     "part": 7,
+     "name": "Part 7 読解",
+     "range": [
+      147,
+      200
+     ],
+     "count": 54,
+     "guideMinutes": 57,
+     "directions": "In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question.",
+     "sets": [
       {
-       "kind": "schedule",
-       "title": "Schedule",
-       "text": "Greenleaf Garden Fair — Workshop Schedule\nSaturday, June 14, Pavilion Hall",
-       "table": {
-        "headers": [
-         "Time",
-         "Workshop",
-         "Speaker",
-         "Room"
-        ],
-        "rows": [
-         [
-          "10:00–10:45 A.M.",
-          "Growing Herbs Indoors",
+       "id": "p7-01",
+       "type": "single",
+       "directions": "Questions 147-148 refer to the following text-message chain.",
+       "passages": [
+        {
+         "kind": "text-chain",
+         "title": "Text-message chain",
+         "messages": [
+          [
+           "Kenji Mori",
+           "9:12 A.M.",
+           "Hi Amy, I'm stuck in traffic on Route 9. I don't think I'll make it to the 10:00 client meeting."
+          ],
+          [
+           "Amy Clarke",
+           "9:14 A.M.",
+           "No problem. Do you want me to start without you?"
+          ],
+          [
+           "Kenji Mori",
+           "9:15 A.M.",
+           "Yes, please. The slides are in the shared folder under \"Brightway Proposal.\""
+          ],
+          [
+           "Amy Clarke",
+           "9:17 A.M.",
+           "Got it. I'll print the handouts as well."
+          ],
+          [
+           "Kenji Mori",
+           "9:18 A.M.",
+           "Thanks. I should be there by 10:30 at the latest."
+          ]
+         ]
+        }
+       ],
+       "questions": [
+        {
+         "no": 147,
+         "stem": "Why did Mr. Mori write to Ms. Clarke?",
+         "choices": [
+          "He cannot find a document.",
+          "He will be late for a meeting.",
+          "He wants to change a meeting room.",
+          "He needs directions to a client's office."
+         ],
+         "explanation": "9:12 に渋滞で10時の会議に間に合わないと書いている。",
+         "category": "目的",
+         "whyWrong": {
+          "A": "資料の場所は森さん自身が教えている",
+          "C": "会議室の変更の話は出ていない",
+          "D": "道順は聞いていない。渋滞で遅れるという連絡"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "I'm stuck in traffic on Route 9. I don't think I'll make it to the 10:00 client meeting."
+          }
+         ]
+        },
+        {
+         "no": 148,
+         "stem": "At 9:17 A.M., what does Ms. Clarke most likely mean when she writes, \"Got it\"?",
+         "choices": [
+          "She has received a package.",
+          "She has booked a taxi.",
+          "She knows where to find the presentation files.",
+          "She has finished printing the handouts."
+         ],
+         "explanation": "直前でスライドの保存場所を教えられ、それを了解した返事。",
+         "category": "意図",
+         "whyWrong": {
+          "A": "荷物の話は出ていない",
+          "B": "タクシーの話は出ていない",
+          "D": "印刷はこれからする（I'll print）"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "The slides are in the shared folder under \"Brightway Proposal.\""
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-02",
+       "type": "single",
+       "directions": "Questions 149-150 refer to the following advertisement.",
+       "passages": [
+        {
+         "kind": "advertisement",
+         "title": "Advertisement",
+         "text": "Sunrise Bakery\nGrand Opening at 52 Elm Street!\n\nCelebrate with us on Saturday, May 10. The first 100 customers will receive a free loaf of our signature sourdough bread. All cakes will be 20 percent off throughout the opening weekend.\n\nWe are open daily from 7 A.M. to 7 P.M., except Mondays. Visit www.sunrisebakery.com to order birthday cakes online."
+        }
+       ],
+       "questions": [
+        {
+         "no": 149,
+         "stem": "What is being advertised?",
+         "choices": [
+          "The opening of a new store",
+          "A cooking class",
+          "A change in business hours",
+          "A delivery service"
+         ],
+         "explanation": "Grand Opening（新規開店）の広告。",
+         "category": "目的",
+         "whyWrong": {
+          "B": "料理教室の案内はない",
+          "C": "営業時間は案内しているが、変更の知らせではない",
+          "D": "配達の話はない（ネット注文のみ）"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Grand Opening at 52 Elm Street!"
+          }
+         ]
+        },
+        {
+         "no": 150,
+         "stem": "What is indicated about Sunrise Bakery?",
+         "choices": [
+          "It sells only bread.",
+          "It is closed on Mondays.",
+          "It gives free cakes to all customers.",
+          "It opens at 8 A.M. on weekends."
+         ],
+         "explanation": "except Mondays とあるので月曜は休み。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "ケーキも売っている",
+          "C": "無料なのはパンで、先着100人だけ",
+          "D": "毎日7時開店"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "except Mondays"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-03",
+       "type": "single",
+       "directions": "Questions 151-152 refer to the following invoice.",
+       "passages": [
+        {
+         "kind": "invoice",
+         "title": "Invoice",
+         "text": "Lakeside Office Supply\n220 Harbor Road, Portland\n\nInvoice No. 58213\nDate: September 4\nBill to: Mina Ortiz, Ortiz Design Studio",
+         "table": {
+          "headers": [
+           "Item",
+           "Quantity",
+           "Amount"
+          ],
+          "rows": [
+           [
+            "Printer paper (A4, box)",
+            "10",
+            "$45.00"
+           ],
+           [
+            "Ink cartridge (black)",
+            "4",
+            "$96.00"
+           ],
+           [
+            "Desk lamp",
+            "2",
+            "$58.00"
+           ],
+           [
+            "Subtotal",
+            "",
+            "$199.00"
+           ],
+           [
+            "Delivery (free for orders over $150)",
+            "",
+            "$0.00"
+           ],
+           [
+            "Total",
+            "",
+            "$199.00"
+           ]
+          ]
+         },
+         "note": "Payment due: September 30\nNote: The desk lamps are back-ordered and will be shipped separately by September 12."
+        }
+       ],
+       "questions": [
+        {
+         "no": 151,
+         "stem": "What is true about the order?",
+         "choices": [
+          "It was paid in full on September 4.",
+          "It included color ink cartridges.",
+          "It will be delivered by Ms. Ortiz.",
+          "It qualified for free delivery."
+         ],
+         "explanation": "150ドルを超える注文は配送無料で、合計199ドルなので配送料0ドル。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "9月4日は請求書の日付。支払期限は9月30日",
+          "B": "インクは black（黒）",
+          "C": "Ortiz さんは請求先（客）で、配達する人ではない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Delivery (free for orders over $150)"
+          },
+          {
+           "passage": 0,
+           "quote": "$199.00"
+          }
+         ]
+        },
+        {
+         "no": 152,
+         "stem": "What will be sent later?",
+         "choices": [
+          "The printer paper",
+          "The ink cartridges",
+          "A receipt",
+          "The desk lamps"
+         ],
+         "explanation": "Note に、デスクランプは取り寄せ中で9月12日までに別送とある。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "別送とされているのはランプだけ",
+          "B": "別送とされているのはランプだけ",
+          "C": "領収書の話はない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "The desk lamps are back-ordered and will be shipped separately by September 12."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-04",
+       "type": "single",
+       "directions": "Questions 153-154 refer to the following online chat discussion.",
+       "passages": [
+        {
+         "kind": "chat",
+         "title": "Online chat",
+         "messages": [
+          [
+           "Lucia Ferreira",
+           "2:03 P.M.",
+           "Daniel, the projector in Room B isn't turning on. Our training session starts at 2:30."
+          ],
+          [
+           "Daniel Okafor",
+           "2:05 P.M.",
+           "Did you check the power switch on the back? It's easy to miss."
+          ],
+          [
+           "Lucia Ferreira",
+           "2:06 P.M.",
+           "Yes, I tried that."
+          ],
+          [
+           "Daniel Okafor",
+           "2:07 P.M.",
+           "Then let's move the session to Room D. It has a new projector, and nobody has booked it this afternoon."
+          ],
+          [
+           "Lucia Ferreira",
+           "2:08 P.M.",
+           "That works. I'll put a sign on the door of Room B."
+          ]
+         ]
+        }
+       ],
+       "questions": [
+        {
+         "no": 153,
+         "stem": "What problem does Ms. Ferreira have?",
+         "choices": [
+          "A room is too small.",
+          "A trainer is absent.",
+          "Some equipment is not working.",
+          "She has lost a key."
+         ],
+         "explanation": "B室のプロジェクターが点かないと書いている。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "部屋の広さの話は出ていない",
+          "B": "講師の欠席の話は出ていない",
+          "D": "鍵の話は出ていない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "the projector in Room B isn't turning on"
+          }
+         ]
+        },
+        {
+         "no": 154,
+         "stem": "At 2:06 P.M., what does Ms. Ferreira mean when she writes, \"Yes, I tried that\"?",
+         "choices": [
+          "She has already booked Room D.",
+          "She has used the projector before.",
+          "She has already made a sign.",
+          "She has already checked the switch."
+         ],
+         "explanation": "直前の「裏の電源スイッチは確認した？」への返事。",
+         "category": "意図",
+         "whyWrong": {
+          "A": "D室への移動はこの後に Okafor さんが提案する",
+          "B": "以前の使用経験の話ではない",
+          "C": "張り紙はこれから貼る（I'll put a sign）"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Did you check the power switch on the back?"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-05",
+       "type": "single",
+       "directions": "Questions 155-157 refer to the following e-mail.",
+       "passages": [
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "New employees",
+          "From": "Rachel Green, Human Resources",
+          "Date": "June 24",
+          "Subject": "Orientation Day"
+         },
+         "text": "Welcome to Norvale Engineering!\n\nYour orientation will take place on Monday, July 1, in the main conference room on the third floor. {{pos:1}} The day will begin at 9:00 A.M. with a short presentation by our CEO, followed by a tour of the facilities. {{pos:2}} Lunch will be provided in the cafeteria.\n\nIn the afternoon, you will meet with your department managers to discuss your first assignments. {{pos:3}} Please bring a photo ID so that we can issue your security badge. {{pos:4}}\n\nIf you have any questions before then, feel free to contact me at extension 214.\n\nRachel Green"
+        }
+       ],
+       "questions": [
+        {
+         "no": 155,
+         "stem": "What is the purpose of the e-mail?",
+         "choices": [
+          "To give details about an orientation event",
+          "To announce the appointment of a new CEO",
+          "To ask employees to choose a lunch menu",
+          "To explain a change in security rules"
+         ],
+         "explanation": "新入社員オリエンテーションの日時・場所・流れを知らせるメール。",
+         "category": "目的",
+         "whyWrong": {
+          "B": "CEO は説明をするだけで、新任の知らせではない",
+          "C": "昼食は用意されるだけで、選ぶよう頼んでいない",
+          "D": "警備のきまりの変更ではなく、バッジ発行の案内"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Your orientation will take place on Monday, July 1"
+          }
+         ]
+        },
+        {
+         "no": 156,
+         "stem": "What are the recipients asked to bring?",
+         "choices": [
+          "A laptop computer",
+          "A form of identification",
+          "Their own lunch",
+          "A copy of their contract"
+         ],
+         "explanation": "photo ID（写真付き身分証）を持参するよう書いている。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "パソコンの持参は書かれていない",
+          "C": "昼食は食堂で用意される",
+          "D": "契約書の持参は書かれていない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Please bring a photo ID"
+          }
+         ]
+        },
+        {
+         "no": 157,
+         "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Without one, you will not be able to enter the building after July 1.\"",
+         "choices": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+         ],
+         "explanation": "one は直前の security badge を指す。バッジ発行の文の直後 [4] が入る。",
+         "category": "文挿入",
+         "whyWrong": {
+          "A": "直前は会場の説明で、one が指すもの（バッジ）がまだ出ていない",
+          "B": "直前は CEO の説明と見学で、one が指すものがない",
+          "C": "直前は午後の面談の話で、one が指すものがない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "so that we can issue your security badge"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-06",
+       "type": "single",
+       "directions": "Questions 158-160 refer to the following article.",
+       "passages": [
+        {
+         "kind": "article",
+         "title": "Article",
+         "text": "MILLBROOK (March 12) — The city council approved a plan on Tuesday to convert the old Hamilton textile factory into a community arts center. The building, which has been empty since 2015, will include studios for local artists, a small theater, and a café.\n\nConstruction is scheduled to begin in June and is expected to take about 18 months. The project will be funded mainly by a grant from the state government, with additional support from local businesses.\n\n\"This building is part of our history,\" said Mayor Joan Pruitt. \"Giving it a new purpose will bring visitors back to the downtown area.\""
+        }
+       ],
+       "questions": [
+        {
+         "no": 158,
+         "stem": "What is the article mainly about?",
+         "choices": [
+          "The reuse of an old building",
+          "The opening of a new factory",
+          "The results of a local election",
+          "The history of the textile industry"
+         ],
+         "explanation": "使われていない工場を芸術センターに改修する計画の記事。",
+         "category": "目的",
+         "whyWrong": {
+          "B": "工場を芸術センターに変える話で、新しい工場ではない",
+          "C": "選挙の話は出ていない",
+          "D": "繊維産業の歴史の記事ではない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "to convert the old Hamilton textile factory into a community arts center"
+          }
+         ]
+        },
+        {
+         "no": 159,
+         "stem": "In paragraph 3, the word \"purpose\" is closest in meaning to",
+         "choices": [
+          "intention",
+          "use",
+          "reason",
+          "decision"
+         ],
+         "explanation": "Giving it a new purpose は「建物に新しい用途を与える」。ここでの purpose は use（用途・使い道）。",
+         "category": "語彙（同義語）",
+         "whyWrong": {
+          "A": "intention は人の「意図」。建物に意図を与える、は意味が通らない",
+          "C": "reason は「理由」。建物に新しい理由を与える、では通らない",
+          "D": "decision は「決定」。purpose の言い換えにならない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Giving it a new purpose"
+          }
+         ]
+        },
+        {
+         "no": 160,
+         "stem": "According to Mayor Pruitt, what is one expected benefit of the project?",
+         "choices": [
+          "Rents in the city will decrease.",
+          "New factory jobs will be created.",
+          "Local taxes will be reduced.",
+          "More people will visit the downtown area."
+         ],
+         "explanation": "市長は「中心街に人が戻ってくる」と述べている。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "家賃の話は出ていない",
+          "B": "工場は芸術センターになるので工場の雇用ではない",
+          "C": "税金の話は出ていない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "will bring visitors back to the downtown area"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-07",
+       "type": "single",
+       "directions": "Questions 161-163 refer to the following form.",
+       "passages": [
+        {
+         "kind": "form",
+         "title": "Form",
+         "text": "Westfield Community Center\nClass Registration Form",
+         "table": {
+          "headers": [
+           "",
+           ""
+          ],
+          "rows": [
+           [
+            "Name",
+            "Harold Kim"
+           ],
+           [
+            "Phone",
+            "555-0148"
+           ],
+           [
+            "E-mail",
+            "hkim@mailbox.net"
+           ],
+           [
+            "Class",
+            "Beginner Watercolor Painting"
+           ],
+           [
+            "Day / Time",
+            "Thursdays, 6:30–8:00 P.M."
+           ],
+           [
+            "Dates",
+            "October 3 – November 21 (8 sessions)"
+           ],
+           [
+            "Fee",
+            "$120 (Members: $96)"
+           ],
+           [
+            "Membership No.",
+            "WC-2207"
+           ],
+           [
+            "Amount paid",
+            "$96"
+           ],
+           [
+            "How did you hear about this class?",
+            "[x] Friend   [ ] Newspaper   [ ] Web site"
+           ]
+          ]
+         },
+         "note": "Materials: Students must bring their own brushes. Paper and paints are provided.\nOffice use only — Received by: T. Sato   Date: September 20"
+        }
+       ],
+       "questions": [
+        {
+         "no": 161,
+         "stem": "What is suggested about Mr. Kim?",
+         "choices": [
+          "He teaches a painting class.",
+          "He is a member of the community center.",
+          "He paid the regular fee.",
+          "He has taken the class before."
+         ],
+         "explanation": "会員番号が書かれ、支払額も会員料金の96ドル。",
+         "category": "推測",
+         "whyWrong": {
+          "A": "申込者で、講師ではない",
+          "C": "支払ったのは会員料金の96ドルで、通常料金120ドルではない",
+          "D": "以前に受けたことは書かれていない（Beginner の講座）"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "WC-2207"
+          },
+          {
+           "passage": 0,
+           "quote": "$120 (Members: $96)"
+          }
+         ]
+        },
+        {
+         "no": 162,
+         "stem": "What must students bring to the class?",
+         "choices": [
+          "Paper",
+          "Brushes",
+          "Paints",
+          "A membership card"
+         ],
+         "explanation": "Materials 欄に「筆は各自持参、紙と絵の具は用意」とある。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "紙は用意される",
+          "C": "絵の具は用意される",
+          "D": "会員証の持参は書かれていない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Students must bring their own brushes."
+          }
+         ]
+        },
+        {
+         "no": 163,
+         "stem": "How did Mr. Kim learn about the class?",
+         "choices": [
+          "From a newspaper",
+          "From an acquaintance",
+          "From a Web site",
+          "From a poster"
+         ],
+         "explanation": "Friend に印が付いている。acquaintance は「知人」。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "Newspaper には印がない",
+          "C": "Web site には印がない",
+          "D": "ポスターは選択肢にない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "[x] Friend"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-08",
+       "type": "single",
+       "directions": "Questions 164-167 refer to the following online chat discussion.",
+       "passages": [
+        {
+         "kind": "chat",
+         "title": "Online chat",
+         "messages": [
+          [
+           "Grace Liu",
+           "10:02 A.M.",
+           "Hi team, the client just asked if we can deliver the brochure designs by Thursday instead of Friday."
+          ],
+          [
+           "Omar Haddad",
+           "10:04 A.M.",
+           "The layouts are almost done. The problem is the photos. The photographer won't send the final images until Wednesday night."
+          ],
+          [
+           "Grace Liu",
+           "10:05 A.M.",
+           "Could we use the draft images for now and replace them later?"
+          ],
+          [
+           "Omar Haddad",
+           "10:06 A.M.",
+           "That's possible, but the client would have to approve the final version again."
+          ],
+          [
+           "Nina Brooks",
+           "10:08 A.M.",
+           "I can call the photographer and ask if she can send them Wednesday morning."
+          ],
+          [
+           "Grace Liu",
+           "10:09 A.M.",
+           "Please do. Let me know as soon as you hear back."
+          ],
+          [
+           "Nina Brooks",
+           "10:21 A.M.",
+           "Good news. She'll send them by 11 A.M. Wednesday."
+          ],
+          [
+           "Omar Haddad",
+           "10:22 A.M.",
+           "Great. That gives me enough time to finish everything by Thursday."
+          ]
+         ]
+        }
+       ],
+       "questions": [
+        {
+         "no": 164,
+         "stem": "What did the client request?",
+         "choices": [
+          "A lower price",
+          "Different photographs",
+          "An earlier deadline",
+          "A larger brochure"
+         ],
+         "explanation": "金曜ではなく木曜に納品できるかと聞いている。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "値段の話は出ていない",
+          "B": "写真を替えるよう頼まれてはいない",
+          "D": "大きさの話は出ていない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "deliver the brochure designs by Thursday instead of Friday"
+          }
+         ]
+        },
+        {
+         "no": 165,
+         "stem": "What is Mr. Haddad concerned about?",
+         "choices": [
+          "The quality of the layouts",
+          "The cost of printing",
+          "When some images will be available",
+          "How to contact the client"
+         ],
+         "explanation": "レイアウトはほぼ完成で、問題は写真が水曜夜まで届かないこと。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "レイアウトはほぼ完成と言っている",
+          "B": "印刷代の話は出ていない",
+          "D": "客への連絡方法の話は出ていない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "The photographer won't send the final images until Wednesday night."
+          }
+         ]
+        },
+        {
+         "no": 166,
+         "stem": "At 10:09 A.M., what does Ms. Liu mean when she writes, \"Please do\"?",
+         "choices": [
+          "She wants Mr. Haddad to use the draft images.",
+          "She wants the client to approve the layouts.",
+          "She wants Ms. Brooks to contact the photographer.",
+          "She wants to cancel the project."
+         ],
+         "explanation": "直前の「写真家に電話して頼んでみる」への返事。",
+         "category": "意図",
+         "whyWrong": {
+          "A": "仮の画像の案は10:05の話で、直前の発言ではない",
+          "B": "客の承認を求める返事ではない",
+          "D": "中止の話は出ていない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "I can call the photographer and ask if she can send them Wednesday morning."
+          }
+         ]
+        },
+        {
+         "no": 167,
+         "stem": "What will most likely happen on Thursday?",
+         "choices": [
+          "The photographer will take new photographs.",
+          "The team will meet with the client in person.",
+          "The brochures will be printed.",
+          "The designs will be delivered to the client."
+         ],
+         "explanation": "写真が水曜午前に届けば木曜までに全部仕上げられると最後に書いている。",
+         "category": "推測",
+         "whyWrong": {
+          "A": "写真は水曜に送られる。撮り直しの話はない",
+          "B": "客と会う話は出ていない",
+          "C": "納品するのはデザインで、印刷の話は出ていない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "That gives me enough time to finish everything by Thursday."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-09",
+       "type": "single",
+       "directions": "Questions 168-171 refer to the following article.",
+       "passages": [
+        {
+         "kind": "article",
+         "title": "Article",
+         "headline": "Riverton Bike Share Expands",
+         "text": "RIVERTON (August 2) — Riverton's bike-sharing program, CityCycle, will add 30 new stations across the city this fall. {{pos:1}} The program started two years ago with just 15 stations downtown, and the number of riders has grown steadily since then. {{pos:2}}\n\nAccording to program manager Felipe Ruiz, about 40 percent of riders use the bikes to commute to work. The new stations will be placed mainly near train stations and university campuses. {{pos:3}}\n\nIn addition, CityCycle will introduce electric bikes, which will cost $1 more per ride than regular bikes. {{pos:4}} Riders can check the location of available bikes using the CityCycle mobile app."
+        }
+       ],
+       "questions": [
+        {
+         "no": 168,
+         "stem": "What is the article mainly about?",
+         "choices": [
+          "The expansion of a transportation service",
+          "The opening of a new train line",
+          "A bicycle race in the city",
+          "A university's new campus"
+         ],
+         "explanation": "自転車シェアの駐輪ステーション増設と電動自転車導入の記事。",
+         "category": "目的",
+         "whyWrong": {
+          "B": "駅の近くに置く話で、新しい路線の話ではない",
+          "C": "レースの話は出ていない",
+          "D": "大学は設置場所として出るだけ"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "will add 30 new stations across the city this fall"
+          }
+         ]
+        },
+        {
+         "no": 169,
+         "stem": "What is indicated about CityCycle?",
+         "choices": [
+          "It has operated for ten years.",
+          "It is used mainly by tourists.",
+          "It will close its downtown stations.",
+          "It began with 15 stations."
+         ],
+         "explanation": "2年前に中心街の15か所で始まったとある。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "始まったのは2年前",
+          "B": "通勤に使う人が約4割で、観光客が主とは書かれていない",
+          "C": "中心街を閉じる話はない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "The program started two years ago with just 15 stations downtown"
+          }
+         ]
+        },
+        {
+         "no": 170,
+         "stem": "In paragraph 3, the word \"introduce\" is closest in meaning to",
+         "choices": [
+          "present",
+          "suggest",
+          "bring in",
+          "describe"
+         ],
+         "explanation": "will introduce electric bikes は「電動自転車を導入する」。bring in（取り入れる）が近い。",
+         "category": "語彙（同義語）",
+         "whyWrong": {
+          "A": "present は「（人を）紹介する・発表する」。新しい自転車を使い始める意味にならない",
+          "B": "suggest は「提案する」。導入が決まっている文と合わない",
+          "D": "describe は「説明する」。料金まで決まった導入の話と合わない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "CityCycle will introduce electric bikes"
+          }
+         ]
+        },
+        {
+         "no": 171,
+         "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Last month alone, riders took more than 25,000 trips.\"",
+         "choices": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+         ],
+         "explanation": "利用者が着実に増えたという文の直後 [2] に、具体的な利用回数を続けるのが自然。",
+         "category": "文挿入",
+         "whyWrong": {
+          "A": "直前は増設の予定で、利用の伸びの話がまだ出ていない",
+          "C": "直前は新しい場所の説明で、利用回数とつながらない",
+          "D": "直前は電動自転車の料金の話で、利用回数とつながらない"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "the number of riders has grown steadily since then"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-10",
+       "type": "single",
+       "directions": "Questions 172-175 refer to the following letter.",
+       "passages": [
+        {
+         "kind": "letter",
+         "title": "Letter",
+         "text": "Dear Ms. Hayashi,\n\nThank you for staying at the Bayview Hotel during your business trip last week. We were sorry to read in your comment card that the air conditioner in your room was noisy at night. Our maintenance team inspected the unit the following morning and replaced a faulty fan.\n\nAs a token of our appreciation for your feedback, we have enclosed a voucher for one free night at any Bayview Hotel location. The voucher is valid until the end of next June and can be used on any day except national holidays.\n\nWe hope to welcome you again soon.\n\nSincerely,\nThomas Reed\nGuest Relations Manager"
+        }
+       ],
+       "questions": [
+        {
+         "no": 172,
+         "stem": "Why was the letter written?",
+         "choices": [
+          "To confirm a hotel reservation",
+          "To announce the opening of a new hotel",
+          "To request payment for a stay",
+          "To respond to a guest's complaint"
+         ],
+         "explanation": "コメントカードに書かれた苦情（騒音）への対応とお礼の手紙。",
+         "category": "目的",
+         "whyWrong": {
+          "A": "予約の確認ではない",
+          "B": "新しいホテルの知らせではない",
+          "C": "支払いの請求ではない（無料宿泊券を送っている）"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "We were sorry to read in your comment card"
+          }
+         ]
+        },
+        {
+         "no": 173,
+         "stem": "What problem did Ms. Hayashi report?",
+         "choices": [
+          "Her room was too cold.",
+          "The staff were unfriendly.",
+          "Her bill was incorrect.",
+          "A device in her room made noise."
+         ],
+         "explanation": "エアコンが夜うるさかったと書いていた。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "寒さではなく音の問題",
+          "B": "従業員の態度の話は出ていない",
+          "C": "請求の誤りの話は出ていない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "the air conditioner in your room was noisy at night"
+          }
+         ]
+        },
+        {
+         "no": 174,
+         "stem": "What was included with the letter?",
+         "choices": [
+          "A refund check",
+          "A hotel brochure",
+          "A voucher",
+          "A survey form"
+         ],
+         "explanation": "we have enclosed a voucher（宿泊券を同封）とある。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "返金の小切手は同封していない",
+          "B": "パンフレットは同封していない",
+          "D": "アンケート用紙は同封していない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "we have enclosed a voucher"
+          }
+         ]
+        },
+        {
+         "no": 175,
+         "stem": "What is a condition of using the voucher?",
+         "choices": [
+          "It can be used only at the hotel where she stayed.",
+          "It must be used within one month.",
+          "It can be used only on weekends.",
+          "It cannot be used on national holidays."
+         ],
+         "explanation": "except national holidays（祝日を除く）とある。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "any Bayview Hotel location（どの店舗でも）使える",
+          "B": "期限は来年6月末まで",
+          "C": "祝日以外ならどの日でも使える"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "can be used on any day except national holidays"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-11",
+       "type": "double",
+       "directions": "Questions 176-180 refer to the following advertisement and e-mail.",
+       "passages": [
+        {
+         "kind": "advertisement",
+         "title": "Advertisement",
+         "text": "Kestrel Publishing is seeking a part-time Editorial Assistant for our Boston office.\n\nResponsibilities include proofreading manuscripts, organizing author files, and scheduling meetings.\n\nRequirements:\n- At least one year of experience in publishing or a related field\n- Excellent written English\n- Familiarity with spreadsheet software\n\nWorking hours: 20 hours per week, Monday to Friday mornings\n\nTo apply, send a résumé and a short writing sample to jobs@kestrelpub.com by April 15."
+        },
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "jobs@kestrelpub.com",
+          "From": "Sofia Martins",
+          "Date": "April 10",
+          "Subject": "Editorial Assistant position"
+         },
+         "text": "Dear Hiring Manager,\n\nI am writing to apply for the part-time Editorial Assistant position advertised on your Web site. For the past 18 months, I have worked as an intern at Lantern Magazine, where I proofread articles and managed the editors' schedules.\n\nI am currently completing a master's degree in English literature. My classes are held in the afternoons, so the working hours suit me well.\n\nI have attached my résumé. I will send a writing sample by the end of this week.\n\nSincerely,\nSofia Martins"
+        }
+       ],
+       "questions": [
+        {
+         "no": 176,
+         "stem": "What is NOT mentioned as a responsibility of the position?",
+         "choices": [
+          "Proofreading manuscripts",
+          "Organizing author files",
+          "Scheduling meetings",
+          "Designing book covers"
+         ],
+         "explanation": "表紙のデザインは仕事内容に書かれていない。",
+         "category": "NOT問題",
+         "whyWrong": {
+          "A": "仕事内容に書かれている",
+          "B": "仕事内容に書かれている",
+          "C": "仕事内容に書かれている"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Responsibilities include proofreading manuscripts, organizing author files, and scheduling meetings."
+          }
+         ]
+        },
+        {
+         "no": 177,
+         "stem": "In the advertisement, the word \"familiarity\" in paragraph 3 is closest in meaning to",
+         "choices": [
+          "friendship",
+          "popularity",
+          "knowledge",
+          "similarity"
+         ],
+         "explanation": "Familiarity with spreadsheet software は「表計算ソフトを使い慣れていること」。knowledge（知識・心得）が近い。",
+         "category": "語彙（同義語）",
+         "whyWrong": {
+          "A": "friendship は人との「親しさ」。ソフトとの関係には使わない",
+          "B": "popularity は「人気」。応募者の条件にならない",
+          "D": "similarity は「似ていること」。familiar（よく知っている）とは別の意味"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Familiarity with spreadsheet software"
+          }
+         ]
+        },
+        {
+         "no": 178,
+         "stem": "How does Ms. Martins meet one of the requirements?",
+         "choices": [
+          "She has more than one year of relevant experience.",
+          "She lives near the Boston office.",
+          "She has already earned a master's degree.",
+          "She has created spreadsheet software."
+         ],
+         "explanation": "広告は1年以上の経験が必要。メールで18か月のインターン経験を書いている（2文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "B": "住んでいる場所は書かれていない",
+          "C": "修士は今まだ取っている途中（currently completing）",
+          "D": "ソフトを作った話はない。条件は使い慣れていること"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "At least one year of experience in publishing or a related field"
+          },
+          {
+           "passage": 1,
+           "quote": "For the past 18 months, I have worked as an intern at Lantern Magazine"
+          }
+         ]
+        },
+        {
+         "no": 179,
+         "stem": "Why does Ms. Martins mention her classes?",
+         "choices": [
+          "To explain why her application is late",
+          "To ask for a change in the work schedule",
+          "To recommend a course to the company",
+          "To show that she is available during the required hours"
+         ],
+         "explanation": "授業が午後なので午前の勤務時間に合うと書いている。",
+         "category": "目的",
+         "whyWrong": {
+          "A": "締め切り（4月15日）より前の4月10日に送っている",
+          "B": "勤務時間はちょうど合うと言っており、変更は頼んでいない",
+          "C": "講座を勧めてはいない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 1,
+           "quote": "My classes are held in the afternoons, so the working hours suit me well."
+          },
+          {
+           "passage": 0,
+           "quote": "Monday to Friday mornings"
+          }
+         ]
+        },
+        {
+         "no": 180,
+         "stem": "What does Ms. Martins say she will do by the end of the week?",
+         "choices": [
+          "Send a writing sample",
+          "Visit the Boston office",
+          "Complete her degree",
+          "Call the hiring manager"
+         ],
+         "explanation": "文章サンプルは今週中に送ると書いている。履歴書は添付済み。",
+         "category": "詳細",
+         "whyWrong": {
+          "B": "事務所を訪ねる話はない",
+          "C": "学位は今まだ取っている途中で、今週中に終える話ではない",
+          "D": "電話する話はない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 1,
+           "quote": "I will send a writing sample by the end of this week."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "p7-12",
+       "type": "double",
+       "directions": "Questions 181-185 refer to the following schedule and e-mail.",
+       "passages": [
+        {
+         "kind": "schedule",
+         "title": "Schedule",
+         "text": "Greenleaf Garden Fair — Workshop Schedule\nSaturday, June 14, Pavilion Hall",
+         "table": {
+          "headers": [
+           "Time",
+           "Workshop",
+           "Speaker",
+           "Room"
+          ],
+          "rows": [
+           [
+            "10:00–10:45 A.M.",
+            "Growing Herbs Indoors",
+            "Ellen Walsh",
+            "Room 1"
+           ],
+           [
+            "11:00–11:45 A.M.",
+            "Composting for Beginners",
+            "Marcus Bell",
+            "Room 2"
+           ],
+           [
+            "1:00–1:45 P.M.",
+            "Designing Small Gardens",
+            "Priya Nair",
+            "Room 1"
+           ],
+           [
+            "2:00–2:45 P.M.",
+            "Caring for Fruit Trees",
+            "Marcus Bell",
+            "Room 2"
+           ]
+          ]
+         },
+         "note": "All workshops are free, but seating is limited. Registration opens 30 minutes before each session at the information desk."
+        },
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "Kevin Yates",
+          "From": "Priya Nair",
+          "Date": "June 9",
+          "Subject": "My workshop"
+         },
+         "text": "Hi Kevin,\n\nI'm afraid I have a scheduling conflict on the morning of June 14 and won't be able to arrive until around 12:30. Fortunately, my session is in the afternoon, so this should not affect my presentation.\n\nHowever, I won't be able to help set up the display tables in the morning as I had promised. Could someone else take my place? Also, I'll need a projector for my slides.\n\nThanks,\nPriya"
+        }
+       ],
+       "questions": [
+        {
+         "no": 181,
+         "stem": "What is indicated about the workshops?",
+         "choices": [
+          "They require online reservations.",
+          "They are all held in Room 1.",
+          "They do not charge an admission fee.",
+          "They each last two hours."
+         ],
+         "explanation": "All workshops are free とある。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "受付は当日、案内所で行う",
+          "B": "Room 2 の回もある",
+          "D": "どの回も45分"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "All workshops are free, but seating is limited."
+          }
+         ]
+        },
+        {
+         "no": 182,
+         "stem": "Who will lead more than one workshop?",
+         "choices": [
           "Ellen Walsh",
-          "Room 1"
-         ],
-         [
-          "11:00–11:45 A.M.",
-          "Composting for Beginners",
-          "Marcus Bell",
-          "Room 2"
-         ],
-         [
-          "1:00–1:45 P.M.",
-          "Designing Small Gardens",
           "Priya Nair",
-          "Room 1"
-         ],
-         [
-          "2:00–2:45 P.M.",
-          "Caring for Fruit Trees",
           "Marcus Bell",
-          "Room 2"
+          "Kevin Yates"
+         ],
+         "explanation": "Marcus Bell は11時と2時の2回担当。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "担当は10時の1回だけ",
+          "B": "担当は1時の1回だけ",
+          "D": "Yates さんはメールの宛先（主催側）で、講師ではない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Composting for Beginners"
+          },
+          {
+           "passage": 0,
+           "quote": "Caring for Fruit Trees"
+          }
          ]
-        ]
-       },
-       "note": "All workshops are free, but seating is limited. Registration opens 30 minutes before each session at the information desk."
-      },
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "Kevin Yates",
-        "From": "Priya Nair",
-        "Date": "June 9",
-        "Subject": "My workshop"
-       },
-       "text": "Hi Kevin,\n\nI'm afraid I have a scheduling conflict on the morning of June 14 and won't be able to arrive until around 12:30. Fortunately, my session is in the afternoon, so this should not affect my presentation.\n\nHowever, I won't be able to help set up the display tables in the morning as I had promised. Could someone else take my place? Also, I'll need a projector for my slides.\n\nThanks,\nPriya"
-      }
-     ],
-     "questions": [
-      {
-       "no": 181,
-       "stem": "What is indicated about the workshops?",
-       "choices": [
-        "They require online reservations.",
-        "They are all held in Room 1.",
-        "They do not charge an admission fee.",
-        "They each last two hours."
-       ],
-       "explanation": "All workshops are free とある。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "受付は当日、案内所で行う",
-        "B": "Room 2 の回もある",
-        "D": "どの回も45分"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "All workshops are free, but seating is limited."
-        }
-       ]
-      },
-      {
-       "no": 182,
-       "stem": "Who will lead more than one workshop?",
-       "choices": [
-        "Ellen Walsh",
-        "Priya Nair",
-        "Marcus Bell",
-        "Kevin Yates"
-       ],
-       "explanation": "Marcus Bell は11時と2時の2回担当。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "担当は10時の1回だけ",
-        "B": "担当は1時の1回だけ",
-        "D": "Yates さんはメールの宛先（主催側）で、講師ではない"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Composting for Beginners"
         },
         {
-         "passage": 0,
-         "quote": "Caring for Fruit Trees"
-        }
-       ]
-      },
-      {
-       "no": 183,
-       "stem": "What time does Ms. Nair's workshop begin?",
-       "choices": [
-        "10:00 A.M.",
-        "1:00 P.M.",
-        "11:00 A.M.",
-        "2:00 P.M."
-       ],
-       "explanation": "スケジュールの Priya Nair の欄は1:00–1:45 P.M.。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "10時は Walsh さんの回",
-        "C": "11時は Bell さんの回",
-        "D": "2時は Bell さんの回"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "1:00–1:45 P.M."
-        }
-       ]
-      },
-      {
-       "no": 184,
-       "stem": "What did Ms. Nair originally agree to do?",
-       "choices": [
-        "Register attendees",
-        "Help set up tables",
-        "Bring a projector",
-        "Lead two sessions"
-       ],
-       "explanation": "as I had promised とあり、展示台の設営を手伝う約束をしていた。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "受付を手伝う約束は書かれていない",
-        "C": "プロジェクターは用意してほしいと頼んでいる側",
-        "D": "担当は1回だけ"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 1,
-         "quote": "I won't be able to help set up the display tables in the morning as I had promised"
-        }
-       ]
-      },
-      {
-       "no": 185,
-       "stem": "When will registration open for Ms. Nair's workshop?",
-       "choices": [
-        "At 12:30 P.M.",
-        "At 10:00 A.M.",
-        "At 12:00 P.M.",
-        "At 1:00 P.M."
-       ],
-       "explanation": "受付は各回の30分前。Nair さんの回は1:00開始なので12:30（2文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "B": "10時は最初の回の開始時刻",
-        "C": "30分前ではなく1時間前になる",
-        "D": "1:00は開始時刻で、受付はその30分前"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Registration opens 30 minutes before each session at the information desk."
+         "no": 183,
+         "stem": "What time does Ms. Nair's workshop begin?",
+         "choices": [
+          "10:00 A.M.",
+          "1:00 P.M.",
+          "11:00 A.M.",
+          "2:00 P.M."
+         ],
+         "explanation": "スケジュールの Priya Nair の欄は1:00–1:45 P.M.。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "10時は Walsh さんの回",
+          "C": "11時は Bell さんの回",
+          "D": "2時は Bell さんの回"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "1:00–1:45 P.M."
+          }
+         ]
         },
         {
-         "passage": 0,
-         "quote": "1:00–1:45 P.M."
+         "no": 184,
+         "stem": "What did Ms. Nair originally agree to do?",
+         "choices": [
+          "Register attendees",
+          "Help set up tables",
+          "Bring a projector",
+          "Lead two sessions"
+         ],
+         "explanation": "as I had promised とあり、展示台の設営を手伝う約束をしていた。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "受付を手伝う約束は書かれていない",
+          "C": "プロジェクターは用意してほしいと頼んでいる側",
+          "D": "担当は1回だけ"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 1,
+           "quote": "I won't be able to help set up the display tables in the morning as I had promised"
+          }
+         ]
+        },
+        {
+         "no": 185,
+         "stem": "When will registration open for Ms. Nair's workshop?",
+         "choices": [
+          "At 12:30 P.M.",
+          "At 10:00 A.M.",
+          "At 12:00 P.M.",
+          "At 1:00 P.M."
+         ],
+         "explanation": "受付は各回の30分前。Nair さんの回は1:00開始なので12:30（2文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "B": "10時は最初の回の開始時刻",
+          "C": "30分前ではなく1時間前になる",
+          "D": "1:00は開始時刻で、受付はその30分前"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Registration opens 30 minutes before each session at the information desk."
+          },
+          {
+           "passage": 0,
+           "quote": "1:00–1:45 P.M."
+          }
+         ]
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "p7-13",
-     "type": "triple",
-     "directions": "Questions 186-190 refer to the following Web page, booking confirmation, and e-mail.",
-     "passages": [
+      },
       {
-       "kind": "webpage",
-       "title": "Web page",
-       "text": "Harborview Boat Tours",
-       "table": {
-        "headers": [
-         "Tour",
-         "Duration",
-         "Price per adult",
-         "Includes"
-        ],
-        "rows": [
-         [
+       "id": "p7-13",
+       "type": "triple",
+       "directions": "Questions 186-190 refer to the following Web page, booking confirmation, and e-mail.",
+       "passages": [
+        {
+         "kind": "webpage",
+         "title": "Web page",
+         "text": "Harborview Boat Tours",
+         "table": {
+          "headers": [
+           "Tour",
+           "Duration",
+           "Price per adult",
+           "Includes"
+          ],
+          "rows": [
+           [
+            "Sunset Cruise",
+            "1.5 hours",
+            "$40",
+            "Light snacks"
+           ],
+           [
+            "Island Lunch Tour",
+            "4 hours",
+            "$85",
+            "Lunch at Pine Island"
+           ],
+           [
+            "Whale Watching",
+            "3 hours",
+            "$70",
+            "Expert guide"
+           ]
+          ]
+         },
+         "note": "Children aged 12 and under receive a 50% discount on all tours. Groups of 10 or more should call our office to arrange a private boat."
+        },
+        {
+         "kind": "form",
+         "title": "Booking confirmation",
+         "text": "Harborview Boat Tours — Booking Confirmation",
+         "table": {
+          "headers": [
+           "",
+           ""
+          ],
+          "rows": [
+           [
+            "Confirmation No.",
+            "HB-3391"
+           ],
+           [
+            "Name",
+            "Chen Wei"
+           ],
+           [
+            "Tour",
+            "Island Lunch Tour"
+           ],
+           [
+            "Date / Time",
+            "July 19, 9:00 A.M."
+           ],
+           [
+            "Guests",
+            "2 adults, 1 child (age 8)"
+           ],
+           [
+            "Total",
+            "$212.50"
+           ],
+           [
+            "Payment",
+            "Credit card (paid)"
+           ]
+          ]
+         },
+         "note": "Cancellations made at least 48 hours in advance receive a full refund."
+        },
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "info@harborviewtours.com",
+          "From": "Chen Wei",
+          "Date": "July 15",
+          "Subject": "Booking HB-3391"
+         },
+         "text": "Hello,\n\nI have a booking for July 19 (HB-3391). My sister and her husband have decided to join us, so we will now be four adults and one child. Could you add them to the same tour?\n\nAlso, my son has a peanut allergy. Could you let me know whether the meal can be prepared without peanuts?\n\nThank you,\nChen Wei"
+        }
+       ],
+       "questions": [
+        {
+         "no": 186,
+         "stem": "Which tour is the shortest?",
+         "choices": [
           "Sunset Cruise",
-          "1.5 hours",
-          "$40",
-          "Light snacks"
-         ],
-         [
           "Island Lunch Tour",
-          "4 hours",
-          "$85",
-          "Lunch at Pine Island"
-         ],
-         [
           "Whale Watching",
-          "3 hours",
-          "$70",
-          "Expert guide"
+          "A private boat tour"
+         ],
+         "explanation": "所要時間は Sunset Cruise の1.5時間がいちばん短い。",
+         "category": "詳細",
+         "whyWrong": {
+          "B": "4時間でいちばん長い",
+          "C": "3時間",
+          "D": "貸切は10人以上の団体向けの手配で、所要時間は書かれていない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "1.5 hours"
+          }
          ]
-        ]
-       },
-       "note": "Children aged 12 and under receive a 50% discount on all tours. Groups of 10 or more should call our office to arrange a private boat."
-      },
-      {
-       "kind": "form",
-       "title": "Booking confirmation",
-       "text": "Harborview Boat Tours — Booking Confirmation",
-       "table": {
-        "headers": [
-         "",
-         ""
-        ],
-        "rows": [
-         [
-          "Confirmation No.",
-          "HB-3391"
+        },
+        {
+         "no": 187,
+         "stem": "What is suggested about Mr. Chen's booking?",
+         "choices": [
+          "It is for a private boat.",
+          "It was paid for at the dock.",
+          "A discount was applied for one guest.",
+          "It includes an expert guide."
          ],
-         [
-          "Name",
-          "Chen Wei"
-         ],
-         [
-          "Tour",
-          "Island Lunch Tour"
-         ],
-         [
-          "Date / Time",
-          "July 19, 9:00 A.M."
-         ],
-         [
-          "Guests",
-          "2 adults, 1 child (age 8)"
-         ],
-         [
-          "Total",
-          "$212.50"
-         ],
-         [
-          "Payment",
-          "Credit card (paid)"
+         "explanation": "8歳の子どもは半額。85×2＋42.50＝212.50ドルで、割引が反映されている（2文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "A": "3人なので貸切（10人以上）ではない",
+          "B": "クレジットカードで支払い済み",
+          "D": "専門ガイドは Whale Watching の内容"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Children aged 12 and under receive a 50% discount on all tours."
+          },
+          {
+           "passage": 1,
+           "quote": "2 adults, 1 child (age 8)"
+          },
+          {
+           "passage": 1,
+           "quote": "$212.50"
+          }
          ]
-        ]
-       },
-       "note": "Cancellations made at least 48 hours in advance receive a full refund."
-      },
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "info@harborviewtours.com",
-        "From": "Chen Wei",
-        "Date": "July 15",
-        "Subject": "Booking HB-3391"
-       },
-       "text": "Hello,\n\nI have a booking for July 19 (HB-3391). My sister and her husband have decided to join us, so we will now be four adults and one child. Could you add them to the same tour?\n\nAlso, my son has a peanut allergy. Could you let me know whether the meal can be prepared without peanuts?\n\nThank you,\nChen Wei"
-      }
-     ],
-     "questions": [
-      {
-       "no": 186,
-       "stem": "Which tour is the shortest?",
-       "choices": [
-        "Sunset Cruise",
-        "Island Lunch Tour",
-        "Whale Watching",
-        "A private boat tour"
-       ],
-       "explanation": "所要時間は Sunset Cruise の1.5時間がいちばん短い。",
-       "category": "詳細",
-       "whyWrong": {
-        "B": "4時間でいちばん長い",
-        "C": "3時間",
-        "D": "貸切は10人以上の団体向けの手配で、所要時間は書かれていない"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "1.5 hours"
-        }
-       ]
-      },
-      {
-       "no": 187,
-       "stem": "What is suggested about Mr. Chen's booking?",
-       "choices": [
-        "It is for a private boat.",
-        "It was paid for at the dock.",
-        "A discount was applied for one guest.",
-        "It includes an expert guide."
-       ],
-       "explanation": "8歳の子どもは半額。85×2＋42.50＝212.50ドルで、割引が反映されている（2文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "A": "3人なので貸切（10人以上）ではない",
-        "B": "クレジットカードで支払い済み",
-        "D": "専門ガイドは Whale Watching の内容"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Children aged 12 and under receive a 50% discount on all tours."
         },
         {
-         "passage": 1,
-         "quote": "2 adults, 1 child (age 8)"
+         "no": 188,
+         "stem": "Why did Mr. Chen send the e-mail?",
+         "choices": [
+          "To change the number of people in his group",
+          "To cancel his booking",
+          "To change the date of the tour",
+          "To ask about parking near the dock"
+         ],
+         "explanation": "姉夫婦が加わり大人4人・子ども1人になると連絡している。",
+         "category": "目的",
+         "whyWrong": {
+          "B": "取り消しではなく人数を増やす連絡",
+          "C": "日付は7月19日のまま",
+          "D": "駐車場の話は出ていない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 2,
+           "quote": "so we will now be four adults and one child"
+          }
+         ]
         },
         {
-         "passage": 1,
-         "quote": "$212.50"
-        }
-       ]
-      },
-      {
-       "no": 188,
-       "stem": "Why did Mr. Chen send the e-mail?",
-       "choices": [
-        "To change the number of people in his group",
-        "To cancel his booking",
-        "To change the date of the tour",
-        "To ask about parking near the dock"
-       ],
-       "explanation": "姉夫婦が加わり大人4人・子ども1人になると連絡している。",
-       "category": "目的",
-       "whyWrong": {
-        "B": "取り消しではなく人数を増やす連絡",
-        "C": "日付は7月19日のまま",
-        "D": "駐車場の話は出ていない"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 2,
-         "quote": "so we will now be four adults and one child"
-        }
-       ]
-      },
-      {
-       "no": 189,
-       "stem": "What does Mr. Chen ask about?",
-       "choices": [
-        "The food served during the tour",
-        "The price of the snacks",
-        "The language of the guide",
-        "The departure location"
-       ],
-       "explanation": "ピーナッツを使わずに食事を用意できるかを聞いている。Island Lunch Tour には昼食が付く。",
-       "category": "詳細",
-       "whyWrong": {
-        "B": "軽食は Sunset Cruise の内容で、値段も聞いていない",
-        "C": "ガイドの言語は聞いていない",
-        "D": "出発場所は聞いていない"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 2,
-         "quote": "Could you let me know whether the meal can be prepared without peanuts?"
-        }
-       ]
-      },
-      {
-       "no": 190,
-       "stem": "How much will Mr. Chen most likely pay for the additional guests?",
-       "choices": [
-        "$85",
-        "$127.50",
-        "$212.50",
-        "$170"
-       ],
-       "explanation": "追加は大人2人で、Island Lunch Tour は大人1人85ドル。85×2＝170ドル（3文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "A": "大人1人分",
-        "B": "大人1人＋子ども1人分。追加は大人2人",
-        "C": "最初の予約の合計"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 2,
-         "quote": "My sister and her husband have decided to join us"
+         "no": 189,
+         "stem": "What does Mr. Chen ask about?",
+         "choices": [
+          "The food served during the tour",
+          "The price of the snacks",
+          "The language of the guide",
+          "The departure location"
+         ],
+         "explanation": "ピーナッツを使わずに食事を用意できるかを聞いている。Island Lunch Tour には昼食が付く。",
+         "category": "詳細",
+         "whyWrong": {
+          "B": "軽食は Sunset Cruise の内容で、値段も聞いていない",
+          "C": "ガイドの言語は聞いていない",
+          "D": "出発場所は聞いていない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 2,
+           "quote": "Could you let me know whether the meal can be prepared without peanuts?"
+          }
+         ]
         },
         {
-         "passage": 0,
-         "quote": "$85"
-        },
-        {
-         "passage": 1,
-         "quote": "Island Lunch Tour"
+         "no": 190,
+         "stem": "How much will Mr. Chen most likely pay for the additional guests?",
+         "choices": [
+          "$85",
+          "$127.50",
+          "$212.50",
+          "$170"
+         ],
+         "explanation": "追加は大人2人で、Island Lunch Tour は大人1人85ドル。85×2＝170ドル（3文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "A": "大人1人分",
+          "B": "大人1人＋子ども1人分。追加は大人2人",
+          "C": "最初の予約の合計"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 2,
+           "quote": "My sister and her husband have decided to join us"
+          },
+          {
+           "passage": 0,
+           "quote": "$85"
+          },
+          {
+           "passage": 1,
+           "quote": "Island Lunch Tour"
+          }
+         ]
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "p7-14",
-     "type": "triple",
-     "directions": "Questions 191-195 refer to the following memo, survey results, and e-mail.",
-     "passages": [
-      {
-       "kind": "memo",
-       "title": "Memo",
-       "header": {
-        "To": "All employees",
-        "From": "Helen Ward, Office Manager",
-        "Date": "February 3",
-        "Subject": "Cafeteria menu survey"
-       },
-       "text": "Our cafeteria contract with FreshPlate Catering ends in March, and we are considering changes to the lunch menu. Please complete the short online survey by February 14. The three most requested options will be added to the menu starting in April."
       },
       {
-       "kind": "table",
-       "title": "Survey results",
-       "text": "Cafeteria Menu Survey — Results (310 respondents; more than one choice allowed)",
-       "table": {
-        "headers": [
-         "Option",
-         "Votes"
-        ],
-        "rows": [
-         [
+       "id": "p7-14",
+       "type": "triple",
+       "directions": "Questions 191-195 refer to the following memo, survey results, and e-mail.",
+       "passages": [
+        {
+         "kind": "memo",
+         "title": "Memo",
+         "header": {
+          "To": "All employees",
+          "From": "Helen Ward, Office Manager",
+          "Date": "February 3",
+          "Subject": "Cafeteria menu survey"
+         },
+         "text": "Our cafeteria contract with FreshPlate Catering ends in March, and we are considering changes to the lunch menu. Please complete the short online survey by February 14. The three most requested options will be added to the menu starting in April."
+        },
+        {
+         "kind": "table",
+         "title": "Survey results",
+         "text": "Cafeteria Menu Survey — Results (310 respondents; more than one choice allowed)",
+         "table": {
+          "headers": [
+           "Option",
+           "Votes"
+          ],
+          "rows": [
+           [
+            "Vegetarian curry",
+            "142"
+           ],
+           [
+            "Salad bar",
+            "128"
+           ],
+           [
+            "Noodle soup",
+            "117"
+           ],
+           [
+            "Grilled fish set",
+            "96"
+           ],
+           [
+            "Sandwich station",
+            "64"
+           ]
+          ]
+         }
+        },
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "Paul Grant, FreshPlate Catering",
+          "From": "Helen Ward",
+          "Date": "February 20",
+          "Subject": "Survey results"
+         },
+         "text": "Dear Mr. Grant,\n\nThank you for agreeing to renew our contract for another year. Attached are the results of our employee survey. As discussed, the top three options will be offered starting April 1.\n\nOne concern raised in the comments was that the cafeteria becomes very crowded between 12:00 and 12:30. Would it be possible to open 30 minutes earlier than we do now, at 11:00?\n\nBest regards,\nHelen Ward"
+        }
+       ],
+       "questions": [
+        {
+         "no": 191,
+         "stem": "Why was the memo sent?",
+         "choices": [
+          "To ask employees to give their opinions",
+          "To announce the closing of the cafeteria",
+          "To introduce a new office manager",
+          "To explain a change in lunch prices"
+         ],
+         "explanation": "アンケートへの回答をお願いしている。",
+         "category": "目的",
+         "whyWrong": {
+          "B": "終わるのは業者との契約で、食堂の閉鎖ではない",
+          "C": "新しい事務長の紹介ではない",
+          "D": "値段の話は出ていない"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "Please complete the short online survey by February 14."
+          }
+         ]
+        },
+        {
+         "no": 192,
+         "stem": "In the e-mail, the word \"raised\" in paragraph 2 is closest in meaning to",
+         "choices": [
+          "lifted",
+          "increased",
+          "collected",
+          "mentioned"
+         ],
+         "explanation": "One concern raised in the comments は「コメントで出された（挙げられた）懸念」。mentioned が近い。",
+         "category": "語彙（同義語）",
+         "whyWrong": {
+          "A": "lifted は物を「持ち上げる」。懸念には使わない",
+          "B": "increased は量や値段を「上げる」。懸念が増えた話ではない",
+          "C": "collected は「集めた」（raise money の意味）。ここは意見を出した意味"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 2,
+           "quote": "One concern raised in the comments"
+          }
+         ]
+        },
+        {
+         "no": 193,
+         "stem": "Which option will NOT be added to the menu?",
+         "choices": [
           "Vegetarian curry",
-          "142"
-         ],
-         [
-          "Salad bar",
-          "128"
-         ],
-         [
-          "Noodle soup",
-          "117"
-         ],
-         [
           "Grilled fish set",
-          "96"
+          "Salad bar",
+          "Noodle soup"
          ],
-         [
-          "Sandwich station",
-          "64"
+         "explanation": "上位3つ（カレー・サラダバー・ヌードルスープ）だけが追加される。焼き魚定食は4位（2文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "A": "1位なので追加される",
+          "C": "2位なので追加される",
+          "D": "3位なので追加される"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "The three most requested options will be added to the menu"
+          },
+          {
+           "passage": 1,
+           "quote": "Grilled fish set"
+          }
          ]
-        ]
-       }
-      },
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "Paul Grant, FreshPlate Catering",
-        "From": "Helen Ward",
-        "Date": "February 20",
-        "Subject": "Survey results"
-       },
-       "text": "Dear Mr. Grant,\n\nThank you for agreeing to renew our contract for another year. Attached are the results of our employee survey. As discussed, the top three options will be offered starting April 1.\n\nOne concern raised in the comments was that the cafeteria becomes very crowded between 12:00 and 12:30. Would it be possible to open 30 minutes earlier than we do now, at 11:00?\n\nBest regards,\nHelen Ward"
-      }
-     ],
-     "questions": [
-      {
-       "no": 191,
-       "stem": "Why was the memo sent?",
-       "choices": [
-        "To ask employees to give their opinions",
-        "To announce the closing of the cafeteria",
-        "To introduce a new office manager",
-        "To explain a change in lunch prices"
-       ],
-       "explanation": "アンケートへの回答をお願いしている。",
-       "category": "目的",
-       "whyWrong": {
-        "B": "終わるのは業者との契約で、食堂の閉鎖ではない",
-        "C": "新しい事務長の紹介ではない",
-        "D": "値段の話は出ていない"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "Please complete the short online survey by February 14."
-        }
-       ]
-      },
-      {
-       "no": 192,
-       "stem": "In the e-mail, the word \"raised\" in paragraph 2 is closest in meaning to",
-       "choices": [
-        "lifted",
-        "increased",
-        "collected",
-        "mentioned"
-       ],
-       "explanation": "One concern raised in the comments は「コメントで出された（挙げられた）懸念」。mentioned が近い。",
-       "category": "語彙（同義語）",
-       "whyWrong": {
-        "A": "lifted は物を「持ち上げる」。懸念には使わない",
-        "B": "increased は量や値段を「上げる」。懸念が増えた話ではない",
-        "C": "collected は「集めた」（raise money の意味）。ここは意見を出した意味"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 2,
-         "quote": "One concern raised in the comments"
-        }
-       ]
-      },
-      {
-       "no": 193,
-       "stem": "Which option will NOT be added to the menu?",
-       "choices": [
-        "Vegetarian curry",
-        "Grilled fish set",
-        "Salad bar",
-        "Noodle soup"
-       ],
-       "explanation": "上位3つ（カレー・サラダバー・ヌードルスープ）だけが追加される。焼き魚定食は4位（2文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "A": "1位なので追加される",
-        "C": "2位なので追加される",
-        "D": "3位なので追加される"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "The three most requested options will be added to the menu"
         },
         {
-         "passage": 1,
-         "quote": "Grilled fish set"
+         "no": 194,
+         "stem": "What is indicated about FreshPlate Catering?",
+         "choices": [
+          "It conducted the employee survey.",
+          "It will close its business in March.",
+          "It will continue to serve the company.",
+          "It is opening a new restaurant."
+         ],
+         "explanation": "契約を1年更新することに同意している。",
+         "category": "推測",
+         "whyWrong": {
+          "A": "調査をしたのは会社側（Ward さん）",
+          "B": "3月に終わるのは前の契約で、更新された",
+          "D": "新しい店の話は出ていない"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 2,
+           "quote": "Thank you for agreeing to renew our contract for another year."
+          }
+         ]
+        },
+        {
+         "no": 195,
+         "stem": "What time does the cafeteria currently open?",
+         "choices": [
+          "11:30 A.M.",
+          "11:00 A.M.",
+          "12:00 P.M.",
+          "12:30 P.M."
+         ],
+         "explanation": "今より30分早い11:00に開けたいと書いているので、今は11:30。",
+         "category": "推測",
+         "whyWrong": {
+          "B": "11:00は希望する新しい時刻",
+          "C": "12:00は混み始める時刻",
+          "D": "12:30は混雑が終わる時刻"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 2,
+           "quote": "Would it be possible to open 30 minutes earlier than we do now, at 11:00?"
+          }
+         ]
         }
        ]
       },
       {
-       "no": 194,
-       "stem": "What is indicated about FreshPlate Catering?",
-       "choices": [
-        "It conducted the employee survey.",
-        "It will close its business in March.",
-        "It will continue to serve the company.",
-        "It is opening a new restaurant."
-       ],
-       "explanation": "契約を1年更新することに同意している。",
-       "category": "推測",
-       "whyWrong": {
-        "A": "調査をしたのは会社側（Ward さん）",
-        "B": "3月に終わるのは前の契約で、更新された",
-        "D": "新しい店の話は出ていない"
-       },
-       "answer": "C",
-       "evidence": [
+       "id": "p7-15",
+       "type": "triple",
+       "directions": "Questions 196-200 refer to the following Web page and e-mails.",
+       "passages": [
         {
-         "passage": 2,
-         "quote": "Thank you for agreeing to renew our contract for another year."
-        }
-       ]
-      },
-      {
-       "no": 195,
-       "stem": "What time does the cafeteria currently open?",
-       "choices": [
-        "11:30 A.M.",
-        "11:00 A.M.",
-        "12:00 P.M.",
-        "12:30 P.M."
-       ],
-       "explanation": "今より30分早い11:00に開けたいと書いているので、今は11:30。",
-       "category": "推測",
-       "whyWrong": {
-        "B": "11:00は希望する新しい時刻",
-        "C": "12:00は混み始める時刻",
-        "D": "12:30は混雑が終わる時刻"
-       },
-       "answer": "A",
-       "evidence": [
+         "kind": "webpage",
+         "title": "Web page",
+         "text": "Pacific Architecture Forum 2027\nVancouver Convention Centre, May 20–22",
+         "table": {
+          "headers": [
+           "Registration type",
+           "Fee"
+          ],
+          "rows": [
+           [
+            "Early registration (by March 31)",
+            "$350"
+           ],
+           [
+            "Regular registration (April 1 – May 10)",
+            "$420"
+           ],
+           [
+            "Student (valid ID required)",
+            "$150"
+           ],
+           [
+            "One-day pass",
+            "$180"
+           ]
+          ]
+         },
+         "note": "All registrations include access to the lectures and the exhibition hall. The workshop on May 22 requires an additional fee of $60 and is limited to 40 participants."
+        },
         {
-         "passage": 2,
-         "quote": "Would it be possible to open 30 minutes earlier than we do now, at 11:00?"
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "registration@paf2027.org",
+          "From": "Yuki Sato",
+          "Date": "April 3",
+          "Subject": "Workshop and one-day pass"
+         },
+         "text": "Hello,\n\nI registered for the forum on March 28. I would also like to join the workshop on May 22. Is there still space available?\n\nIn addition, my colleague Mark Evans would like to attend only on May 21. Could you tell me how he should register?\n\nRegards,\nYuki Sato\nSato & Lin Architects"
+        },
+        {
+         "kind": "email",
+         "title": "E-mail",
+         "header": {
+          "To": "Yuki Sato",
+          "From": "Alan Brooks, Registration Office",
+          "Date": "April 4",
+          "Subject": "RE: Workshop and one-day pass"
+         },
+         "text": "Dear Ms. Sato,\n\nThank you for your message. I have added you to the workshop list. Even with your registration, there are still eight spots left. The additional fee will be charged to the card you used for your registration.\n\nMr. Evans can purchase a pass on our Web site by selecting the \"One Day\" option.\n\nBest regards,\nAlan Brooks\nRegistration Office"
         }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "p7-15",
-     "type": "triple",
-     "directions": "Questions 196-200 refer to the following Web page and e-mails.",
-     "passages": [
-      {
-       "kind": "webpage",
-       "title": "Web page",
-       "text": "Pacific Architecture Forum 2027\nVancouver Convention Centre, May 20–22",
-       "table": {
-        "headers": [
-         "Registration type",
-         "Fee"
-        ],
-        "rows": [
-         [
-          "Early registration (by March 31)",
-          "$350"
+       ],
+       "questions": [
+        {
+         "no": 196,
+         "stem": "What is indicated about the forum?",
+         "choices": [
+          "It lasts three days.",
+          "It is held every two years.",
+          "It is free for students.",
+          "It offers only lectures."
          ],
-         [
-          "Regular registration (April 1 – May 10)",
-          "$420"
-         ],
-         [
-          "Student (valid ID required)",
-          "$150"
-         ],
-         [
-          "One-day pass",
+         "explanation": "会期は5月20日から22日の3日間。",
+         "category": "詳細",
+         "whyWrong": {
+          "B": "開催の間隔は書かれていない",
+          "C": "学生も150ドルかかる",
+          "D": "展示ホールとワークショップもある"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "May 20–22"
+          }
+         ]
+        },
+        {
+         "no": 197,
+         "stem": "How much did Ms. Sato most likely pay for her registration?",
+         "choices": [
+          "$420",
+          "$350",
+          "$150",
           "$180"
+         ],
+         "explanation": "3月28日に登録したので早期料金（3月31日まで）の350ドル（2文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "A": "通常料金は4月1日から",
+          "C": "学生ではなく建築事務所の人",
+          "D": "1日券ではなくフォーラム全体に登録している"
+         },
+         "answer": "B",
+         "evidence": [
+          {
+           "passage": 1,
+           "quote": "I registered for the forum on March 28."
+          },
+          {
+           "passage": 0,
+           "quote": "Early registration (by March 31)"
+          }
          ]
-        ]
-       },
-       "note": "All registrations include access to the lectures and the exhibition hall. The workshop on May 22 requires an additional fee of $60 and is limited to 40 participants."
-      },
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "registration@paf2027.org",
-        "From": "Yuki Sato",
-        "Date": "April 3",
-        "Subject": "Workshop and one-day pass"
-       },
-       "text": "Hello,\n\nI registered for the forum on March 28. I would also like to join the workshop on May 22. Is there still space available?\n\nIn addition, my colleague Mark Evans would like to attend only on May 21. Could you tell me how he should register?\n\nRegards,\nYuki Sato\nSato & Lin Architects"
-      },
-      {
-       "kind": "email",
-       "title": "E-mail",
-       "header": {
-        "To": "Yuki Sato",
-        "From": "Alan Brooks, Registration Office",
-        "Date": "April 4",
-        "Subject": "RE: Workshop and one-day pass"
-       },
-       "text": "Dear Ms. Sato,\n\nThank you for your message. I have added you to the workshop list. Even with your registration, there are still eight spots left. The additional fee will be charged to the card you used for your registration.\n\nMr. Evans can purchase a pass on our Web site by selecting the \"One Day\" option.\n\nBest regards,\nAlan Brooks\nRegistration Office"
-      }
-     ],
-     "questions": [
-      {
-       "no": 196,
-       "stem": "What is indicated about the forum?",
-       "choices": [
-        "It lasts three days.",
-        "It is held every two years.",
-        "It is free for students.",
-        "It offers only lectures."
-       ],
-       "explanation": "会期は5月20日から22日の3日間。",
-       "category": "詳細",
-       "whyWrong": {
-        "B": "開催の間隔は書かれていない",
-        "C": "学生も150ドルかかる",
-        "D": "展示ホールとワークショップもある"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "May 20–22"
-        }
-       ]
-      },
-      {
-       "no": 197,
-       "stem": "How much did Ms. Sato most likely pay for her registration?",
-       "choices": [
-        "$420",
-        "$350",
-        "$150",
-        "$180"
-       ],
-       "explanation": "3月28日に登録したので早期料金（3月31日まで）の350ドル（2文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "A": "通常料金は4月1日から",
-        "C": "学生ではなく建築事務所の人",
-        "D": "1日券ではなくフォーラム全体に登録している"
-       },
-       "answer": "B",
-       "evidence": [
-        {
-         "passage": 1,
-         "quote": "I registered for the forum on March 28."
         },
         {
-         "passage": 0,
-         "quote": "Early registration (by March 31)"
-        }
-       ]
-      },
-      {
-       "no": 198,
-       "stem": "What does Ms. Sato ask about?",
-       "choices": [
-        "How to get to the venue",
-        "When the lectures begin",
-        "Whether she can get a refund",
-        "Whether a workshop has space"
-       ],
-       "explanation": "ワークショップにまだ空きがあるかを聞いている。",
-       "category": "詳細",
-       "whyWrong": {
-        "A": "会場への行き方は聞いていない",
-        "B": "講演の開始時刻は聞いていない",
-        "C": "返金は聞いていない"
-       },
-       "answer": "D",
-       "evidence": [
-        {
-         "passage": 1,
-         "quote": "Is there still space available?"
-        }
-       ]
-      },
-      {
-       "no": 199,
-       "stem": "How much will Mr. Evans most likely pay?",
-       "choices": [
-        "$350",
-        "$420",
-        "$180",
-        "$60"
-       ],
-       "explanation": "1日だけの参加なので One-day pass の180ドル（3文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "A": "早期料金は3月31日まで",
-        "B": "全日の通常料金。参加は1日だけ",
-        "D": "ワークショップの追加料金"
-       },
-       "answer": "C",
-       "evidence": [
-        {
-         "passage": 1,
-         "quote": "would like to attend only on May 21"
+         "no": 198,
+         "stem": "What does Ms. Sato ask about?",
+         "choices": [
+          "How to get to the venue",
+          "When the lectures begin",
+          "Whether she can get a refund",
+          "Whether a workshop has space"
+         ],
+         "explanation": "ワークショップにまだ空きがあるかを聞いている。",
+         "category": "詳細",
+         "whyWrong": {
+          "A": "会場への行き方は聞いていない",
+          "B": "講演の開始時刻は聞いていない",
+          "C": "返金は聞いていない"
+         },
+         "answer": "D",
+         "evidence": [
+          {
+           "passage": 1,
+           "quote": "Is there still space available?"
+          }
+         ]
         },
         {
-         "passage": 2,
-         "quote": "by selecting the \"One Day\" option"
+         "no": 199,
+         "stem": "How much will Mr. Evans most likely pay?",
+         "choices": [
+          "$350",
+          "$420",
+          "$180",
+          "$60"
+         ],
+         "explanation": "1日だけの参加なので One-day pass の180ドル（3文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "A": "早期料金は3月31日まで",
+          "B": "全日の通常料金。参加は1日だけ",
+          "D": "ワークショップの追加料金"
+         },
+         "answer": "C",
+         "evidence": [
+          {
+           "passage": 1,
+           "quote": "would like to attend only on May 21"
+          },
+          {
+           "passage": 2,
+           "quote": "by selecting the \"One Day\" option"
+          },
+          {
+           "passage": 0,
+           "quote": "$180"
+          }
+         ]
         },
         {
-         "passage": 0,
-         "quote": "$180"
-        }
-       ]
-      },
-      {
-       "no": 200,
-       "stem": "What is suggested about the workshop?",
-       "choices": [
-        "More than 30 people have signed up for it.",
-        "It is free for early registrants.",
-        "It will be held on May 22 and May 23.",
-        "It is no longer accepting participants."
-       ],
-       "explanation": "定員40人で、Sato さんを加えたあとも8枠残る。Sato さんを含め32人が申し込んでいる（3文書参照）。",
-       "category": "複数文書参照",
-       "whyWrong": {
-        "B": "誰でも60ドルの追加料金がかかる",
-        "C": "ワークショップは5月22日だけ（会期も22日まで）",
-        "D": "まだ8枠残っている"
-       },
-       "answer": "A",
-       "evidence": [
-        {
-         "passage": 0,
-         "quote": "is limited to 40 participants"
-        },
-        {
-         "passage": 2,
-         "quote": "Even with your registration, there are still eight spots left."
+         "no": 200,
+         "stem": "What is suggested about the workshop?",
+         "choices": [
+          "More than 30 people have signed up for it.",
+          "It is free for early registrants.",
+          "It will be held on May 22 and May 23.",
+          "It is no longer accepting participants."
+         ],
+         "explanation": "定員40人で、Sato さんを加えたあとも8枠残る。Sato さんを含め32人が申し込んでいる（3文書参照）。",
+         "category": "複数文書参照",
+         "whyWrong": {
+          "B": "誰でも60ドルの追加料金がかかる",
+          "C": "ワークショップは5月22日だけ（会期も22日まで）",
+          "D": "まだ8枠残っている"
+         },
+         "answer": "A",
+         "evidence": [
+          {
+           "passage": 0,
+           "quote": "is limited to 40 participants"
+          },
+          {
+           "passage": 2,
+           "quote": "Even with your registration, there are still eight spots left."
+          }
+         ]
         }
        ]
       }

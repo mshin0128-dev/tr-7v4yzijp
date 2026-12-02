@@ -1,11 +1,14 @@
 /* TOEIC リーディング service worker */
-const CACHE = 'toeicrd-v2026.12.01a';
+const CACHE = 'toeicrd-v2026.12.03a';
 const FILES = [
   './index.html',
+  './【TOEIC読解】index.html',
   './【TOEIC文章】index.html',
   './questions.json',
+  './【TOEIC読解】questions.json',
   './【TOEIC文章】questions.json',
   './glossary.json',
+  './【TOEIC読解】glossary.json',
   './【TOEIC文章】glossary.json',
   './manifest.webmanifest',
   './apple-touch-icon.png',
@@ -50,7 +53,7 @@ self.addEventListener('fetch', (e) => {
       return r;
     } catch (err) {
       if (req.mode === 'navigate') {
-        return (await c.match('./index.html')) || (await c.match('./【TOEIC文章】index.html')) || Response.error();
+        return (await c.match('./index.html')) || (await c.match('./【TOEIC読解】index.html')) || (await c.match('./【TOEIC文章】index.html')) || Response.error();
       }
       return Response.error();
     }
