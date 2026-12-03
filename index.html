@@ -326,6 +326,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 .pcards{display:flex;flex-direction:column;gap:10px;margin-top:12px}
 .pcard{background:var(--surface2);border-radius:14px;padding:12px 12px 10px;min-width:0}
 .pcard.weak{box-shadow:inset 3px 0 0 var(--ng)}
+.pcard.lap1sum{box-shadow:inset 0 0 0 1px var(--line)}
 .pc-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 10px;min-width:0}
 .pc-name{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;min-width:0;font-size:.92rem}
 .pc-name .k{color:var(--sub);font-weight:600}
@@ -388,7 +389,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <div id="toast" hidden></div>
 <script>
 'use strict';
-const APP_VERSION='v2026.12.03c';
+const APP_VERSION='v2026.12.03d';
 const K={settings:'toeicrd_settings',state:'toeicrd_state',history:'toeicrd_history',review:'toeicrd_review',vocab:'toeicrd_vocab'};
 const DEF_SET={fs:'m',theme:'auto',showTimer:true,practiceTimer:false,practiceDict:true,autoExplain:true,split:0.5};
 const L4=['A','B','C','D'];
@@ -537,6 +538,9 @@ function migrate(){
   /* 進行中の練習に part と lap が無ければ補う */
   if(state.practice&&state.practice.part==null&&state.practice.scope!=='review'&&SCOPE_TITLE[state.practice.scope]){
     const P=state.practice;P.part=scopePart(P.scope);P.lap=lapGet(P.ex||DEF_EX,P.part).length;saveState();}
+  /* v2026.12.03d: 進行中の練習の答え合わせ済みも周に入れる（最初の移行では履歴のあと。laps が既にある起動でも毎回）。
+     lapRecord は対象外・記録済みを無視するので、何度起動しても数字は同じ */
+  if(absorbPractice(state.practice))saveState();
 }
 
 /* ---------- 練習の周（state.laps。キーは「模試ID:パート」。配列の最後が今の周） ----------
@@ -556,6 +560,13 @@ function lapRecord(ex,p,key,right,sid){const a=lapArr(ex,p),L=a[a.length-1],T=la
   if(!T.includes(key)||L.r[key]!=null)return false;L.r[key]=right?1:0;
   if(T.every(k=>L.r[k]!=null)){const wrong=T.filter(k=>!L.r[k]);L.by=sid||null;if(wrong.length)a.push(newLap(wrong));}
   return true;}
+/* v2026.12.03d: 練習セッションの答え合わせ済みを周に流す（復習は入れない）。記録した数を返す */
+function absorbPractice(P){
+  if(!P||P.scope==='review'||P.noAbsorb||!Array.isArray(P.nos)||!isObj(P.checked))return 0;let n=0;
+  /* 今の周が、この練習を始めたときの周のときだけ流す。周が進んでいたら（この練習の途中で周が埋まった）流さない */
+  const ex=P.ex||DEF_EX;if(P.part&&P.lap!=null&&lapGet(ex,P.part).length!==P.lap)return 0;
+  P.nos.forEach(k=>{if(!P.checked[k]||!Q[k])return;if(lapRecord(Q[k].ex,Q[k].part,k,isRight(k,(P.answers||{})[k]),P.id))n++;});
+  return n;}
 function lapComplete(ex,p){const a=lapGet(ex,p),s=lapStat(ex,p,a.length-1);return s.done&&s.ok===s.total;}
 function lapRemaining(ex,p){const a=lapGet(ex,p),L=a[a.length-1];return lapTarget(ex,p,L).filter(k=>L.r[k]==null);}
 function lapCur(ex,p){const a=lapGet(ex,p);return lapStat(ex,p,a.length-1);}
@@ -565,6 +576,13 @@ function lbarHTML(s,sm){
 }
 function lapNums(s){return '<span class="lap-num">正解 <b>'+s.ok+'</b> ・ 回答 '+s.ans+' ・ 全 '+s.total+'</span>';}
 const LAP_LGD='<div class="lgd" aria-hidden="true"><span><i></i>全問</span><span><i class="a"></i>回答済み</span><span><i class="c"></i>正解</span></div>';
+/* v2026.12.03d: その模試の Part 5・6・7 の1周目だけを足した数（2周目以降は入れない。未開始のパートは全問だけ数える） */
+function lap1Sum(ex){const X=exOf(ex);const t={lap:1,total:0,ans:0,ok:0};
+  [5,6,7].forEach(p=>{if(!X.PARTS[p])return;const s=lapStat(ex,p,0);t.total+=s.total;t.ans+=s.ans;t.ok+=s.ok;});
+  t.done=t.ans===t.total;return t;}
+function lap1SumHTML(ex){const s=lap1Sum(ex);
+  return '<div class="pcard lap1sum" data-ex="'+esc(ex)+'" data-total="'+s.total+'" data-ans="'+s.ans+'" data-ok="'+s.ok+'"><div class="pc-top"><span class="pc-name"><b class="nw">1周目の合計</b><span class="k nw">Part 5・6・7</span></span></div>'
+    +'<div class="lap"><div class="lap-top">'+lapNums(s)+'</div>'+lbarHTML(s,false)+'</div></div>';}
 /* そのパートの全周（成績タブ・結果画面で共通） */
 function lapsHTML(ex,p){return lapGet(ex,p).map((L,i)=>{const s=lapStat(ex,p,i);
   return '<div class="lap"><div class="lap-top"><b>'+s.lap+'周目</b>'+lapNums(s)+'</div>'+lbarHTML(s,false)+'</div>';}).join('');}
@@ -943,7 +961,8 @@ function practiceHTML(){
   let h='';const ex=curExam();
   h+='<div class="card"><h2>'+ic('play','sm')+'<span>続きから</span></h2>';
   /* 復習の途中セッションがあるときだけ、今までの1行を先頭に残す */
-  if(state.practice&&state.practice.scope==='review'){const P=state.practice;h+='<button class="listbtn" style="margin:0 0 8px" data-act="resume-practice"><span class="grow"><span class="t">'+esc(sessTitle(P))+'</span><span class="sub">答え合わせ済み '+Object.keys(P.checked).length+' / '+P.nos.length+'</span></span><span class="chev">'+ic('right')+'</span></button>';}
+  /* v2026.12.03d: 選んでいない模試の途中の練習も、同じ1行（模試ラベルつき）で再開できるようにする */
+  if(state.practice&&(state.practice.scope==='review'||(state.practice.ex||DEF_EX)!==ex)){const P=state.practice;h+='<button class="listbtn" style="margin:0 0 8px" data-act="resume-practice"><span class="grow"><span class="t">'+esc(sessTitle(P))+'</span><span class="sub">答え合わせ済み '+Object.keys(P.checked).length+' / '+P.nos.length+'</span></span><span class="chev">'+ic('right')+'</span></button>';}
   h+=[5,6,7].filter(p=>exOf(ex).PARTS[p]).map(p=>prowHTML(ex,p)).join('')+'</div>';
   h+='<div class="card"><h2>'+ic('book','sm')+'<span>模試</span></h2>'+examChips('pexam',ex)+'</div>';
   const sc=curScope();const st=scopeStatus(ex,sc);const doc=sc!=='p5';const u=doc?'文書':'問';
@@ -1103,7 +1122,7 @@ function statsHTML(v){
     /* 練習のみ: 模試ごと・パートごとに、周のバー（1周目から縦に増える）と「正解・回答・全」。未着手も空枠で出す */
     h+=LAP_LGD;
     EXAMS.forEach(X=>{
-      h+='<div class="parthd" style="margin-top:4px">'+esc(X.label)+'</div><div class="pcards">';
+      h+='<div class="parthd" style="margin-top:4px">'+esc(X.label)+'</div><div class="pcards">'+lap1SumHTML(X.id);
       [5,6,7].forEach(p=>{if(!X.PARTS[p])return;const kd=partKind(X.id,p);
         h+='<div class="pcard" data-part="'+p+'"><div class="pc-top"><span class="pc-name"><b class="nw">Part '+p+'</b>'+(kd?'<span class="k nw">'+esc(kd)+'</span>':'')+(lapComplete(X.id,p)?'<span class="pill ok">完了</span>':'')+'</span></div>'+lapsHTML(X.id,p)+'</div>';});
       h+='</div>';});
@@ -1361,6 +1380,7 @@ function practiceRec(P){const done=P.nos.filter(k=>P.checked[k]);if(!done.length
   return rec;}
 function finishPractice(){
   const P=state.practice;if(!P)return;
+  absorbPractice(P);
   const rec=practiceRec(P);if(rec){history.push(rec);saveHistory();}
   delete state.practice;saveState();
   const root=SOLVE[rootName()]?'practice-tab':rootName();
@@ -1371,6 +1391,7 @@ async function startPractice(o){
   /* 周の練習: 完了したパート、またはこの周の残りが無い範囲は始めない */
   if(!o.nos){const ex0=curExam();if(!canStart(ex0,o.scope)){toast(lapComplete(ex0,scopePart(o.scope))?'このパートは完了しています':'この周の残りはありません');render();return;}}
   if(state.practice){const ok=await ask('新しい練習を始めますか？','新しく始める',false,['<span class="nw">途中の練習</span><span class="nw">（'+esc(sessTitle(state.practice))+'）は</span><span class="nw">終わります。</span>','<span class="nw">答え合わせ済みの問題は、</span><span class="nw">成績に残ります。</span>']);if(!ok)return;
+    absorbPractice(state.practice);
     const rec=practiceRec(state.practice);if(rec){history.push(rec);saveHistory();}}
   let nos=o.nos,ex=o.ex;
   if(!nos){ex=curExam();const cnt=curCount(ex,o.scope);settings.practiceExam=ex;settings.practiceScope=o.scope;settings.practiceCount=cnt;saveSettings();nos=buildPracticeNos(ex,o.scope,cnt);}
@@ -1429,6 +1450,7 @@ document.addEventListener('click',async e=>{
       const what=d==='all'?'すべてのパート':'Part '+d;
       const ok=await ask(what+' を1周目からやり直しますか？','やり直す',false,['<span class="nw">'+esc(exLabel(ex))+'の'+esc(what)+'の周が</span><span class="nw">1周目に戻ります。</span>','<span class="nw">履歴・復習・</span><span class="nw">分からなかった語は残ります。</span>']);if(!ok)return;
       ps.forEach(p=>{if(exOf(ex).PARTS[p])lapArr(ex,p).splice(0,Infinity,newLap(null));});
+      {const P=state.practice;if(P&&P.scope!=='review'&&(P.ex||DEF_EX)===ex&&(d==='all'||P.part===+d))P.noAbsorb=true;}
       saveState();toast(what+'を1周目に戻しました');render();break;}
     case 'rkind':replace({name:'review',k:a.dataset.k==='words'?'words':'questions',f:v.f,s:v.s});break;
     case 'rfilter':rerenderKeep({name:'review',k:'questions',f:a.dataset.f,s:v.s});break;

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03b",
+  "version": "2026.12.03d",
   "format": "exams",
   "exams": [
     {
       "id": "mock1",
       "label": "第1回",
-      "version": "2026.12.03b",
+      "version": "2026.12.03d",
       "title": "TOEIC リーディング 模試1（オリジナル問題）",
       "note": "この問題はすべてアプリ用に新しく作ったオリジナル問題です。公式問題集・過去問の問題文は含みません。",
       "test": {
@@ -4398,6 +4398,4504 @@
                     "早期登録者は無料である。",
                     "5月22日と5月23日に開催される。",
                     "もう参加者を受け付けていない。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問196〜200は、次のウェブページとEメール2通に関するものです。"
+            }
+          ],
+          "directionsJa": "このパートでは、雑誌や新聞の記事、Eメール、インスタントメッセージなど、さまざまな文章を読みます。各文章（または文章のセット）のあとに、いくつかの設問があります。各設問に対して最も適切な答えを選んでください。"
+        }
+      ],
+      "headerLabelsJa": {
+        "To": "宛先",
+        "From": "差出人",
+        "Date": "日付",
+        "Subject": "件名"
+      }
+    },
+    {
+      "id": "mock2",
+      "label": "第2回",
+      "version": "2026.12.03d",
+      "title": "TOEIC リーディング 模試2（オリジナル問題）",
+      "note": "この問題はすべてアプリ用に新しく作ったオリジナル問題です。公式問題集・過去問の問題文は含みません。",
+      "test": {
+        "name": "本番モード",
+        "description": "本番と同じ100問75分",
+        "timeLimitMinutes": 75,
+        "questionCount": 100
+      },
+      "parts": [
+        {
+          "part": 5,
+          "name": "Part 5 短文穴埋め",
+          "range": [
+            101,
+            130
+          ],
+          "count": 30,
+          "guideMinutes": 10,
+          "directions": "A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete the sentence.",
+          "sets": [
+            {
+              "id": "p5-101",
+              "questions": [
+                {
+                  "no": 101,
+                  "stem": "The city's new recycling program has been ------- successful, according to a report released on Monday.",
+                  "choices": [
+                    "remark",
+                    "remarkable",
+                    "remarkably",
+                    "remarked"
+                  ],
+                  "explanation": "has been と形容詞 successful の間で、形容詞を修飾するのは副詞。remarkably（著しく）が入る。",
+                  "category": "品詞",
+                  "whyWrong": {
+                    "A": "名詞・動詞の原形。形容詞 successful の前に置いて修飾できない",
+                    "B": "形容詞。形容詞 successful を修飾するには副詞が必要",
+                    "D": "過去形・過去分詞。has been remarked successful では文にならない"
+                  },
+                  "answer": "C",
+                  "stemJa": "月曜日に発表された報告書によると、市の新しいリサイクル計画は＿＿成功しています。",
+                  "choicesJa": [
+                    "注目、述べる（名詞・動詞）",
+                    "注目すべき（形容詞）",
+                    "著しく（副詞）",
+                    "述べた（過去形・過去分詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-102",
+              "questions": [
+                {
+                  "no": 102,
+                  "stem": "Mr. Okafor prefers to review the contracts ------- before sending them to the legal department.",
+                  "choices": [
+                    "himself",
+                    "him",
+                    "his",
+                    "he"
+                  ],
+                  "explanation": "文の要素がそろった後に置いて「自分で」と強調するのは再帰代名詞 himself。",
+                  "category": "代名詞",
+                  "whyWrong": {
+                    "B": "目的格。review の目的語は the contracts なので、him を置く場所がない",
+                    "C": "所有格・所有代名詞。後ろに名詞がなく、ここでは意味が通らない",
+                    "D": "主格。文の途中に主語は置けない"
+                  },
+                  "answer": "A",
+                  "stemJa": "Mr. Okafor は、法務部に送る前に、契約書を＿＿確認するほうを好みます。",
+                  "choicesJa": [
+                    "彼自身で（再帰代名詞）",
+                    "彼を（目的格）",
+                    "彼の、彼のもの（所有格・所有代名詞）",
+                    "彼は（主格）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-103",
+              "questions": [
+                {
+                  "no": 103,
+                  "stem": "The shipment of laptops is expected to arrive ------- the next three business days.",
+                  "choices": [
+                    "between",
+                    "along",
+                    "onto",
+                    "within"
+                  ],
+                  "explanation": "期間を表す the next three business days の前で「～以内に」は within。",
+                  "category": "前置詞",
+                  "whyWrong": {
+                    "A": "between は「（2つのもの）の間」。A and B の形で使う",
+                    "B": "along は「（道など）に沿って」。期間には使わない",
+                    "C": "onto は「～の上へ」という移動。期間には使わない"
+                  },
+                  "answer": "D",
+                  "stemJa": "ノートパソコンの出荷品は、今後3営業日＿＿届く見込みです。",
+                  "choicesJa": [
+                    "～の間に（前置詞）",
+                    "～に沿って（前置詞）",
+                    "～の上へ（前置詞）",
+                    "～以内に（前置詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-104",
+              "questions": [
+                {
+                  "no": 104,
+                  "stem": "Ms. Adeyemi ------- for the company for nearly ten years when she was promoted to regional director.",
+                  "choices": [
+                    "works",
+                    "had worked",
+                    "has worked",
+                    "will work"
+                  ],
+                  "explanation": "昇進した過去の時点（when she was promoted）までの継続なので過去完了 had worked。",
+                  "category": "動詞の形（時制など）",
+                  "whyWrong": {
+                    "A": "現在形。過去の昇進の時点までの継続を表せない",
+                    "C": "現在完了。when + 過去形の文と一緒には使えない",
+                    "D": "未来形。過去の出来事（was promoted）と合わない"
+                  },
+                  "answer": "B",
+                  "stemJa": "Ms. Adeyemi は、地域部長に昇進したとき、その会社で10年近く＿＿。",
+                  "choicesJa": [
+                    "働いている（現在形）",
+                    "働いていた（過去完了）",
+                    "働いてきた（現在完了）",
+                    "働くだろう（未来形）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-105",
+              "questions": [
+                {
+                  "no": 105,
+                  "stem": "The marketing director asked the team to ------- the proposal so that it fits on a single page.",
+                  "choices": [
+                    "condense",
+                    "consent",
+                    "conform",
+                    "confide"
+                  ],
+                  "explanation": "「1ページに収まるように」提案書を「凝縮する、短くまとめる」の condense。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "B": "consent は「同意する」。consent to ～ の形で、目的語を直接とらない",
+                    "C": "conform は「従う」。conform to ～ の形で、提案書を短くする意味はない",
+                    "D": "confide は「（秘密を）打ち明ける」。提案書には合わない"
+                  },
+                  "answer": "A",
+                  "stemJa": "マーケティング部長は、提案書が1ページに収まるように、それを＿＿ようチームに頼みました。",
+                  "choicesJa": [
+                    "短くまとめる（動詞）",
+                    "同意する（動詞）",
+                    "従う、一致する（動詞）",
+                    "打ち明ける（動詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-106",
+              "questions": [
+                {
+                  "no": 106,
+                  "stem": "------- the budget is approved by the board, construction of the new warehouse will begin in March.",
+                  "choices": [
+                    "Despite",
+                    "Regarding",
+                    "Once",
+                    "Instead"
+                  ],
+                  "explanation": "後ろに主語と動詞（the budget is approved）があるので接続詞が必要。Once は「いったん～すれば」。",
+                  "category": "接続詞",
+                  "whyWrong": {
+                    "A": "前置詞。後ろに文（主語＋動詞）は続けられない",
+                    "B": "前置詞（～に関して）。後ろに文は続けられない",
+                    "D": "副詞。2つの文をつなげない"
+                  },
+                  "answer": "C",
+                  "stemJa": "予算が取締役会で承認され＿＿、新しい倉庫の建設が3月に始まります。",
+                  "choicesJa": [
+                    "～にもかかわらず（前置詞）",
+                    "～に関して（前置詞）",
+                    "いったん～すれば（接続詞）",
+                    "その代わりに（副詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-107",
+              "questions": [
+                {
+                  "no": 107,
+                  "stem": "Customers have praised the new mobile app for its simple design and ------- of use.",
+                  "choices": [
+                    "easy",
+                    "easily",
+                    "easier",
+                    "ease"
+                  ],
+                  "explanation": "and で名詞 design と並び、後ろに of use が続くので名詞 ease（容易さ）。ease of use で「使いやすさ」。",
+                  "category": "品詞",
+                  "whyWrong": {
+                    "A": "形容詞。of use の前で名詞の働きをしない",
+                    "B": "副詞。名詞の位置に置けない",
+                    "C": "比較級の形容詞。名詞の位置に置けない"
+                  },
+                  "answer": "D",
+                  "stemJa": "顧客は、新しいモバイルアプリのシンプルなデザインと使い＿＿を高く評価しています。",
+                  "choicesJa": [
+                    "簡単な（形容詞）",
+                    "簡単に（副詞）",
+                    "より簡単な（比較級）",
+                    "容易さ（名詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-108",
+              "questions": [
+                {
+                  "no": 108,
+                  "stem": "The results of the customer survey ------- at next Tuesday's staff meeting.",
+                  "choices": [
+                    "discuss",
+                    "will be discussed",
+                    "will discuss",
+                    "discussing"
+                  ],
+                  "explanation": "主語は「結果」なので「話し合われる」という受け身。来週の会議なので未来の受け身 will be discussed。",
+                  "category": "動詞の形（態）",
+                  "whyWrong": {
+                    "A": "能動の原形。結果が「話し合う」ことになり、主語とも数が合わない",
+                    "C": "能動。結果が話し合う側になってしまう",
+                    "D": "-ing 形だけでは文の動詞にならない"
+                  },
+                  "answer": "B",
+                  "stemJa": "顧客アンケートの結果は、来週火曜日の職員会議で＿＿。",
+                  "choicesJa": [
+                    "話し合う（原形）",
+                    "話し合われる（未来の受動態）",
+                    "話し合う予定だ（未来形・能動）",
+                    "話し合っている（現在分詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-109",
+              "questions": [
+                {
+                  "no": 109,
+                  "stem": "All refund requests must be submitted ------- writing to the customer service department.",
+                  "choices": [
+                    "on",
+                    "by",
+                    "in",
+                    "at"
+                  ],
+                  "explanation": "in writing で「書面で」という決まった言い方。",
+                  "category": "前置詞",
+                  "whyWrong": {
+                    "A": "on writing という言い方はない",
+                    "B": "by writing は「書くことによって」の意味になり、「書面で」にならない",
+                    "D": "at writing という言い方はない"
+                  },
+                  "answer": "C",
+                  "stemJa": "返金の申請はすべて、＿＿顧客サービス部に提出しなければなりません。",
+                  "choicesJa": [
+                    "～の上に（前置詞）",
+                    "～によって（前置詞）",
+                    "～で（前置詞、in writing＝書面で）",
+                    "～で、～に（前置詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-110",
+              "questions": [
+                {
+                  "no": 110,
+                  "stem": "The training program is designed for ------- new hires and experienced staff who want to update their skills.",
+                  "choices": [
+                    "both",
+                    "either",
+                    "neither",
+                    "whether"
+                  ],
+                  "explanation": "後ろの and と組む both A and B（A と B の両方）。",
+                  "category": "接続詞",
+                  "whyWrong": {
+                    "B": "either は or と組む（either A or B）",
+                    "C": "neither は nor と組む（neither A nor B）",
+                    "D": "whether は or と組み、名詞を並べて「両方」の意味にはならない"
+                  },
+                  "answer": "A",
+                  "stemJa": "この研修プログラムは、新入社員と、技能を新しくしたいベテラン社員の＿＿向けに作られています。",
+                  "choicesJa": [
+                    "両方（both A and B）",
+                    "どちらか（either A or B）",
+                    "どちらも～ない（neither A nor B）",
+                    "～かどうか（接続詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-111",
+              "questions": [
+                {
+                  "no": 111,
+                  "stem": "The conference center, ------- was renovated last year, can now accommodate up to 2,000 guests.",
+                  "choices": [
+                    "what",
+                    "who",
+                    "where",
+                    "which"
+                  ],
+                  "explanation": "先行詞は物（The conference center）で、空所は was renovated の主語。カンマの後なので which。",
+                  "category": "関係詞",
+                  "whyWrong": {
+                    "A": "what は先行詞を含む関係詞。先行詞の後には置けない",
+                    "B": "who は人が先行詞のときに使う",
+                    "C": "where は関係副詞で、後ろに主語のそろった文が必要。ここは主語が欠けている"
+                  },
+                  "answer": "D",
+                  "stemJa": "会議センター（＿＿昨年改装された建物）は、現在最大2,000人の来場者を収容できます。",
+                  "choicesJa": [
+                    "～するもの（関係代名詞 what）",
+                    "～する人（関係代名詞 who）",
+                    "～する場所（関係副詞）",
+                    "～（もの）が（関係代名詞 which）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-112",
+              "questions": [
+                {
+                  "no": 112,
+                  "stem": "Due to ------- demand, the bakery has added a second shift to its production schedule.",
+                  "choices": [
+                    "absent",
+                    "overwhelming",
+                    "vacant",
+                    "reluctant"
+                  ],
+                  "explanation": "生産のシフトを増やした理由なので「圧倒的な（非常に多い）需要」の overwhelming。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "A": "absent は「不在の、欠けている」。需要がないならシフトは増やさない",
+                    "C": "vacant は「空いている（部屋・席など）」。需要には使わない",
+                    "D": "reluctant は「気が進まない」。人の気持ちに使う"
+                  },
+                  "answer": "B",
+                  "stemJa": "＿＿需要のため、そのパン店は生産スケジュールに2つ目のシフトを加えました。",
+                  "choicesJa": [
+                    "不在の、欠けた（形容詞）",
+                    "圧倒的な（形容詞）",
+                    "空いている（形容詞）",
+                    "気の進まない（形容詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-113",
+              "questions": [
+                {
+                  "no": 113,
+                  "stem": "Of all the venues we visited, Wexley Hall was by far the ------- suitable for a large banquet.",
+                  "choices": [
+                    "most",
+                    "more",
+                    "much",
+                    "very"
+                  ],
+                  "explanation": "Of all the venues（訪れたすべての会場のうちで）と3つ以上の比較なので最上級。by far the most で「断然いちばん」。",
+                  "category": "比較",
+                  "whyWrong": {
+                    "B": "比較級。the more ～ は2つのうちの比較で、all the venues と合わない",
+                    "C": "much は比較級を強める語。the much suitable という形はない",
+                    "D": "very は原級を強める語。the very suitable for ～ は最上級の意味にならない"
+                  },
+                  "answer": "A",
+                  "stemJa": "訪れたすべての会場のうちで、Wexley Hall は大規模な晩餐会に断然＿＿適していました。",
+                  "choicesJa": [
+                    "最も（最上級）",
+                    "より（比較級）",
+                    "ずっと（比較級を強める）",
+                    "とても（原級を強める）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-114",
+              "questions": [
+                {
+                  "no": 114,
+                  "stem": "If the weather ------- clear tomorrow, the company picnic will be held at Harmon Park.",
+                  "choices": [
+                    "stayed",
+                    "will stay",
+                    "stays",
+                    "staying"
+                  ],
+                  "explanation": "条件を表す if 節では、未来のことも現在形で表す。主語は三人称単数なので stays。",
+                  "category": "動詞の形（時制など）",
+                  "whyWrong": {
+                    "A": "過去形。主節が will be held なので仮定法の過去にはならない",
+                    "B": "条件の if 節には will を使わない",
+                    "D": "-ing 形だけでは if 節の動詞にならない"
+                  },
+                  "answer": "C",
+                  "stemJa": "明日天気が晴れたまま＿＿、会社のピクニックは Harmon Park で行われます。",
+                  "choicesJa": [
+                    "保った（過去形）",
+                    "保つだろう（未来形）",
+                    "保つ（三人称単数現在）",
+                    "保っている（現在分詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-115",
+              "questions": [
+                {
+                  "no": 115,
+                  "stem": "Ms. Lindqvist is responsible ------- coordinating travel arrangements for the sales team.",
+                  "choices": [
+                    "to",
+                    "of",
+                    "with",
+                    "for"
+                  ],
+                  "explanation": "be responsible for ～ で「～を担当している、～に責任がある」。",
+                  "category": "語法・熟語",
+                  "whyWrong": {
+                    "A": "be responsible to は「（人）に対して責任を負う」。後ろが仕事の内容なので合わない",
+                    "B": "be responsible of という言い方はない",
+                    "C": "be responsible with は「（お金など）を責任をもって扱う」で、担当業務を表さない"
+                  },
+                  "answer": "D",
+                  "stemJa": "Ms. Lindqvist は、営業チームの出張手配の調整＿＿担当しています。",
+                  "choicesJa": [
+                    "～に対して（前置詞）",
+                    "～の（前置詞）",
+                    "～と（前置詞）",
+                    "～を（前置詞、be responsible for）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-116",
+              "questions": [
+                {
+                  "no": 116,
+                  "stem": "The museum's ------- exhibit features photographs taken by local residents over the past century.",
+                  "choices": [
+                    "currently",
+                    "current",
+                    "currency",
+                    "currents"
+                  ],
+                  "explanation": "所有格 The museum's と名詞 exhibit の間なので、名詞を修飾する形容詞 current（現在の）。",
+                  "category": "品詞",
+                  "whyWrong": {
+                    "A": "副詞。名詞 exhibit を直接修飾できない",
+                    "C": "名詞（通貨）。currency exhibit では「通貨の展示」となり、写真の展示と合わない",
+                    "D": "名詞の複数形（流れ）。名詞の前に置いて修飾できない"
+                  },
+                  "answer": "B",
+                  "stemJa": "その博物館の＿＿展示では、過去100年にわたって地元住民が撮影した写真を紹介しています。",
+                  "choicesJa": [
+                    "現在（副詞）",
+                    "現在の（形容詞）",
+                    "通貨（名詞）",
+                    "流れ（名詞の複数形）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-117",
+              "questions": [
+                {
+                  "no": 117,
+                  "stem": "The two applicants were equally qualified, so the manager decided to interview ------- of them again.",
+                  "choices": [
+                    "every",
+                    "other",
+                    "each",
+                    "whose"
+                  ],
+                  "explanation": "of them の前に置けて「（2人の）それぞれ」を表すのは each。",
+                  "category": "代名詞",
+                  "whyWrong": {
+                    "A": "every は形容詞としてだけ使い、every of の形はない",
+                    "B": "other は単独で of them の前に置けない",
+                    "D": "whose は関係詞・疑問詞。ここでは文が成り立たない"
+                  },
+                  "answer": "C",
+                  "stemJa": "2人の応募者は同じくらい適任だったので、マネージャーは＿＿をもう一度面接することにしました。",
+                  "choicesJa": [
+                    "すべての（形容詞）",
+                    "ほかの（形容詞）",
+                    "それぞれ（代名詞）",
+                    "誰の（関係詞・疑問詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-118",
+              "questions": [
+                {
+                  "no": 118,
+                  "stem": "The new policy allows employees ------- from home up to two days a week.",
+                  "choices": [
+                    "to work",
+                    "working",
+                    "work",
+                    "worked"
+                  ],
+                  "explanation": "allow + 人 + to 不定詞で「人が～するのを許す」。",
+                  "category": "語法・熟語",
+                  "whyWrong": {
+                    "B": "allow + 人 + -ing の形はとらない",
+                    "C": "原形。allow は使役動詞ではないので原形は続かない",
+                    "D": "過去形・過去分詞。allow + 人 の後に置けない"
+                  },
+                  "answer": "A",
+                  "stemJa": "新しい方針では、従業員が週に最大2日まで在宅で＿＿ことが認められています。",
+                  "choicesJa": [
+                    "働く（to 不定詞）",
+                    "働いている（動名詞・現在分詞）",
+                    "働く（原形）",
+                    "働いた（過去形・過去分詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-119",
+              "questions": [
+                {
+                  "no": 119,
+                  "stem": "Late submissions will be accepted ------- they are received no later than 5:00 P.M. on Monday.",
+                  "choices": [
+                    "so that",
+                    "unless",
+                    "as if",
+                    "provided that"
+                  ],
+                  "explanation": "「月曜日の午後5時までに届けば」遅れた提出も受け付ける、という条件。provided that（～という条件で）。",
+                  "category": "接続詞",
+                  "whyWrong": {
+                    "A": "so that は目的（～するために）。届くことは受け付ける目的ではない",
+                    "B": "unless は「～しない限り」。期限内に届いたら受け付けない、という逆の意味になる",
+                    "C": "as if は「まるで～のように」。意味が通らない"
+                  },
+                  "answer": "D",
+                  "stemJa": "遅れた提出物も、月曜日の午後5時までに届く＿＿受け付けます。",
+                  "choicesJa": [
+                    "～するために（接続詞）",
+                    "～しない限り（接続詞）",
+                    "まるで～のように（接続詞）",
+                    "～という条件で（接続詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-120",
+              "questions": [
+                {
+                  "no": 120,
+                  "stem": "Ms. Barros was ------- the Employee of the Year award for her outstanding contributions to the project.",
+                  "choices": [
+                    "earned",
+                    "presented with",
+                    "achieved",
+                    "gained"
+                  ],
+                  "explanation": "be presented with + 賞 で「（賞を）贈られる」。主語は賞を受け取る人。",
+                  "category": "語法・熟語",
+                  "whyWrong": {
+                    "A": "earn は「（賞を）得る」で、受け身にすると人が主語にならない",
+                    "C": "achieve は「達成する」で、受け身にすると人が主語にならない",
+                    "D": "gain は「得る」で、受け身にすると人が主語にならない"
+                  },
+                  "answer": "B",
+                  "stemJa": "Ms. Barros は、そのプロジェクトへの際立った貢献により、年間最優秀社員賞を＿＿。",
+                  "choicesJa": [
+                    "得られた（earn の過去分詞）",
+                    "贈られた（be presented with）",
+                    "達成された（achieve の過去分詞）",
+                    "得られた（gain の過去分詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-121",
+              "questions": [
+                {
+                  "no": 121,
+                  "stem": "The new branch office is located directly ------- the street from the central train station.",
+                  "choices": [
+                    "through",
+                    "beyond",
+                    "across",
+                    "over"
+                  ],
+                  "explanation": "across the street from ～ で「～の通りを挟んだ向かい側に」。",
+                  "category": "前置詞",
+                  "whyWrong": {
+                    "A": "through は「～を通り抜けて」。建物の位置を表さない",
+                    "B": "beyond は「～の向こうに」。from と組んで向かい側を表す言い方にならない",
+                    "D": "over は「～の上に」。通りの上に建物があることになってしまう"
+                  },
+                  "answer": "C",
+                  "stemJa": "新しい支店は、中央駅から通りを＿＿すぐ向かいにあります。",
+                  "choicesJa": [
+                    "～を通り抜けて（前置詞）",
+                    "～の向こうに（前置詞）",
+                    "～を挟んで（前置詞）",
+                    "～の上に（前置詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-122",
+              "questions": [
+                {
+                  "no": 122,
+                  "stem": "Mr. Dubois gave a highly ------- presentation on trends in the renewable energy market.",
+                  "choices": [
+                    "inform",
+                    "information",
+                    "informatively",
+                    "informative"
+                  ],
+                  "explanation": "冠詞 a と名詞 presentation の間で、副詞 highly に修飾される形容詞 informative（有益な）。",
+                  "category": "品詞",
+                  "whyWrong": {
+                    "A": "動詞。名詞の前に置いて修飾できない",
+                    "B": "名詞。a highly information presentation は文法的に成り立たない",
+                    "C": "副詞。名詞 presentation を修飾できない"
+                  },
+                  "answer": "D",
+                  "stemJa": "Mr. Dubois は、再生可能エネルギー市場の動向について、非常に＿＿発表を行いました。",
+                  "choicesJa": [
+                    "知らせる（動詞）",
+                    "情報（名詞）",
+                    "有益に（副詞）",
+                    "有益な（形容詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-123",
+              "questions": [
+                {
+                  "no": 123,
+                  "stem": "Since the new manager joined the team, productivity ------- by nearly 15 percent.",
+                  "choices": [
+                    "has increased",
+                    "increases",
+                    "will increase",
+                    "is increasing"
+                  ],
+                  "explanation": "Since + 過去の時点（～して以来）があるので、今までの変化を表す現在完了 has increased。",
+                  "category": "動詞の形（時制など）",
+                  "whyWrong": {
+                    "B": "現在形。since と一緒に「以来」の継続・結果を表せない",
+                    "C": "未来形。since ～ と合わない",
+                    "D": "現在進行形。since 節と組んで「以来～だけ増えた」という結果を表せない"
+                  },
+                  "answer": "A",
+                  "stemJa": "新しいマネージャーがチームに加わって以来、生産性は15パーセント近く＿＿。",
+                  "choicesJa": [
+                    "増加した（現在完了）",
+                    "増加する（現在形）",
+                    "増加するだろう（未来形）",
+                    "増加している（現在進行形）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-124",
+              "questions": [
+                {
+                  "no": 124,
+                  "stem": "The second-quarter sales figures were not as strong ------- the company had projected.",
+                  "choices": [
+                    "than",
+                    "as",
+                    "so",
+                    "that"
+                  ],
+                  "explanation": "not as + 原級 + as ～ で「～ほど…ではない」。前の as と組む as が入る。",
+                  "category": "比較",
+                  "whyWrong": {
+                    "A": "than は比較級（stronger など）と組む。as strong とは使えない",
+                    "C": "so は as の代わりに前の位置に使うことはあるが、後ろの as の代わりにはならない",
+                    "D": "that では比較の文にならない"
+                  },
+                  "answer": "B",
+                  "stemJa": "第2四半期の売上高は、会社が予測していた＿＿好調ではありませんでした。",
+                  "choicesJa": [
+                    "～よりも（比較級と組む）",
+                    "～ほど（as ～ as）",
+                    "それほど（副詞）",
+                    "～ということ（接続詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-125",
+              "questions": [
+                {
+                  "no": 125,
+                  "stem": "Before signing the lease, the tenant should read the terms and conditions ------- to avoid misunderstandings.",
+                  "choices": [
+                    "shortly",
+                    "nearly",
+                    "barely",
+                    "thoroughly"
+                  ],
+                  "explanation": "誤解を避けるために契約条件を「徹底的に、隅々まで」読むので thoroughly。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "A": "shortly は「まもなく」。読み方を表さない",
+                    "B": "nearly は「ほとんど」。read を修飾して意味が通らない",
+                    "C": "barely は「ほとんど～ない」。誤解を避ける目的と反対"
+                  },
+                  "answer": "D",
+                  "stemJa": "賃貸借契約に署名する前に、借主は誤解を避けるために契約条件を＿＿読むべきです。",
+                  "choicesJa": [
+                    "まもなく（副詞）",
+                    "ほとんど（副詞）",
+                    "かろうじて、ほとんど～ない（副詞）",
+                    "徹底的に（副詞）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-126",
+              "questions": [
+                {
+                  "no": 126,
+                  "stem": "The workshop was canceled ------- too few participants had signed up.",
+                  "choices": [
+                    "because of",
+                    "despite",
+                    "because",
+                    "owing"
+                  ],
+                  "explanation": "後ろに主語と動詞（too few participants had signed up）があるので、接続詞 because。",
+                  "category": "接続詞",
+                  "whyWrong": {
+                    "A": "because of は前置詞の働き。後ろに文は続けられない",
+                    "B": "前置詞（～にもかかわらず）。文を続けられず、意味も逆",
+                    "D": "owing は owing to の形で前置詞の働き。単独で文をつなげない"
+                  },
+                  "answer": "C",
+                  "stemJa": "申し込んだ参加者が少なすぎた＿＿、ワークショップは中止になりました。",
+                  "choicesJa": [
+                    "～のために（前置詞句）",
+                    "～にもかかわらず（前置詞）",
+                    "～なので（接続詞）",
+                    "負っている（owing to で「～のために」）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-127",
+              "questions": [
+                {
+                  "no": 127,
+                  "stem": "The award will go to the employee ------- suggestions saved the company the most money this year.",
+                  "choices": [
+                    "whose",
+                    "who",
+                    "whom",
+                    "which"
+                  ],
+                  "explanation": "後ろの名詞 suggestions の前に置き「その人の提案」を表す所有格の関係代名詞 whose。",
+                  "category": "関係詞",
+                  "whyWrong": {
+                    "B": "who の後に名詞 suggestions を続けて主語にすることはできない",
+                    "C": "whom は目的格。後ろに目的語が欠けた文が必要",
+                    "D": "which は物が先行詞のとき。また後ろの文の形とも合わない"
+                  },
+                  "answer": "A",
+                  "stemJa": "その賞は、今年、＿＿提案によって会社が最も多くの費用を節約できた従業員に贈られます。",
+                  "choicesJa": [
+                    "その人の（関係代名詞・所有格）",
+                    "～する人（関係代名詞・主格）",
+                    "～する人を（関係代名詞・目的格）",
+                    "それは（関係代名詞・物）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-128",
+              "questions": [
+                {
+                  "no": 128,
+                  "stem": "Please find ------- a copy of the revised contract for your records.",
+                  "choices": [
+                    "enclosing",
+                    "enclosed",
+                    "enclose",
+                    "encloses"
+                  ],
+                  "explanation": "Please find enclosed ～ で「同封の～をご確認ください」。契約書は「同封される」側なので過去分詞。",
+                  "category": "動詞の形（態）",
+                  "whyWrong": {
+                    "A": "現在分詞。契約書が「同封する」側になってしまう",
+                    "C": "原形。find の後に原形は置けない",
+                    "D": "三人称単数の現在形。find の後に置けない"
+                  },
+                  "answer": "B",
+                  "stemJa": "記録用に、改訂した契約書の写しを＿＿いたしましたのでご確認ください。",
+                  "choicesJa": [
+                    "同封している（現在分詞）",
+                    "同封された（過去分詞）",
+                    "同封する（原形）",
+                    "同封する（三人称単数現在）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-129",
+              "questions": [
+                {
+                  "no": 129,
+                  "stem": "Some participants preferred the morning session, while ------- chose to attend in the afternoon.",
+                  "choices": [
+                    "another",
+                    "other",
+                    "the other",
+                    "others"
+                  ],
+                  "explanation": "Some ～, while others ... で「～する人もいれば、…する人もいる」。複数の人を表す代名詞 others。",
+                  "category": "代名詞",
+                  "whyWrong": {
+                    "A": "another は「もう1人（1つ）」で単数。複数の参加者の対比にならない",
+                    "B": "other は形容詞として名詞の前で使う。単独で主語にならない",
+                    "C": "the other は「（2つのうち）残りの1つ」。Some participants との対比に合わない"
+                  },
+                  "answer": "D",
+                  "stemJa": "午前の部を好む参加者もいれば、午後に出席することを選んだ＿＿もいました。",
+                  "choicesJa": [
+                    "もう1人（単数）",
+                    "ほかの（形容詞）",
+                    "（2つのうち）残りの1つ",
+                    "ほかの人たち（複数）"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p5-130",
+              "questions": [
+                {
+                  "no": 130,
+                  "stem": "The new assembly line is expected to become fully operational ------- the end of the month.",
+                  "choices": [
+                    "by",
+                    "until",
+                    "since",
+                    "for"
+                  ],
+                  "explanation": "「月末までに（は）稼働する」という期限は by。",
+                  "category": "前置詞",
+                  "whyWrong": {
+                    "B": "until は「～までずっと」という継続。become（～になる）の期限には合わない",
+                    "C": "since は「～以来」。未来の月末とは使えない",
+                    "D": "for は期間（for two weeks など）に使う。時点の the end of the month と合わない"
+                  },
+                  "answer": "A",
+                  "stemJa": "新しい組立ラインは、今月末＿＿本格的に稼働する見込みです。",
+                  "choicesJa": [
+                    "～までに（期限）",
+                    "～までずっと（継続）",
+                    "～以来",
+                    "～の間"
+                  ]
+                }
+              ]
+            }
+          ],
+          "directionsJa": "以下の各文には、語または句が1つ抜けています。各文の下に4つの選択肢があります。文を完成させるのに最も適切なものを選んでください。"
+        },
+        {
+          "part": 6,
+          "name": "Part 6 長文穴埋め",
+          "range": [
+            131,
+            146
+          ],
+          "count": 16,
+          "guideMinutes": 8,
+          "directions": "Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the text. Select the best answer to complete the text.",
+          "sets": [
+            {
+              "id": "p6-1",
+              "directions": "Questions 131-134 refer to the following memo.",
+              "passages": [
+                {
+                  "kind": "memo",
+                  "title": "Memo",
+                  "header": {
+                    "To": "All employees",
+                    "From": "Accounting Department",
+                    "Date": "February 12",
+                    "Subject": "New expense reporting system"
+                  },
+                  "text": "Beginning March 1, all travel and business expenses must be submitted through ExpensePro, our new online reporting system. Paper forms will no longer be {{q:131}} after that date.\n\nThe new system allows you to photograph receipts with your phone and attach them directly to your report. {{q:132}} As a result, most reimbursements should be processed within five business days, compared with the current average of two weeks.\n\nTo help everyone get started, the accounting team will hold training sessions on February 24 and 26. Each session will last {{q:133}} one hour. Please sign up for one of them through the company intranet.\n\nIf you have questions about the {{q:134}}, please contact Diane Mercer at extension 305.",
+                  "ja": {
+                    "title": "社内通知",
+                    "header": {
+                      "To": "全従業員",
+                      "From": "経理部",
+                      "Date": "2月12日",
+                      "Subject": "新しい経費精算システムについて"
+                    },
+                    "text": "3月1日から、出張費および業務上の経費はすべて、新しいオンライン精算システム ExpensePro を通じて提出していただく必要があります。この日以降、紙の申請書がもう【131】ことはありません。\n\n新しいシステムでは、領収書をスマートフォンで撮影し、精算書に直接添付することができます。【132】その結果、ほとんどの払い戻しは、現在の平均2週間に対し、5営業日以内に処理される見込みです。\n\n皆さんがスムーズに使い始められるよう、経理チームは2月24日と26日に研修会を開きます。各回は【133】1時間です。社内イントラネットから、いずれか1回にお申し込みください。\n\n【134】についてご質問があれば、内線305の Diane Mercer までご連絡ください。"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 131,
+                  "stem": "",
+                  "choices": [
+                    "accept",
+                    "accepted",
+                    "accepting",
+                    "acceptance"
+                  ],
+                  "explanation": "will no longer be の後で、紙の申請書が「受け付けられる」という受け身。過去分詞 accepted。",
+                  "category": "文法",
+                  "whyWrong": {
+                    "A": "原形。be の後に置けない",
+                    "C": "現在分詞。紙の申請書が「受け付ける」側になってしまう",
+                    "D": "名詞。Paper forms will be acceptance では「申請書＝受理」となり意味が通らない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Paper forms will no longer be"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "must be submitted through ExpensePro"
+                    }
+                  ],
+                  "choicesJa": [
+                    "受け付ける（原形）",
+                    "受け付けられる（過去分詞）",
+                    "受け付けている（現在分詞）",
+                    "受理（名詞）"
+                  ]
+                },
+                {
+                  "no": 132,
+                  "stem": "",
+                  "choices": [
+                    "Our offices will be closed on March 1 for a national holiday.",
+                    "Please print all receipts before submitting them.",
+                    "The training sessions have been postponed until April.",
+                    "Managers will then be able to review and approve reports online."
+                  ],
+                  "explanation": "直後の As a result（その結果）払い戻しが早くなる、につながるのは「上司がオンラインで確認・承認できる」という内容。",
+                  "category": "文挿入",
+                  "whyWrong": {
+                    "A": "3月1日は新システムの開始日。休業の話は流れに合わない",
+                    "B": "直前で領収書は撮影して添付すると説明しており、印刷は矛盾する",
+                    "C": "研修は2月24日と26日に行うと後で書いており、矛盾する"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "attach them directly to your report"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "As a result, most reimbursements should be processed within five business days"
+                    }
+                  ],
+                  "choicesJa": [
+                    "当社のオフィスは、祝日のため3月1日は休業します。",
+                    "提出する前に、すべての領収書を印刷してください。",
+                    "研修会は4月まで延期されました。",
+                    "そうすれば、上司はオンラインで精算書を確認し、承認できるようになります。"
+                  ]
+                },
+                {
+                  "no": 133,
+                  "stem": "",
+                  "choices": [
+                    "approximately",
+                    "approximate",
+                    "approximation",
+                    "approximated"
+                  ],
+                  "explanation": "数量 one hour の前に置いて「約」と修飾するのは副詞 approximately。",
+                  "category": "文法",
+                  "whyWrong": {
+                    "B": "形容詞。last の後で one hour を修飾する形にならない",
+                    "C": "名詞。last approximation one hour は文にならない",
+                    "D": "過去分詞。数量を修飾できない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Each session will last"
+                    }
+                  ],
+                  "choicesJa": [
+                    "約、おおよそ（副詞）",
+                    "おおよその（形容詞）",
+                    "概算、近似（名詞）",
+                    "見積もられた（過去分詞）"
+                  ]
+                },
+                {
+                  "no": 134,
+                  "stem": "",
+                  "choices": [
+                    "transaction",
+                    "translation",
+                    "transition",
+                    "transmission"
+                  ],
+                  "explanation": "紙の申請書から新しいオンラインシステムへの「移行」についての問い合わせ先なので transition。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "A": "transaction は「取引」。この通知は特定の取引の話ではない",
+                    "B": "translation は「翻訳」。文書の内容と関係がない",
+                    "D": "transmission は「送信、伝達」。システムの移行を表さない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Beginning March 1, all travel and business expenses must be submitted through ExpensePro"
+                    }
+                  ],
+                  "choicesJa": [
+                    "取引（名詞）",
+                    "翻訳（名詞）",
+                    "移行（名詞）",
+                    "送信、伝達（名詞）"
+                  ]
+                }
+              ],
+              "directionsJa": "設問131〜134は、次の社内通知に関するものです。"
+            },
+            {
+              "id": "p6-2",
+              "directions": "Questions 135-138 refer to the following e-mail.",
+              "passages": [
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "Copperline members",
+                    "From": "Copperline Workspace",
+                    "Date": "September 8",
+                    "Subject": "Second-floor upgrades"
+                  },
+                  "text": "Dear Members,\n\nWe are excited to share that our second-floor renovation is nearly complete. Starting September 22, members will have access to six new private phone booths and a {{q:135}} kitchen with additional seating.\n\nDuring the final week of work, some noise is {{q:136}}. We recommend that members who need a quiet environment use the third-floor lounge until the work is finished. {{q:137}}\n\nAs always, we appreciate your patience. We are confident that these improvements will make Copperline an even more {{q:138}} place to work.\n\nSincerely,\nThe Copperline Team",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "Copperline 会員の皆様",
+                      "From": "Copperline Workspace",
+                      "Date": "9月8日",
+                      "Subject": "2階の改装について"
+                    },
+                    "text": "会員の皆様へ\n\n2階の改装工事がまもなく完了することをお知らせいたします。9月22日から、会員の皆様は、新しい個室電話ブース6台と、座席を増やした【135】キッチンをご利用いただけます。\n\n工事の最終週には、ある程度の騒音が【136】。静かな環境が必要な会員の方は、工事が終わるまで3階のラウンジをご利用になることをおすすめします。【137】\n\nいつもながら、ご辛抱いただきありがとうございます。今回の改善によって、Copperline がさらに【138】働く場所になると確信しております。\n\nよろしくお願いいたします。\nCopperline チーム"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 135,
+                  "stem": "",
+                  "choices": [
+                    "renovate",
+                    "renovation",
+                    "renovated",
+                    "renovates"
+                  ],
+                  "explanation": "冠詞 a と名詞 kitchen の間で「改装された」キッチン。名詞を修飾する過去分詞 renovated。",
+                  "category": "文法",
+                  "whyWrong": {
+                    "A": "動詞の原形。名詞の前に置いて修飾できない",
+                    "B": "名詞。a renovation kitchen という言い方はしない",
+                    "D": "三人称単数の現在形。名詞を修飾できない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "our second-floor renovation is nearly complete"
+                    }
+                  ],
+                  "choicesJa": [
+                    "改装する（原形）",
+                    "改装（名詞）",
+                    "改装された（過去分詞）",
+                    "改装する（三人称単数現在）"
+                  ]
+                },
+                {
+                  "no": 136,
+                  "stem": "",
+                  "choices": [
+                    "unavoidable",
+                    "unlimited",
+                    "unaware",
+                    "unfamiliar"
+                  ],
+                  "explanation": "工事の最終週の騒音について、次の文で静かな場所をすすめているので「避けられない」の unavoidable。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "B": "unlimited は「無制限の」。騒音の説明として不自然",
+                    "C": "unaware は「気づいていない」。人の状態に使い、noise の説明にならない",
+                    "D": "unfamiliar は「なじみのない」。騒音の説明として意味が通らない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "We recommend that members who need a quiet environment use the third-floor lounge"
+                    }
+                  ],
+                  "choicesJa": [
+                    "避けられない（形容詞）",
+                    "無制限の（形容詞）",
+                    "気づいていない（形容詞）",
+                    "なじみのない（形容詞）"
+                  ]
+                },
+                {
+                  "no": 137,
+                  "stem": "",
+                  "choices": [
+                    "The renovation was completed ahead of schedule last month.",
+                    "Phone booths can be reserved starting next year.",
+                    "Membership fees will be refunded in full.",
+                    "The construction crew has also agreed to complete the noisiest tasks before 10:00 A.M."
+                  ],
+                  "explanation": "騒音への対策（ラウンジの利用）の直後なので、もう1つの対策（うるさい作業を午前10時前に終える）が also でつながる。",
+                  "category": "文挿入",
+                  "whyWrong": {
+                    "A": "改装はまもなく完了する段階で、先月完了したという内容は矛盾する",
+                    "B": "ブースは9月22日から使えると書いてあり、矛盾する",
+                    "C": "会費の全額返金の話は、騒音の案内の流れと関係がない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "During the final week of work, some noise is"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "use the third-floor lounge until the work is finished"
+                    }
+                  ],
+                  "choicesJa": [
+                    "改装は先月、予定より早く完了しました。",
+                    "電話ブースは来年から予約できます。",
+                    "会費は全額返金されます。",
+                    "工事業者は、最もうるさい作業を午前10時前に終えることにも同意しています。"
+                  ]
+                },
+                {
+                  "no": 138,
+                  "stem": "",
+                  "choices": [
+                    "productivity",
+                    "productive",
+                    "productively",
+                    "produce"
+                  ],
+                  "explanation": "an even more ------- place の形で、名詞 place を修飾する形容詞が必要。productive（生産的な、仕事がはかどる）。",
+                  "category": "文法",
+                  "whyWrong": {
+                    "A": "名詞。more productivity place は文法的に成り立たない",
+                    "C": "副詞。名詞 place を修飾できない",
+                    "D": "動詞（または名詞の「農産物」）。名詞 place を修飾する形にならない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "We are confident that these improvements will make Copperline an even more"
+                    }
+                  ],
+                  "choicesJa": [
+                    "生産性（名詞）",
+                    "生産的な（形容詞）",
+                    "生産的に（副詞）",
+                    "生産する（動詞）"
+                  ]
+                }
+              ],
+              "directionsJa": "設問135〜138は、次のEメールに関するものです。"
+            },
+            {
+              "id": "p6-3",
+              "directions": "Questions 139-142 refer to the following notice.",
+              "passages": [
+                {
+                  "kind": "notice",
+                  "title": "Notice",
+                  "text": "Attention, Residents of Ashford Towers\n\nThe building's two elevators will undergo scheduled maintenance next week. Elevator A will be out of service on Monday and Tuesday, {{q:139}} Elevator B will be unavailable on Wednesday and Thursday. At least one elevator will be in operation at all times.\n\n{{q:140}} Residents who require assistance carrying heavy items during this period may request help from building staff. Requests {{q:141}} at the front desk at least one day in advance.\n\nWe thank you for your understanding as we work to keep our facilities safe and {{q:142}}.\n\nAshford Towers Management",
+                  "ja": {
+                    "title": "お知らせ",
+                    "text": "Ashford Towers にお住まいの皆様へ\n\n来週、建物の2基のエレベーターの定期点検を行います。エレベーターAは月曜日と火曜日に運転を停止し、【139】エレベーターBは水曜日と木曜日にご利用いただけません。常に少なくとも1基は運転しています。\n\n【140】この期間中、重い荷物の運搬に手助けが必要な居住者の方は、建物のスタッフに手伝いを依頼できます。依頼は、少なくとも前日までにフロントで【141】。\n\n当館の設備を安全で【142】状態に保つための作業に、ご理解いただきありがとうございます。\n\nAshford Towers 管理事務所"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 139,
+                  "stem": "",
+                  "choices": [
+                    "while",
+                    "during",
+                    "despite",
+                    "unless"
+                  ],
+                  "explanation": "2つの文（A は月・火に停止／B は水・木に停止）を対比してつなぐ接続詞 while（一方で）。",
+                  "category": "文法",
+                  "whyWrong": {
+                    "B": "前置詞。後ろに文（主語＋動詞）は続けられない",
+                    "C": "前置詞。後ろに文は続けられない",
+                    "D": "unless は「～しない限り」。2基の点検日の対比にならない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Elevator A will be out of service on Monday and Tuesday,"
+                    }
+                  ],
+                  "choicesJa": [
+                    "一方で、～する間（接続詞）",
+                    "～の間（前置詞）",
+                    "～にもかかわらず（前置詞）",
+                    "～しない限り（接続詞）"
+                  ]
+                },
+                {
+                  "no": 140,
+                  "stem": "",
+                  "choices": [
+                    "Both elevators will be replaced with newer models next month.",
+                    "The front desk will be closed for the entire week.",
+                    "We understand that the work may cause some inconvenience.",
+                    "Residents are asked to use the stairs at all times."
+                  ],
+                  "explanation": "段落の最初で「不便をおかけするかもしれない」と述べ、続く文で荷物運びの手助けを申し出る流れが自然。",
+                  "category": "文挿入",
+                  "whyWrong": {
+                    "A": "今回は点検（maintenance）で、交換するという話はない",
+                    "B": "後の文でフロントに依頼するよう書いてあり、矛盾する",
+                    "D": "常に1基は運転していると書いてあり、いつも階段を使う必要はない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Residents who require assistance carrying heavy items during this period may request help from building staff."
+                    }
+                  ],
+                  "choicesJa": [
+                    "来月、2基のエレベーターはどちらも新しい機種に交換されます。",
+                    "フロントは1週間ずっと閉まっています。",
+                    "この作業によってご不便をおかけするかもしれないことは承知しております。",
+                    "居住者の皆様は、常に階段をご利用ください。"
+                  ]
+                },
+                {
+                  "no": 141,
+                  "stem": "",
+                  "choices": [
+                    "should make",
+                    "should be made",
+                    "should have made",
+                    "should be making"
+                  ],
+                  "explanation": "主語は Requests（依頼）なので「（依頼が）される」という受け身 should be made。",
+                  "category": "文法",
+                  "whyWrong": {
+                    "A": "能動。依頼が「何かをする」ことになり、目的語もない",
+                    "C": "完了形の能動。過去の後悔の意味になり、主語とも合わない",
+                    "D": "進行形の能動。依頼が「している」ことになり、意味が通らない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "may request help from building staff"
+                    }
+                  ],
+                  "choicesJa": [
+                    "行うべきだ（能動）",
+                    "行われるべきだ（受動態）",
+                    "行うべきだった（完了形）",
+                    "行っているべきだ（進行形）"
+                  ]
+                },
+                {
+                  "no": 142,
+                  "stem": "",
+                  "choices": [
+                    "dependent",
+                    "relieved",
+                    "reluctant",
+                    "reliable"
+                  ],
+                  "explanation": "設備を safe and ------- に保つ、なので safe と並ぶ良い状態の reliable（信頼できる、確実に動く）。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "A": "dependent は「頼っている」。設備の良い状態を表さない",
+                    "B": "relieved は「ほっとした」。人の気持ちに使う",
+                    "C": "reluctant は「気が進まない」。人の気持ちに使う"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "keep our facilities safe and"
+                    }
+                  ],
+                  "choicesJa": [
+                    "依存している（形容詞）",
+                    "ほっとした（形容詞）",
+                    "気が進まない（形容詞）",
+                    "信頼できる（形容詞）"
+                  ]
+                }
+              ],
+              "directionsJa": "設問139〜142は、次のお知らせに関するものです。"
+            },
+            {
+              "id": "p6-4",
+              "directions": "Questions 143-146 refer to the following letter.",
+              "passages": [
+                {
+                  "kind": "letter",
+                  "title": "Letter",
+                  "text": "Dear Mr. Castillo,\n\nThank you for being a patient of Brookfield Dental Care. We are writing to let you know that our clinic will move to a new location at 418 Maple Avenue on November 4. The new building is {{q:143}} two blocks from our current office and offers free parking for patients.\n\nYour next checkup is scheduled for November 12 at 3:30 P.M. This appointment will take place at our new address. {{q:144}}, you do not need to do anything to confirm it.\n\n{{q:145}} Please call us at 555-0163 if you would like to choose a different date or time.\n\nWe look forward to {{q:146}} you in our new office.\n\nSincerely,\nBrookfield Dental Care",
+                  "ja": {
+                    "title": "手紙",
+                    "text": "Castillo 様\n\nいつも Brookfield Dental Care をご利用いただき、ありがとうございます。当院は11月4日に、Maple 通り418番地の新しい場所へ移転することをお知らせいたします。新しい建物は現在の医院から【143】2ブロックのところにあり、患者様用の無料駐車場もございます。\n\n次回の定期検診は、11月12日午後3時30分に予定されています。このご予約は新しい住所で行います。【144】、ご予約を確認するために何かしていただく必要はありません。\n\n【145】別の日時をご希望の場合は、555-0163 までお電話ください。\n\n新しい医院で【146】のを楽しみにしております。\n\n敬具\nBrookfield Dental Care"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 143,
+                  "stem": "",
+                  "choices": [
+                    "quite",
+                    "such",
+                    "very",
+                    "just"
+                  ],
+                  "explanation": "数量 two blocks の前に置いて「ほんの、わずか」を表す just。移転先が近いことを伝えている。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "A": "quite は「かなり」。quite two blocks という言い方はしない",
+                    "B": "such は such a + 名詞の形で使い、数量の前に置けない",
+                    "C": "very は形容詞・副詞を強める語。数量 two blocks の前には置けない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "two blocks from our current office"
+                    }
+                  ],
+                  "choicesJa": [
+                    "かなり（副詞）",
+                    "そのような（形容詞）",
+                    "とても（副詞）",
+                    "ほんの、ちょうど（副詞）"
+                  ]
+                },
+                {
+                  "no": 144,
+                  "stem": "",
+                  "choices": [
+                    "Instead",
+                    "However",
+                    "Similarly",
+                    "For example"
+                  ],
+                  "explanation": "「予約は新しい住所で行う」（変更がある）が、「確認のために何もしなくてよい」という逆接なので However。",
+                  "category": "語彙",
+                  "whyWrong": {
+                    "A": "Instead は「その代わりに」。前の文の代わりになる内容ではない",
+                    "C": "Similarly は「同様に」。前の文と同じ種類の内容ではない",
+                    "D": "For example は「例えば」。前の文の具体例ではない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "This appointment will take place at our new address."
+                    }
+                  ],
+                  "choicesJa": [
+                    "その代わりに（副詞）",
+                    "しかしながら（副詞）",
+                    "同様に（副詞）",
+                    "例えば（副詞句）"
+                  ]
+                },
+                {
+                  "no": 145,
+                  "stem": "",
+                  "choices": [
+                    "Our current office will remain open for another year.",
+                    "Parking is not available at the new location.",
+                    "We understand that your schedule may have changed since you made this appointment.",
+                    "Your checkup has been canceled because of the move."
+                  ],
+                  "explanation": "直後に「別の日時を希望する場合は電話を」とあるので、予定が変わったかもしれないという前置きの文が合う。",
+                  "category": "文挿入",
+                  "whyWrong": {
+                    "A": "11月4日に移転すると書いてあり、矛盾する",
+                    "B": "新しい建物には無料駐車場があると書いてあり、矛盾する",
+                    "D": "検診は11月12日に新しい住所で行うと書いてあり、矛盾する"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Please call us at 555-0163 if you would like to choose a different date or time."
+                    }
+                  ],
+                  "choicesJa": [
+                    "現在の医院は、あと1年間営業を続けます。",
+                    "新しい場所には駐車場がありません。",
+                    "ご予約をいただいてから、ご予定が変わっているかもしれないことは承知しております。",
+                    "移転のため、定期検診は中止になりました。"
+                  ]
+                },
+                {
+                  "no": 146,
+                  "stem": "",
+                  "choices": [
+                    "seeing",
+                    "see",
+                    "seen",
+                    "have seen"
+                  ],
+                  "explanation": "look forward to ～ の to は前置詞なので、後ろは動名詞 seeing。",
+                  "category": "文法",
+                  "whyWrong": {
+                    "B": "原形。前置詞 to の後には置けない",
+                    "C": "過去分詞。to の後に単独で置けない",
+                    "D": "完了形の原形。前置詞 to の後には置けない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "We look forward to"
+                    }
+                  ],
+                  "choicesJa": [
+                    "会うこと（動名詞）",
+                    "会う（原形）",
+                    "会った（過去分詞）",
+                    "会ったことがある（完了形）"
+                  ]
+                }
+              ],
+              "directionsJa": "設問143〜146は、次の手紙に関するものです。"
+            }
+          ],
+          "directionsJa": "以下の文章を読んでください。各文章の一部に、語・句・文が抜けています。文章の下に、各設問につき4つの選択肢があります。文章を完成させるのに最も適切なものを選んでください。"
+        },
+        {
+          "part": 7,
+          "name": "Part 7 読解",
+          "range": [
+            147,
+            200
+          ],
+          "count": 54,
+          "guideMinutes": 57,
+          "directions": "In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question.",
+          "sets": [
+            {
+              "id": "p7-01",
+              "type": "single",
+              "directions": "Questions 147-148 refer to the following text-message chain.",
+              "passages": [
+                {
+                  "kind": "text-chain",
+                  "title": "Text-message chain",
+                  "messages": [
+                    [
+                      "Lucia Moreno",
+                      "2:41 P.M.",
+                      "Hi Tom, are you still at the print shop? The banners for Saturday's food festival were supposed to be ready at 2:00."
+                    ],
+                    [
+                      "Tom Becker",
+                      "2:43 P.M.",
+                      "I'm here now. They've finished the banners, but the vendor maps are still printing."
+                    ],
+                    [
+                      "Lucia Moreno",
+                      "2:44 P.M.",
+                      "How long will that take?"
+                    ],
+                    [
+                      "Tom Becker",
+                      "2:46 P.M.",
+                      "About twenty minutes. Should I wait, or come back tomorrow morning?"
+                    ],
+                    [
+                      "Lucia Moreno",
+                      "2:47 P.M.",
+                      "Better wait. We need to hand out the maps to the vendors tonight."
+                    ],
+                    [
+                      "Tom Becker",
+                      "2:48 P.M.",
+                      "Understood. I'll bring everything to the community hall by 4:00."
+                    ]
+                  ],
+                  "ja": {
+                    "title": "テキストメッセージのやりとり",
+                    "messages": [
+                      [
+                        "Lucia Moreno",
+                        "2:41 P.M.",
+                        "Tom、まだ印刷所にいる？土曜日のフードフェスティバルの横断幕は2時にできあがる予定だったんだけど。"
+                      ],
+                      [
+                        "Tom Becker",
+                        "2:43 P.M.",
+                        "今ここにいるよ。横断幕はできあがったけど、出店者用の地図はまだ印刷中なんだ。"
+                      ],
+                      [
+                        "Lucia Moreno",
+                        "2:44 P.M.",
+                        "それはどのくらいかかりそう？"
+                      ],
+                      [
+                        "Tom Becker",
+                        "2:46 P.M.",
+                        "20分くらい。待ったほうがいい？それとも明日の朝にまた来ようか？"
+                      ],
+                      [
+                        "Lucia Moreno",
+                        "2:47 P.M.",
+                        "待ったほうがいいわ。今夜、出店者に地図を配らないといけないの。"
+                      ],
+                      [
+                        "Tom Becker",
+                        "2:48 P.M.",
+                        "了解。4時までに全部コミュニティホールに持っていくよ。"
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 147,
+                  "stem": "Where most likely is Mr. Becker?",
+                  "choices": [
+                    "At a community hall",
+                    "At a restaurant",
+                    "At a printing business",
+                    "At a festival site"
+                  ],
+                  "explanation": "2:41 に「まだ印刷所にいる？」と聞かれ、2:43 に「今ここにいる」と答えているので印刷所にいる。",
+                  "category": "推測",
+                  "whyWrong": {
+                    "A": "コミュニティホールには4時までに持っていく予定で、今いる場所ではない",
+                    "B": "レストランの話は出ていない",
+                    "D": "フェスティバルは土曜日で、会場にいるわけではない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Hi Tom, are you still at the print shop?"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "I'm here now."
+                    }
+                  ],
+                  "stemJa": "Mr. Becker はどこにいると考えられますか。",
+                  "choicesJa": [
+                    "コミュニティホール",
+                    "レストラン",
+                    "印刷業者",
+                    "フェスティバルの会場"
+                  ]
+                },
+                {
+                  "no": 148,
+                  "stem": "At 2:47 P.M., what does Ms. Moreno most likely mean when she writes, \"Better wait\"?",
+                  "choices": [
+                    "She wants Mr. Becker to stay until the maps are ready.",
+                    "She thinks the banners should be redesigned.",
+                    "She would like to postpone the festival.",
+                    "She plans to pick up the maps herself."
+                  ],
+                  "explanation": "「待つか、明日の朝また来るか」と聞かれ、今夜地図を配る必要があるので「待ったほうがいい」と答えている。",
+                  "category": "意図",
+                  "whyWrong": {
+                    "B": "横断幕はすでにできあがっており、作り直しの話はない",
+                    "C": "フェスティバルの延期の話は出ていない",
+                    "D": "地図は Mr. Becker が4時までに持っていくと言っている"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Should I wait, or come back tomorrow morning?"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "We need to hand out the maps to the vendors tonight."
+                    }
+                  ],
+                  "stemJa": "午後2時47分に、Ms. Moreno が \"Better wait\" と書いているのは、何を意味していると考えられますか。",
+                  "choicesJa": [
+                    "地図ができあがるまで Mr. Becker に残ってほしい。",
+                    "横断幕はデザインし直すべきだと思っている。",
+                    "フェスティバルを延期したい。",
+                    "自分で地図を受け取りに行くつもりだ。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問147〜148は、次のテキストメッセージのやりとりに関するものです。"
+            },
+            {
+              "id": "p7-02",
+              "type": "single",
+              "directions": "Questions 149-150 refer to the following notice.",
+              "passages": [
+                {
+                  "kind": "notice",
+                  "title": "Notice",
+                  "text": "Fairhaven Community Pool — Holiday Schedule\n\nThe pool will close at 3:00 P.M. on Friday, July 3, and will remain closed on Saturday, July 4, for the national holiday. Regular hours (6:00 A.M. to 9:00 P.M.) will resume on Sunday, July 5.\n\nSwimming lessons originally scheduled for July 4 will be held on Saturday, July 11, at the same times. Members with questions may contact the front office at 555-0192.",
+                  "ja": {
+                    "title": "お知らせ",
+                    "text": "Fairhaven Community Pool — 祝日の営業時間\n\nプールは7月3日（金）の午後3時に閉まり、7月4日（土）は祝日のため休業します。通常の営業時間（午前6時〜午後9時）は、7月5日（日）から再開します。\n\n7月4日に予定されていた水泳教室は、7月11日（土）の同じ時間に行います。ご不明な点がある会員の方は、受付事務所（555-0192）までお問い合わせください。"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 149,
+                  "stem": "What is the purpose of the notice?",
+                  "choices": [
+                    "To announce new swimming lessons",
+                    "To introduce a membership fee",
+                    "To report that the pool has been renovated",
+                    "To inform people of a change in operating hours"
+                  ],
+                  "explanation": "祝日に合わせて早く閉まる日・休業日・通常営業の再開日を知らせている。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "A": "水泳教室は新しく始まるのではなく、日程が移るだけ",
+                    "B": "会費の話は出ていない",
+                    "C": "改装の話は出ていない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "The pool will close at 3:00 P.M. on Friday, July 3, and will remain closed on Saturday, July 4"
+                    }
+                  ],
+                  "stemJa": "このお知らせの目的は何ですか。",
+                  "choicesJa": [
+                    "新しい水泳教室を発表すること",
+                    "会費を導入すること",
+                    "プールが改装されたことを知らせること",
+                    "営業時間の変更を知らせること"
+                  ]
+                },
+                {
+                  "no": 150,
+                  "stem": "What will happen on July 11?",
+                  "choices": [
+                    "The pool will close early.",
+                    "Some lessons will take place.",
+                    "Regular hours will begin.",
+                    "A holiday event will be held."
+                  ],
+                  "explanation": "7月4日の水泳教室を7月11日の同じ時間に行うと書いてある。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "早く閉まるのは7月3日",
+                    "C": "通常の営業時間に戻るのは7月5日",
+                    "D": "祝日の催しについては書かれていない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Swimming lessons originally scheduled for July 4 will be held on Saturday, July 11, at the same times."
+                    }
+                  ],
+                  "stemJa": "7月11日に何がありますか。",
+                  "choicesJa": [
+                    "プールが早く閉まる。",
+                    "一部の教室が行われる。",
+                    "通常の営業時間が始まる。",
+                    "祝日の催しが開かれる。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問149〜150は、次のお知らせに関するものです。"
+            },
+            {
+              "id": "p7-03",
+              "type": "single",
+              "directions": "Questions 151-152 refer to the following invoice.",
+              "passages": [
+                {
+                  "kind": "invoice",
+                  "title": "Invoice",
+                  "text": "Grantley Auto Service\n87 Fenwick Lane, Denver\n\nInvoice No. A-3076\nDate: October 15\nCustomer: Dennis Kwan\nVehicle: 2021 Tessaro sedan",
+                  "table": {
+                    "headers": [
+                      "Service",
+                      "Parts",
+                      "Labor"
+                    ],
+                    "rows": [
+                      [
+                        "Oil change",
+                        "$32.00",
+                        "$20.00"
+                      ],
+                      [
+                        "Brake pad replacement (front)",
+                        "$85.00",
+                        "$90.00"
+                      ],
+                      [
+                        "Tire rotation",
+                        "$0.00",
+                        "$25.00"
+                      ],
+                      [
+                        "Subtotal",
+                        "$117.00",
+                        "$135.00"
+                      ],
+                      [
+                        "Loyalty discount (10% off labor)",
+                        "",
+                        "-$13.50"
+                      ],
+                      [
+                        "Total due",
+                        "",
+                        "$238.50"
+                      ]
+                    ]
+                  },
+                  "note": "Thank you for choosing Grantley Auto Service. All parts are covered by a 12-month warranty.\nNext oil change recommended: January or after 5,000 miles, whichever comes first.",
+                  "ja": {
+                    "title": "請求書",
+                    "text": "Grantley Auto Service\n87 Fenwick Lane, Denver\n\n請求書番号 A-3076\n日付：10月15日\nお客様：Dennis Kwan\n車両：2021年式 Tessaro セダン",
+                    "table": {
+                      "headers": [
+                        "作業内容",
+                        "部品代",
+                        "工賃"
+                      ],
+                      "rows": [
+                        [
+                          "オイル交換",
+                          "$32.00",
+                          "$20.00"
+                        ],
+                        [
+                          "ブレーキパッド交換（前輪）",
+                          "$85.00",
+                          "$90.00"
+                        ],
+                        [
+                          "タイヤのローテーション",
+                          "$0.00",
+                          "$25.00"
+                        ],
+                        [
+                          "小計",
+                          "$117.00",
+                          "$135.00"
+                        ],
+                        [
+                          "お得意様割引（工賃の10%引き）",
+                          "",
+                          "-$13.50"
+                        ],
+                        [
+                          "お支払い合計",
+                          "",
+                          "$238.50"
+                        ]
+                      ]
+                    },
+                    "note": "Grantley Auto Service をお選びいただき、ありがとうございます。すべての部品には12か月の保証が付いています。\n次回のオイル交換の目安：1月、または5,000マイル走行後のいずれか早いほう。"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 151,
+                  "stem": "What is indicated about the discount?",
+                  "choices": [
+                    "It was applied only to labor charges.",
+                    "It is available to first-time customers.",
+                    "It reduced the cost of the parts.",
+                    "It will be applied to the next visit."
+                  ],
+                  "explanation": "割引は「工賃の10%引き」で、工賃の小計135ドルの10%（13.50ドル）が引かれている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "B": "loyalty discount は「お得意様（常連客）向け」の割引で、初回客向けではない",
+                    "C": "部品代は小計117ドルのままで、割引されていない",
+                    "D": "今回の請求ですでに引かれており、次回の話ではない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Loyalty discount (10% off labor)"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "-$13.50"
+                    }
+                  ],
+                  "stemJa": "割引について何が示されていますか。",
+                  "choicesJa": [
+                    "工賃にだけ適用された。",
+                    "初めて利用する客が受けられる。",
+                    "部品代を下げた。",
+                    "次回の来店時に適用される。"
+                  ]
+                },
+                {
+                  "no": 152,
+                  "stem": "What does Grantley Auto Service recommend?",
+                  "choices": [
+                    "Replacing the rear brake pads",
+                    "Rotating the tires in January",
+                    "Changing the oil again within a few months",
+                    "Extending the warranty"
+                  ],
+                  "explanation": "注記に、次回のオイル交換は1月（10月15日から約3か月後）か5,000マイル走行後とある。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "今回交換したのは前輪のブレーキパッドで、後輪の交換はすすめていない",
+                    "B": "1月にすすめているのはオイル交換で、タイヤのローテーションではない",
+                    "D": "保証の延長はすすめていない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Next oil change recommended: January or after 5,000 miles, whichever comes first."
+                    }
+                  ],
+                  "stemJa": "Grantley Auto Service は何をすすめていますか。",
+                  "choicesJa": [
+                    "後輪のブレーキパッドを交換すること",
+                    "1月にタイヤのローテーションをすること",
+                    "数か月以内にもう一度オイルを交換すること",
+                    "保証を延長すること"
+                  ]
+                }
+              ],
+              "directionsJa": "設問151〜152は、次の請求書に関するものです。"
+            },
+            {
+              "id": "p7-04",
+              "type": "single",
+              "directions": "Questions 153-154 refer to the following online chat discussion.",
+              "passages": [
+                {
+                  "kind": "chat",
+                  "title": "Online chat",
+                  "messages": [
+                    [
+                      "Leah Owusu",
+                      "11:02 A.M.",
+                      "Martin, the client from Vellora Foods just called. They want to move tomorrow's video call from 3:00 P.M. to 10:00 A.M."
+                    ],
+                    [
+                      "Martin Leclerc",
+                      "11:04 A.M.",
+                      "Tomorrow morning I'm at the warehouse inspection until noon."
+                    ],
+                    [
+                      "Leah Owusu",
+                      "11:05 A.M.",
+                      "Could Ana take your place? She knows the account well."
+                    ],
+                    [
+                      "Martin Leclerc",
+                      "11:07 A.M.",
+                      "She does, but the pricing questions are mine to answer."
+                    ],
+                    [
+                      "Leah Owusu",
+                      "11:08 A.M.",
+                      "Then I'll ask whether they can do 1:00 instead."
+                    ],
+                    [
+                      "Martin Leclerc",
+                      "11:09 A.M.",
+                      "Perfect. Let me know what they say."
+                    ]
+                  ],
+                  "ja": {
+                    "title": "オンラインチャット",
+                    "messages": [
+                      [
+                        "Leah Owusu",
+                        "11:02 A.M.",
+                        "Martin、Vellora Foods のお客様から今電話があったわ。明日のビデオ通話を午後3時から午前10時に変更したいそうよ。"
+                      ],
+                      [
+                        "Martin Leclerc",
+                        "11:04 A.M.",
+                        "明日の午前中は、正午まで倉庫の検査に行っているんだ。"
+                      ],
+                      [
+                        "Leah Owusu",
+                        "11:05 A.M.",
+                        "Ana に代わってもらえない？彼女はこの取引先のことをよく知っているし。"
+                      ],
+                      [
+                        "Martin Leclerc",
+                        "11:07 A.M.",
+                        "知ってはいるけど、価格についての質問は僕が答えることになっているんだ。"
+                      ],
+                      [
+                        "Leah Owusu",
+                        "11:08 A.M.",
+                        "それなら、代わりに1時にできないか聞いてみるわ。"
+                      ],
+                      [
+                        "Martin Leclerc",
+                        "11:09 A.M.",
+                        "完璧だ。先方の返事を教えて。"
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 153,
+                  "stem": "What does the client want to do?",
+                  "choices": [
+                    "Visit the warehouse",
+                    "Change the price of an order",
+                    "Speak with a different representative",
+                    "Hold a meeting earlier than planned"
+                  ],
+                  "explanation": "11:02 に、明日のビデオ通話を午後3時から午前10時に早めたいと連絡があったと書いている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "倉庫に行くのは Mr. Leclerc で、顧客ではない",
+                    "B": "価格の変更を求めているわけではない",
+                    "C": "担当者の交代は Ms. Owusu の案で、顧客の希望ではない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "They want to move tomorrow's video call from 3:00 P.M. to 10:00 A.M."
+                    }
+                  ],
+                  "stemJa": "顧客は何をしたいと思っていますか。",
+                  "choicesJa": [
+                    "倉庫を訪問する",
+                    "注文の価格を変更する",
+                    "別の担当者と話す",
+                    "予定より早く打ち合わせをする"
+                  ]
+                },
+                {
+                  "no": 154,
+                  "stem": "At 11:07 A.M., what does Mr. Leclerc imply when he writes, \"the pricing questions are mine to answer\"?",
+                  "choices": [
+                    "He has already sent a price list.",
+                    "He needs to take part in the call himself.",
+                    "He thinks Ana should handle the pricing.",
+                    "He is not familiar with the account."
+                  ],
+                  "explanation": "Ana に代わってもらう案に対し、価格の質問は自分が答える担当だと言っている。つまり自分が通話に出る必要がある。この後、時間を1時にずらす話になる。",
+                  "category": "意図",
+                  "whyWrong": {
+                    "A": "価格表を送ったという話は出ていない",
+                    "C": "価格は自分の担当だと言っており、逆の意味",
+                    "D": "取引先をよく知っているのは Ana についての話で、自分が知らないとは言っていない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Could Ana take your place?"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "Then I'll ask whether they can do 1:00 instead."
+                    }
+                  ],
+                  "stemJa": "午前11時7分に、Mr. Leclerc が \"the pricing questions are mine to answer\" と書いているのは、何を示唆していますか。",
+                  "choicesJa": [
+                    "すでに価格表を送った。",
+                    "自分で通話に参加する必要がある。",
+                    "価格は Ana が担当すべきだと思っている。",
+                    "その取引先のことをよく知らない。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問153〜154は、次のオンラインチャットの話し合いに関するものです。"
+            },
+            {
+              "id": "p7-05",
+              "type": "single",
+              "directions": "Questions 155-157 refer to the following e-mail.",
+              "passages": [
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "Jonas Whitfield",
+                    "From": "Taskmint Customer Success Team",
+                    "Date": "March 18",
+                    "Subject": "Your free trial ends soon"
+                  },
+                  "text": "Dear Mr. Whitfield,\n\nThank you for trying Taskmint, the project management tool for small teams. Your 30-day free trial will end on March 25. {{pos:1}} After that date, you will no longer be able to create new projects, although you will still be able to view existing ones.\n\nTo continue using all features, simply choose a plan from the Billing page in your account. {{pos:2}} Our Standard plan costs $8 per user per month, and our Plus plan, which includes time tracking and custom reports, costs $14 per user per month. {{pos:3}}\n\nIf you upgrade before March 25, you will receive 20 percent off your first three months. {{pos:4}} Should you need help deciding which plan is right for your team, reply to this e-mail, and one of our specialists will contact you.\n\nBest regards,\nThe Taskmint Customer Success Team",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "Jonas Whitfield",
+                      "From": "Taskmint カスタマーサクセスチーム",
+                      "Date": "3月18日",
+                      "Subject": "無料トライアル終了のお知らせ"
+                    },
+                    "text": "Whitfield 様\n\n小規模チーム向けのプロジェクト管理ツール Taskmint をお試しいただき、ありがとうございます。30日間の無料トライアルは3月25日に終了します。{{pos:1}} この日以降は、新しいプロジェクトを作成できなくなりますが、既存のプロジェクトは引き続き閲覧できます。\n\nすべての機能を引き続きご利用いただくには、アカウントの「お支払い」ページからプランをお選びください。{{pos:2}} Standard プランは1ユーザーあたり月額8ドル、時間管理とカスタムレポートの機能を含む Plus プランは1ユーザーあたり月額14ドルです。{{pos:3}}\n\n3月25日より前にアップグレードされると、最初の3か月が20パーセント引きになります。{{pos:4}} チームにどのプランが合うかお迷いの場合は、このメールにご返信ください。担当の専門スタッフからご連絡いたします。\n\nよろしくお願いいたします。\nTaskmint カスタマーサクセスチーム"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 155,
+                  "stem": "Why was the e-mail sent?",
+                  "choices": [
+                    "To confirm a payment",
+                    "To remind a customer that a trial period is ending",
+                    "To announce a new project management tool",
+                    "To request feedback on a product"
+                  ],
+                  "explanation": "件名と第1段落で、無料トライアルが3月25日に終わることを知らせ、有料プランへの移行を案内している。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "A": "まだ支払いはしておらず、確認の連絡ではない",
+                    "C": "Mr. Whitfield はすでにツールを試しており、新製品の発表ではない",
+                    "D": "感想や意見を求めてはいない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Your 30-day free trial will end on March 25."
+                    }
+                  ],
+                  "stemJa": "このEメールはなぜ送られましたか。",
+                  "choicesJa": [
+                    "支払いを確認するため",
+                    "顧客にトライアル期間の終了が近いことを知らせるため",
+                    "新しいプロジェクト管理ツールを発表するため",
+                    "製品についての意見を求めるため"
+                  ]
+                },
+                {
+                  "no": 156,
+                  "stem": "According to the e-mail, what is a feature of the Plus plan?",
+                  "choices": [
+                    "Free use for 30 days",
+                    "Help from a specialist",
+                    "Custom reports",
+                    "A lower monthly price"
+                  ],
+                  "explanation": "Plus プランは time tracking and custom reports を含むと書いてある。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "30日間の無料はトライアルの説明で、Plus プランの特徴ではない",
+                    "B": "専門スタッフはプラン選びの相談に応じる人で、Plus プランの機能ではない",
+                    "D": "Plus は月額14ドルで、Standard（8ドル）より高い"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "our Plus plan, which includes time tracking and custom reports"
+                    }
+                  ],
+                  "stemJa": "Eメールによると、Plus プランの特徴は何ですか。",
+                  "choicesJa": [
+                    "30日間の無料利用",
+                    "専門スタッフによる支援",
+                    "カスタムレポート",
+                    "より安い月額料金"
+                  ]
+                },
+                {
+                  "no": 157,
+                  "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This offer cannot be combined with other promotions.\"",
+                  "choices": [
+                    "[1]",
+                    "[2]",
+                    "[3]",
+                    "[4]"
+                  ],
+                  "explanation": "This offer（この特典）は直前の「3月25日までのアップグレードで最初の3か月が20%引き」を指す。[4] に入る。",
+                  "category": "文挿入",
+                  "whyWrong": {
+                    "A": "直前はトライアル終了日の説明で、This offer が指す特典がまだ出ていない",
+                    "B": "直前はプランの選び方の説明で、特典の話はない",
+                    "C": "直前は2つのプランの料金で、割引の特典はまだ出ていない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "If you upgrade before March 25, you will receive 20 percent off your first three months."
+                    }
+                  ],
+                  "stemJa": "[1]、[2]、[3]、[4] と記された位置のうち、次の文が入るのに最も適切なのはどこですか。\n\"This offer cannot be combined with other promotions.\"",
+                  "choicesJa": [
+                    "[1]",
+                    "[2]",
+                    "[3]",
+                    "[4]"
+                  ]
+                }
+              ],
+              "directionsJa": "設問155〜157は、次のEメールに関するものです。"
+            },
+            {
+              "id": "p7-06",
+              "type": "single",
+              "directions": "Questions 158-160 refer to the following article.",
+              "passages": [
+                {
+                  "kind": "article",
+                  "title": "Article",
+                  "text": "PORT ELLIS (May 6) — Calder Ferries announced on Monday that it will begin a new route between Port Ellis and Gull Island on June 15. The service will run four times a day during the summer season and twice a day from October through April.\n\nThe 40-minute crossing will be made by the Silver Tern, a vessel that the company purchased last year and has since refitted with more comfortable seating and a larger café.\n\n\"Until now, visitors have had to drive nearly three hours to reach the island by way of the northern bridge,\" said Calder Ferries president Monica Tran. \"We expect the new route to attract more day-trippers and support the island's small businesses.\"\n\nTickets go on sale on May 20 and can be purchased online or at the ferry terminal. Residents of Gull Island will receive a 25 percent discount.",
+                  "ja": {
+                    "title": "記事",
+                    "text": "PORT ELLIS（5月6日）— Calder Ferries は月曜日、6月15日に Port Ellis と Gull Island を結ぶ新しい航路を開設すると発表した。夏の期間は1日4便、10月から4月までは1日2便が運航される。\n\n40分の船旅には Silver Tern 号が使われる。同社が昨年購入し、その後、より快適な座席と広いカフェを備えるよう改修した船である。\n\n「これまで、観光客は北側の橋を経由して島まで3時間近く車を運転しなければなりませんでした」と Calder Ferries の社長 Monica Tran 氏は述べた。「新しい航路によって日帰り客が増え、島の小さな商店や事業を支えることになると期待しています。」\n\n乗船券は5月20日に発売され、オンラインまたはフェリーターミナルで購入できる。Gull Island の住民は25パーセントの割引を受けられる。"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 158,
+                  "stem": "What is the article mainly about?",
+                  "choices": [
+                    "A new transportation service",
+                    "The opening of a bridge",
+                    "A company's change of leadership",
+                    "A decline in tourism"
+                  ],
+                  "explanation": "Calder Ferries が Port Ellis と Gull Island を結ぶ新しいフェリー航路を始めるという記事。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "B": "橋はこれまでの行き方として出てくるだけで、開通の話ではない",
+                    "C": "社長はコメントしているだけで、経営陣の交代の話はない",
+                    "D": "観光客の減少ではなく、増加を期待している"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Calder Ferries announced on Monday that it will begin a new route between Port Ellis and Gull Island on June 15."
+                    }
+                  ],
+                  "stemJa": "この記事は主に何についてのものですか。",
+                  "choicesJa": [
+                    "新しい交通サービス",
+                    "橋の開通",
+                    "会社の経営陣の交代",
+                    "観光業の落ち込み"
+                  ]
+                },
+                {
+                  "no": 159,
+                  "stem": "In paragraph 1, the word \"run\" is closest in meaning to",
+                  "choices": [
+                    "manage",
+                    "extend",
+                    "operate",
+                    "hurry"
+                  ],
+                  "explanation": "The service will run four times a day は「1日4便運航する」。operate（運行する）が近い。",
+                  "category": "語彙（同義語）",
+                  "whyWrong": {
+                    "A": "manage は「経営する、管理する」。run a business の run の意味で、ここでは合わない",
+                    "B": "extend は「延長する」。便数の説明にならない",
+                    "D": "hurry は「急ぐ」。走るという意味の run で、ここでは合わない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "The service will run four times a day"
+                    }
+                  ],
+                  "stemJa": "第1段落の \"run\" という語に最も意味が近いのは",
+                  "choicesJa": [
+                    "経営する",
+                    "延長する",
+                    "運行する",
+                    "急ぐ"
+                  ]
+                },
+                {
+                  "no": 160,
+                  "stem": "What is indicated about the Silver Tern?",
+                  "choices": [
+                    "It was built for the company this year.",
+                    "It has been improved since it was bought.",
+                    "It will make the crossing twice a day in summer.",
+                    "It can carry cars to the island."
+                  ],
+                  "explanation": "昨年購入したあと、座席を快適にし、カフェを広くする改修（refitted）をしたと書いてある。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "昨年購入した船で、今年建造されたものではない",
+                    "C": "夏は1日4便。1日2便は10月から4月",
+                    "D": "車を運べるかどうかは書かれていない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "a vessel that the company purchased last year and has since refitted with more comfortable seating and a larger café"
+                    }
+                  ],
+                  "stemJa": "Silver Tern 号について何が示されていますか。",
+                  "choicesJa": [
+                    "今年、同社のために建造された。",
+                    "購入されてから改良された。",
+                    "夏は1日2便運航する。",
+                    "島まで車を運ぶことができる。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問158〜160は、次の記事に関するものです。"
+            },
+            {
+              "id": "p7-07",
+              "type": "single",
+              "directions": "Questions 161-163 refer to the following form.",
+              "passages": [
+                {
+                  "kind": "form",
+                  "title": "Form",
+                  "text": "Pinewood Kitchen Catering\nCatering Order Form",
+                  "table": {
+                    "headers": [
+                      "",
+                      ""
+                    ],
+                    "rows": [
+                      [
+                        "Customer name",
+                        "Teresa Lindgren, Avalon Architects"
+                      ],
+                      [
+                        "Event date",
+                        "Thursday, April 9"
+                      ],
+                      [
+                        "Delivery time",
+                        "11:30 A.M."
+                      ],
+                      [
+                        "Number of guests",
+                        "25"
+                      ],
+                      [
+                        "Menu",
+                        "[x] Sandwich platter   [ ] Hot buffet   [x] Fruit and dessert tray"
+                      ],
+                      [
+                        "Dietary needs",
+                        "4 vegetarian, 1 gluten-free"
+                      ],
+                      [
+                        "How did you hear about us?",
+                        "[ ] Web site   [x] Recommendation from a colleague   [ ] Advertisement"
+                      ]
+                    ]
+                  },
+                  "note": "Orders must be placed at least three business days before the event. A 50 percent deposit is required to confirm your order.\nDelivery is free within the city limits; a $15 fee applies to all other locations.",
+                  "ja": {
+                    "title": "申込用紙",
+                    "text": "Pinewood Kitchen Catering\nケータリング注文書",
+                    "table": {
+                      "headers": [
+                        "",
+                        ""
+                      ],
+                      "rows": [
+                        [
+                          "お客様名",
+                          "Teresa Lindgren, Avalon Architects"
+                        ],
+                        [
+                          "イベント日",
+                          "4月9日（木）"
+                        ],
+                        [
+                          "配達時間",
+                          "午前11:30"
+                        ],
+                        [
+                          "人数",
+                          "25"
+                        ],
+                        [
+                          "メニュー",
+                          "[x] サンドイッチの盛り合わせ   [ ] 温かいビュッフェ   [x] フルーツとデザートの盛り合わせ"
+                        ],
+                        [
+                          "食事の制限",
+                          "ベジタリアン4名、グルテンフリー1名"
+                        ],
+                        [
+                          "当店を何でお知りになりましたか。",
+                          "[ ] ウェブサイト   [x] 同僚からの紹介   [ ] 広告"
+                        ]
+                      ]
+                    },
+                    "note": "ご注文は、イベントの少なくとも3営業日前までにお願いします。ご注文の確定には、50パーセントの前払い金が必要です。\n市内への配達は無料です。それ以外の場所には一律15ドルの料金がかかります。"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 161,
+                  "stem": "What has Ms. Lindgren ordered?",
+                  "choices": [
+                    "A hot meal",
+                    "A sandwich platter only",
+                    "Food for 30 people",
+                    "Sandwiches and a dessert tray"
+                  ],
+                  "explanation": "メニュー欄でサンドイッチの盛り合わせとフルーツ・デザートの盛り合わせに [x] が付いている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "Hot buffet には印が付いていない",
+                    "B": "デザートの盛り合わせも選んでいる",
+                    "C": "人数は25人"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "[x] Sandwich platter   [ ] Hot buffet   [x] Fruit and dessert tray"
+                    }
+                  ],
+                  "stemJa": "Ms. Lindgren は何を注文しましたか。",
+                  "choicesJa": [
+                    "温かい食事",
+                    "サンドイッチの盛り合わせだけ",
+                    "30人分の料理",
+                    "サンドイッチとデザートの盛り合わせ"
+                  ]
+                },
+                {
+                  "no": 162,
+                  "stem": "What is suggested about Ms. Lindgren?",
+                  "choices": [
+                    "A coworker told her about Pinewood Kitchen.",
+                    "She has ordered from Pinewood Kitchen before.",
+                    "She will pick up the food herself.",
+                    "She works for a catering company."
+                  ],
+                  "explanation": "「当店を何で知ったか」の欄で「同僚からの紹介」に印が付いている。",
+                  "category": "推測",
+                  "whyWrong": {
+                    "B": "以前に注文したことがあるとは書かれていない",
+                    "C": "配達時間（Delivery time）を指定しており、取りに行くのではない",
+                    "D": "勤め先は建築事務所の Avalon Architects"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "[x] Recommendation from a colleague"
+                    }
+                  ],
+                  "stemJa": "Ms. Lindgren について何が示唆されていますか。",
+                  "choicesJa": [
+                    "同僚が彼女に Pinewood Kitchen のことを教えた。",
+                    "以前に Pinewood Kitchen に注文したことがある。",
+                    "自分で料理を受け取りに行く。",
+                    "ケータリング会社に勤めている。"
+                  ]
+                },
+                {
+                  "no": 163,
+                  "stem": "What is required to confirm an order?",
+                  "choices": [
+                    "A list of guests' names",
+                    "A partial payment",
+                    "A delivery fee of $15",
+                    "An order placed one week in advance"
+                  ],
+                  "explanation": "注文の確定には50パーセントの前払い金（deposit）が必要と書いてある。partial payment（一部の支払い）と言い換えている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "参加者の名簿は求められていない",
+                    "C": "15ドルは市外への配達料で、確定の条件ではない",
+                    "D": "注文は3営業日前まで。1週間前ではない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "A 50 percent deposit is required to confirm your order."
+                    }
+                  ],
+                  "stemJa": "注文を確定するには何が必要ですか。",
+                  "choicesJa": [
+                    "参加者の名簿",
+                    "代金の一部の支払い",
+                    "15ドルの配達料",
+                    "1週間前までの注文"
+                  ]
+                }
+              ],
+              "directionsJa": "設問161〜163は、次の申込用紙に関するものです。"
+            },
+            {
+              "id": "p7-08",
+              "type": "single",
+              "directions": "Questions 164-167 refer to the following online chat discussion.",
+              "passages": [
+                {
+                  "kind": "chat",
+                  "title": "Online chat",
+                  "messages": [
+                    [
+                      "Nadia Farouk",
+                      "3:15 P.M.",
+                      "Hi, both. The regional sales report is due to Ms. Petrov by noon on Friday. Where are we?"
+                    ],
+                    [
+                      "Ben Okoro",
+                      "3:17 P.M.",
+                      "I've finished the figures for the northern stores. The southern numbers are still missing two branches."
+                    ],
+                    [
+                      "Hiro Tanabe",
+                      "3:18 P.M.",
+                      "That's my part. The Dalton and Kingsway branches haven't sent their data yet. I've e-mailed them twice."
+                    ],
+                    [
+                      "Nadia Farouk",
+                      "3:20 P.M.",
+                      "Have you tried calling their managers directly?"
+                    ],
+                    [
+                      "Hiro Tanabe",
+                      "3:21 P.M.",
+                      "Not yet. I'll do that now."
+                    ],
+                    [
+                      "Ben Okoro",
+                      "3:23 P.M.",
+                      "While Hiro does that, I can start on the charts with what we have."
+                    ],
+                    [
+                      "Nadia Farouk",
+                      "3:24 P.M.",
+                      "Good idea. Hiro, if the data isn't in by tomorrow afternoon, let me know, and I'll ask Ms. Petrov for an extension."
+                    ],
+                    [
+                      "Hiro Tanabe",
+                      "3:25 P.M.",
+                      "Will do."
+                    ]
+                  ],
+                  "ja": {
+                    "title": "オンラインチャット",
+                    "messages": [
+                      [
+                        "Nadia Farouk",
+                        "3:15 P.M.",
+                        "2人とも、お疲れさま。地域別の売上報告書は、金曜日の正午までに Ms. Petrov に提出することになっています。進み具合はどうですか。"
+                      ],
+                      [
+                        "Ben Okoro",
+                        "3:17 P.M.",
+                        "北部の店舗の数字はまとめ終わりました。南部の数字は、まだ2つの支店の分が足りません。"
+                      ],
+                      [
+                        "Hiro Tanabe",
+                        "3:18 P.M.",
+                        "それは僕の担当です。Dalton 支店と Kingsway 支店がまだデータを送ってきていないんです。メールは2回送りました。"
+                      ],
+                      [
+                        "Nadia Farouk",
+                        "3:20 P.M.",
+                        "支店長に直接電話してみましたか。"
+                      ],
+                      [
+                        "Hiro Tanabe",
+                        "3:21 P.M.",
+                        "まだです。今すぐ電話します。"
+                      ],
+                      [
+                        "Ben Okoro",
+                        "3:23 P.M.",
+                        "Hiro が電話している間に、今あるデータでグラフ作りを始めておきます。"
+                      ],
+                      [
+                        "Nadia Farouk",
+                        "3:24 P.M.",
+                        "いい考えですね。Hiro、明日の午後までにデータが届かなかったら知らせてください。Ms. Petrov に締め切りの延長をお願いします。"
+                      ],
+                      [
+                        "Hiro Tanabe",
+                        "3:25 P.M.",
+                        "わかりました。"
+                      ]
+                    ]
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 164,
+                  "stem": "What are the writers working on?",
+                  "choices": [
+                    "A sales report",
+                    "A store opening",
+                    "A budget proposal",
+                    "A customer survey"
+                  ],
+                  "explanation": "3:15 に、地域別の売上報告書の締め切りと進み具合を聞いている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "B": "店舗の開店の話ではない",
+                    "C": "予算案の話ではない",
+                    "D": "顧客アンケートの話ではない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "The regional sales report is due to Ms. Petrov by noon on Friday."
+                    }
+                  ],
+                  "stemJa": "書き手たちは何に取り組んでいますか。",
+                  "choicesJa": [
+                    "売上報告書",
+                    "店舗の開店",
+                    "予算案",
+                    "顧客アンケート"
+                  ]
+                },
+                {
+                  "no": 165,
+                  "stem": "What problem does Mr. Tanabe mention?",
+                  "choices": [
+                    "A manager is on vacation.",
+                    "A chart contains errors.",
+                    "The deadline has been moved up.",
+                    "Some information has not been received."
+                  ],
+                  "explanation": "3:18 に、2つの支店からまだデータが届いていないと書いている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "支店長が休暇中だとは書かれていない",
+                    "B": "グラフはこれから作るところで、誤りの話はない",
+                    "C": "締め切りが早まったという話はない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "The Dalton and Kingsway branches haven't sent their data yet."
+                    }
+                  ],
+                  "stemJa": "Mr. Tanabe はどんな問題について述べていますか。",
+                  "choicesJa": [
+                    "支店長が休暇中である。",
+                    "グラフに誤りがある。",
+                    "締め切りが早まった。",
+                    "一部の情報が届いていない。"
+                  ]
+                },
+                {
+                  "no": 166,
+                  "stem": "At 3:21 P.M., what does Mr. Tanabe mean when he writes, \"Not yet\"?",
+                  "choices": [
+                    "He has not finished the charts.",
+                    "He has not contacted the branch managers by phone.",
+                    "He has not sent any e-mails.",
+                    "He has not met Ms. Petrov."
+                  ],
+                  "explanation": "「支店長に直接電話してみたか」という質問への答えで、まだ電話していないという意味。",
+                  "category": "意図",
+                  "whyWrong": {
+                    "A": "グラフは Mr. Okoro がこれから作ると言っている",
+                    "C": "メールはすでに2回送っている",
+                    "D": "Ms. Petrov に会うかどうかは聞かれていない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Have you tried calling their managers directly?"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "I've e-mailed them twice."
+                    }
+                  ],
+                  "stemJa": "午後3時21分に、Mr. Tanabe が \"Not yet\" と書いているのは、何を意味していますか。",
+                  "choicesJa": [
+                    "まだグラフを仕上げていない。",
+                    "まだ支店長に電話で連絡していない。",
+                    "まだメールを1通も送っていない。",
+                    "まだ Ms. Petrov に会っていない。"
+                  ]
+                },
+                {
+                  "no": 167,
+                  "stem": "What will Ms. Farouk most likely do if the data is not received by tomorrow afternoon?",
+                  "choices": [
+                    "Call the branch managers",
+                    "Finish the report herself",
+                    "Request more time from Ms. Petrov",
+                    "Visit the Dalton branch"
+                  ],
+                  "explanation": "3:24 に、明日の午後までにデータが届かなければ Ms. Petrov に締め切りの延長（extension）を頼むと書いている。",
+                  "category": "推測",
+                  "whyWrong": {
+                    "A": "支店長に電話するのは Mr. Tanabe",
+                    "B": "報告書を自分で仕上げるとは言っていない",
+                    "D": "支店を訪ねるとは言っていない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "if the data isn't in by tomorrow afternoon, let me know, and I'll ask Ms. Petrov for an extension"
+                    }
+                  ],
+                  "stemJa": "明日の午後までにデータが届かなかった場合、Ms. Farouk は何をすると考えられますか。",
+                  "choicesJa": [
+                    "支店長に電話する",
+                    "自分で報告書を仕上げる",
+                    "Ms. Petrov にもっと時間をもらえるよう頼む",
+                    "Dalton 支店を訪れる"
+                  ]
+                }
+              ],
+              "directionsJa": "設問164〜167は、次のオンラインチャットの話し合いに関するものです。"
+            },
+            {
+              "id": "p7-09",
+              "type": "single",
+              "directions": "Questions 168-171 refer to the following article.",
+              "passages": [
+                {
+                  "kind": "article",
+                  "title": "Article",
+                  "headline": "Orchard Valley Farmers Market Moves Indoors",
+                  "text": "CLAYTON (November 3) — The Orchard Valley Farmers Market, which has been held in the parking lot of Clayton High School every Saturday since 2012, will move into the former Rourke furniture store on Main Street this winter. {{pos:1}}\n\nMarket manager Elena Marsh said the change will allow vendors to sell year-round. \"In the past, we had to close from December to March because of the cold weather,\" she explained. {{pos:2}} \"Now our farmers and food producers will have a steady income even in the off-season.\"\n\nThe building offers space for up to 60 vendor stalls, nearly twice as many as the current outdoor location. {{pos:3}} The city has also agreed to keep the adjacent public parking lot free on Saturdays.\n\nThe first indoor market will be held on December 5. {{pos:4}} Vendors interested in renting a stall should apply through the market's Web site by November 20.",
+                  "ja": {
+                    "title": "記事",
+                    "headline": "Orchard Valley ファーマーズマーケットが屋内へ移転",
+                    "text": "CLAYTON（11月3日）— 2012年から毎週土曜日に Clayton High School の駐車場で開かれてきた Orchard Valley ファーマーズマーケットは、この冬、Main 通りにある元 Rourke 家具店の建物に移転する。{{pos:1}}\n\nマーケットの責任者 Elena Marsh 氏によると、この移転により、出店者は一年中販売できるようになる。「これまでは寒さのため、12月から3月まで休まなければなりませんでした」と同氏は説明した。{{pos:2}}「これからは、農家や食品生産者の皆さんが、閑散期でも安定した収入を得られます。」\n\nこの建物には最大60の出店ブースを置くことができ、現在の屋外会場のほぼ2倍の数になる。{{pos:3}} 市はまた、隣接する公共駐車場を土曜日は引き続き無料にすることに同意した。\n\n屋内での最初のマーケットは12月5日に開かれる。{{pos:4}} ブースの借用を希望する出店者は、11月20日までにマーケットのウェブサイトから申し込む必要がある。"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 168,
+                  "stem": "What is the article mainly about?",
+                  "choices": [
+                    "The closing of a furniture store",
+                    "The relocation of a weekly market",
+                    "A new high school building",
+                    "A change in city parking fees"
+                  ],
+                  "explanation": "毎週土曜日のファーマーズマーケットが、元家具店の建物へ移転するという記事。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "A": "家具店は移転先の建物として出てくるだけ（former＝元の）",
+                    "C": "高校の駐車場は今の会場で、新しい校舎の話ではない",
+                    "D": "駐車場は無料のままで、料金の変更ではない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "will move into the former Rourke furniture store on Main Street this winter"
+                    }
+                  ],
+                  "stemJa": "この記事は主に何についてのものですか。",
+                  "choicesJa": [
+                    "家具店の閉店",
+                    "毎週開かれる市場の移転",
+                    "高校の新しい校舎",
+                    "市の駐車料金の変更"
+                  ]
+                },
+                {
+                  "no": 169,
+                  "stem": "According to Ms. Marsh, what has been a disadvantage of the current location?",
+                  "choices": [
+                    "It has too few parking spaces.",
+                    "It is far from Main Street.",
+                    "Its rent has increased.",
+                    "It cannot be used in cold months."
+                  ],
+                  "explanation": "寒さのため12月から3月まで休まなければならなかったと述べている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "駐車場が足りないという話はない",
+                    "B": "Main 通りから遠いとは書かれていない",
+                    "C": "賃料の値上がりの話はない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "In the past, we had to close from December to March because of the cold weather"
+                    }
+                  ],
+                  "stemJa": "Ms. Marsh によると、現在の会場の欠点は何でしたか。",
+                  "choicesJa": [
+                    "駐車スペースが少なすぎる。",
+                    "Main 通りから遠い。",
+                    "賃料が上がった。",
+                    "寒い時期に使えない。"
+                  ]
+                },
+                {
+                  "no": 170,
+                  "stem": "In paragraph 3, the word \"adjacent\" is closest in meaning to",
+                  "choices": [
+                    "neighboring",
+                    "temporary",
+                    "spacious",
+                    "distant"
+                  ],
+                  "explanation": "the adjacent public parking lot は「（建物に）隣接する公共駐車場」。neighboring（隣の）が近い。",
+                  "category": "語彙（同義語）",
+                  "whyWrong": {
+                    "B": "temporary は「一時的な」。場所の位置関係を表さない",
+                    "C": "spacious は「広々とした」。位置ではなく広さの意味",
+                    "D": "distant は「遠い」。反対の意味"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "keep the adjacent public parking lot free on Saturdays"
+                    }
+                  ],
+                  "stemJa": "第3段落の \"adjacent\" という語に最も意味が近いのは",
+                  "choicesJa": [
+                    "隣の",
+                    "一時的な",
+                    "広々とした",
+                    "遠い"
+                  ]
+                },
+                {
+                  "no": 171,
+                  "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"As a result, the market will be able to welcome new vendors who have been on a waiting list.\"",
+                  "choices": [
+                    "[1]",
+                    "[2]",
+                    "[3]",
+                    "[4]"
+                  ],
+                  "explanation": "As a result（その結果）は、直前の「出店ブースが現在のほぼ2倍の60になる」を受ける。ブースが増えるので順番待ちの出店者を迎えられる。[3] に入る。",
+                  "category": "文挿入",
+                  "whyWrong": {
+                    "A": "直前は移転の発表だけで、ブースが増える話がまだ出ていない",
+                    "B": "直前は冬に休んでいたという話で、順番待ちの出店者を迎える結果につながらない",
+                    "D": "直前は最初の開催日で、その結果として新しい出店者を迎えるという流れにならない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "The building offers space for up to 60 vendor stalls, nearly twice as many as the current outdoor location."
+                    }
+                  ],
+                  "stemJa": "[1]、[2]、[3]、[4] と記された位置のうち、次の文が入るのに最も適切なのはどこですか。\n\"As a result, the market will be able to welcome new vendors who have been on a waiting list.\"",
+                  "choicesJa": [
+                    "[1]",
+                    "[2]",
+                    "[3]",
+                    "[4]"
+                  ]
+                }
+              ],
+              "directionsJa": "設問168〜171は、次の記事に関するものです。"
+            },
+            {
+              "id": "p7-10",
+              "type": "single",
+              "directions": "Questions 172-175 refer to the following letter.",
+              "passages": [
+                {
+                  "kind": "letter",
+                  "title": "Letter",
+                  "text": "Dear Ms. Delacroix,\n\nYour lease for Unit 4B at 2250 Wexford Road will expire on August 31. We are pleased to offer you the opportunity to renew it for another twelve months.\n\nUnder the new lease, the monthly rent will increase from $1,450 to $1,495, which reflects rising maintenance and insurance costs. All other terms, including the parking space assigned to your unit, will remain the same.\n\nOver the past year, we have replaced the windows in every unit and installed new washing machines in the basement laundry room. Next spring, we plan to add a secure bicycle storage area near the main entrance.\n\nIf you would like to renew, please sign both copies of the enclosed agreement and return one to the management office by July 15. If we do not hear from you by that date, we will assume that you plan to move out at the end of your current lease.\n\nSincerely,\nVictor Hale\nProperty Manager, Wexford Residential",
+                  "ja": {
+                    "title": "手紙",
+                    "text": "Delacroix 様\n\nWexford Road 2250番地 4B号室の賃貸借契約は、8月31日に満了いたします。つきましては、さらに12か月間の契約更新をご案内いたします。\n\n新しい契約では、月々の家賃が1,450ドルから1,495ドルに上がります。これは、維持管理費と保険料の上昇を反映したものです。お部屋に割り当てられた駐車スペースを含め、その他の条件はすべて変わりません。\n\nこの1年間で、全戸の窓を交換し、地下のランドリールームに新しい洗濯機を設置しました。来春には、正面入口の近くに鍵付きの自転車置き場を設ける予定です。\n\n更新をご希望の場合は、同封の契約書2部の両方にご署名のうえ、1部を7月15日までに管理事務所へご返送ください。この日までにご連絡がない場合は、現在の契約の終了時に退去されるものと判断いたします。\n\n敬具\nVictor Hale\n物件管理者、Wexford Residential"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 172,
+                  "stem": "Why was the letter written?",
+                  "choices": [
+                    "To offer a tenant a lease extension",
+                    "To announce the sale of a building",
+                    "To request a late payment",
+                    "To explain a new parking policy"
+                  ],
+                  "explanation": "第1段落で、契約満了に合わせて12か月の更新を申し出ている。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "B": "建物の売却の話はない",
+                    "C": "支払いの遅れについての請求ではない",
+                    "D": "駐車スペースは変わらないと書いてあり、新しい規則の説明ではない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "We are pleased to offer you the opportunity to renew it for another twelve months."
+                    }
+                  ],
+                  "stemJa": "この手紙はなぜ書かれましたか。",
+                  "choicesJa": [
+                    "借主に契約の延長を申し出るため",
+                    "建物の売却を知らせるため",
+                    "遅れている支払いを求めるため",
+                    "新しい駐車規則を説明するため"
+                  ]
+                },
+                {
+                  "no": 173,
+                  "stem": "What is the reason given for the rent increase?",
+                  "choices": [
+                    "The unit has been enlarged.",
+                    "A parking space has been added.",
+                    "Building expenses have gone up.",
+                    "New windows will be installed."
+                  ],
+                  "explanation": "家賃の値上げは「維持管理費と保険料の上昇を反映したもの」と説明している。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "部屋が広くなったとは書かれていない",
+                    "B": "駐車スペースは以前からのもので、変わらない",
+                    "D": "窓はすでに交換済みで、これからの工事ではない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "which reflects rising maintenance and insurance costs"
+                    }
+                  ],
+                  "stemJa": "家賃の値上げの理由として何が挙げられていますか。",
+                  "choicesJa": [
+                    "部屋が広くなった。",
+                    "駐車スペースが追加された。",
+                    "建物の経費が上がった。",
+                    "新しい窓が取り付けられる予定だ。"
+                  ]
+                },
+                {
+                  "no": 174,
+                  "stem": "What has been done at the building recently?",
+                  "choices": [
+                    "A bicycle storage area was built.",
+                    "New laundry equipment was installed.",
+                    "The main entrance was redesigned.",
+                    "The parking lot was expanded."
+                  ],
+                  "explanation": "この1年で、地下のランドリールームに新しい洗濯機を設置したと書いてある。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "自転車置き場は来春に設ける予定で、まだできていない",
+                    "C": "正面入口は自転車置き場の場所として出てくるだけ",
+                    "D": "駐車場を広げたとは書かれていない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "installed new washing machines in the basement laundry room"
+                    }
+                  ],
+                  "stemJa": "最近、建物で何が行われましたか。",
+                  "choicesJa": [
+                    "自転車置き場が作られた。",
+                    "新しい洗濯設備が設置された。",
+                    "正面入口のデザインが変わった。",
+                    "駐車場が拡張された。"
+                  ]
+                },
+                {
+                  "no": 175,
+                  "stem": "According to the letter, what will happen if Ms. Delacroix does not respond by July 15?",
+                  "choices": [
+                    "Her rent will increase immediately.",
+                    "She will receive a second letter.",
+                    "Her lease will be renewed automatically.",
+                    "The manager will assume that she is leaving."
+                  ],
+                  "explanation": "7月15日までに連絡がなければ、契約終了時に退去するものと判断すると書いてある。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "家賃がすぐに上がるとは書かれていない",
+                    "B": "2通目の手紙を送るとは書かれていない",
+                    "C": "自動更新ではなく、退去すると判断される"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "If we do not hear from you by that date, we will assume that you plan to move out at the end of your current lease."
+                    }
+                  ],
+                  "stemJa": "手紙によると、Ms. Delacroix が7月15日までに返事をしない場合、どうなりますか。",
+                  "choicesJa": [
+                    "家賃がすぐに上がる。",
+                    "2通目の手紙が届く。",
+                    "契約が自動的に更新される。",
+                    "管理者は彼女が退去するものと判断する。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問172〜175は、次の手紙に関するものです。"
+            },
+            {
+              "id": "p7-11",
+              "type": "double",
+              "directions": "Questions 176-180 refer to the following advertisement and e-mail.",
+              "passages": [
+                {
+                  "kind": "advertisement",
+                  "title": "Advertisement",
+                  "text": "Lumen Portrait Studio\nProfessional Headshots for Your Business\n\nMake a strong first impression on your company Web site, social media profiles, and printed materials. Our experienced photographers will help every member of your team look their best.\n\nPackages:\n- Basic: One photographer at your office for up to 2 hours. Includes 1 edited photo per person. $350\n- Standard: Up to 4 hours on-site. Includes 3 edited photos per person. $600\n- Premium: Up to a full day on-site with a professional makeup artist. Includes 5 edited photos per person. $1,100\n\nAll packages include a portable background and lighting equipment. Edited photos are delivered within 7 business days. Book before May 31 and receive 10 percent off any package.",
+                  "ja": {
+                    "title": "広告",
+                    "text": "Lumen Portrait Studio\nビジネス向けプロ撮影の顔写真\n\n会社のウェブサイト、ソーシャルメディアのプロフィール、印刷物で、強い第一印象を与えましょう。経験豊富な写真家が、チームの皆さん一人ひとりを最高の姿で撮影します。\n\nパッケージ：\n- ベーシック：写真家1名が貴社オフィスで最長2時間撮影。1人につき編集済み写真1枚。350ドル\n- スタンダード：出張撮影最長4時間。1人につき編集済み写真3枚。600ドル\n- プレミアム：プロのメイクアップアーティスト同行で、出張撮影最長1日。1人につき編集済み写真5枚。1,100ドル\n\nすべてのパッケージに、持ち運び式の背景と照明機材が含まれます。編集済みの写真は7営業日以内にお届けします。5月31日より前にご予約いただくと、どのパッケージも10パーセント引きになります。"
+                  }
+                },
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "bookings@lumenportrait.com",
+                    "From": "Owen Pritchard",
+                    "Date": "May 22",
+                    "Subject": "Headshots for our team"
+                  },
+                  "text": "Hello,\n\nI am the office manager at Calloway Legal Partners. We would like to arrange headshots for our 18 staff members, who will be featured on our redesigned Web site next month.\n\nSince we would like each person to have several photos to choose from, we are thinking of booking the package that provides three edited images per person. However, I am concerned that four hours may not be enough time for all of our staff. On average, how long does each person's session take?\n\nOur preferred date is Friday, June 12. Our office is closed to clients on Fridays, so we can use the main meeting room for the shoot.\n\nI look forward to hearing from you.\n\nOwen Pritchard",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "bookings@lumenportrait.com",
+                      "From": "Owen Pritchard",
+                      "Date": "5月22日",
+                      "Subject": "当社スタッフの顔写真について"
+                    },
+                    "text": "こんにちは。\n\nCalloway Legal Partners でオフィスマネージャーをしております。来月リニューアルする当社ウェブサイトに掲載するため、スタッフ18名の顔写真を撮影していただきたいと考えています。\n\n一人ひとりが何枚かの写真から選べるようにしたいので、1人につき編集済み写真が3枚付くパッケージを予約しようと考えています。ただ、4時間でスタッフ全員の撮影が終わるか心配です。1人あたりの撮影には、平均してどのくらい時間がかかりますか。\n\n希望日は6月12日（金）です。当社のオフィスは金曜日はお客様の来訪を受け付けていないので、撮影にはメインの会議室を使えます。\n\nご連絡をお待ちしております。\n\nOwen Pritchard"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 176,
+                  "stem": "What is NOT mentioned in the advertisement?",
+                  "choices": [
+                    "The delivery time for edited photos",
+                    "A limited-time discount",
+                    "Equipment provided by the studio",
+                    "The cost of additional photos"
+                  ],
+                  "explanation": "広告に書かれているのは、写真の納期（7営業日以内）、期間限定の割引（5月31日まで10%引き）、機材（背景と照明）。追加写真の料金は書かれていない。",
+                  "category": "NOT問題",
+                  "whyWrong": {
+                    "A": "Edited photos are delivered within 7 business days とある",
+                    "B": "Book before May 31 and receive 10 percent off とある",
+                    "C": "持ち運び式の背景と照明機材が含まれるとある"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Edited photos are delivered within 7 business days."
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "Book before May 31 and receive 10 percent off any package."
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "All packages include a portable background and lighting equipment."
+                    }
+                  ],
+                  "stemJa": "広告で述べられていないことは何ですか。",
+                  "choicesJa": [
+                    "編集済み写真の納期",
+                    "期間限定の割引",
+                    "スタジオが用意する機材",
+                    "追加の写真の料金"
+                  ]
+                },
+                {
+                  "no": 177,
+                  "stem": "What is the purpose of the e-mail?",
+                  "choices": [
+                    "To complain about photo quality",
+                    "To inquire about a service",
+                    "To change a booking date",
+                    "To apply for a job"
+                  ],
+                  "explanation": "パッケージの予約を考えていて、1人あたりの撮影時間を問い合わせている。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "A": "まだ撮影しておらず、写真の質への苦情ではない",
+                    "C": "まだ予約しておらず、希望日を伝えているだけ",
+                    "D": "仕事への応募ではない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "On average, how long does each person's session take?"
+                    }
+                  ],
+                  "stemJa": "このEメールの目的は何ですか。",
+                  "choicesJa": [
+                    "写真の品質について苦情を言うこと",
+                    "サービスについて問い合わせること",
+                    "予約日を変更すること",
+                    "仕事に応募すること"
+                  ]
+                },
+                {
+                  "no": 178,
+                  "stem": "Which package is Mr. Pritchard most likely interested in?",
+                  "choices": [
+                    "Standard",
+                    "Basic",
+                    "Premium",
+                    "A custom package"
+                  ],
+                  "explanation": "メールで「1人につき編集済み写真3枚」「4時間で足りるか心配」と書いている。広告では、写真3枚・最長4時間なのはスタンダード（2文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "B": "ベーシックは写真1枚・最長2時間",
+                    "C": "プレミアムは写真5枚・最長1日",
+                    "D": "特別なパッケージの話は出ていない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "we are thinking of booking the package that provides three edited images per person"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "Standard: Up to 4 hours on-site. Includes 3 edited photos per person. $600"
+                    }
+                  ],
+                  "stemJa": "Mr. Pritchard が関心を持っているパッケージはどれだと考えられますか。",
+                  "choicesJa": [
+                    "スタンダード",
+                    "ベーシック",
+                    "プレミアム",
+                    "特別注文のパッケージ"
+                  ]
+                },
+                {
+                  "no": 179,
+                  "stem": "What is suggested about Calloway Legal Partners?",
+                  "choices": [
+                    "It has recently moved to a new office.",
+                    "It needs photos for a printed brochure.",
+                    "It may qualify for a price reduction.",
+                    "It has used Lumen Portrait Studio before."
+                  ],
+                  "explanation": "メールは5月22日。広告では5月31日より前に予約すると10%引きなので、すぐ予約すれば割引を受けられる（2文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "新しいのはウェブサイトで、オフィスの移転の話はない",
+                    "B": "写真はリニューアルするウェブサイト用",
+                    "D": "以前に利用したとは書かれていない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "We would like to arrange headshots for our 18 staff members"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "Book before May 31 and receive 10 percent off any package."
+                    }
+                  ],
+                  "stemJa": "Calloway Legal Partners について何が示唆されていますか。",
+                  "choicesJa": [
+                    "最近、新しいオフィスに移転した。",
+                    "印刷パンフレット用の写真が必要だ。",
+                    "値引きを受けられる可能性がある。",
+                    "以前に Lumen Portrait Studio を利用したことがある。"
+                  ]
+                },
+                {
+                  "no": 180,
+                  "stem": "Why does Mr. Pritchard mention Fridays?",
+                  "choices": [
+                    "To explain why a room will be available",
+                    "To request a weekend appointment",
+                    "To ask for faster delivery",
+                    "To point out a scheduling conflict"
+                  ],
+                  "explanation": "金曜日は来客を受け付けていないので、撮影にメインの会議室を使える、と説明している。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "B": "金曜日は平日で、週末の予約を頼んでいるのではない",
+                    "C": "納期を早めてほしいとは書いていない",
+                    "D": "予定の重なりではなく、都合のよい理由として挙げている"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "Our office is closed to clients on Fridays, so we can use the main meeting room for the shoot."
+                    }
+                  ],
+                  "stemJa": "Mr. Pritchard はなぜ金曜日について述べていますか。",
+                  "choicesJa": [
+                    "部屋が使える理由を説明するため",
+                    "週末の予約を頼むため",
+                    "もっと早い納品を頼むため",
+                    "予定の重なりを指摘するため"
+                  ]
+                }
+              ],
+              "directionsJa": "設問176〜180は、次の広告とEメールに関するものです。"
+            },
+            {
+              "id": "p7-12",
+              "type": "double",
+              "directions": "Questions 181-185 refer to the following schedule and e-mail.",
+              "passages": [
+                {
+                  "kind": "schedule",
+                  "title": "Schedule",
+                  "text": "Westmore Expo Center — Shuttle Bus Timetable\nInternational Packaging Exhibition, October 6–8",
+                  "table": {
+                    "headers": [
+                      "Route",
+                      "Departs from",
+                      "First bus",
+                      "Last bus",
+                      "Frequency"
+                    ],
+                    "rows": [
+                      [
+                        "Route 1",
+                        "Central Station (North Exit)",
+                        "7:30 A.M.",
+                        "6:00 P.M.",
+                        "Every 15 minutes"
+                      ],
+                      [
+                        "Route 2",
+                        "Airport Terminal 2",
+                        "8:00 A.M.",
+                        "5:00 P.M.",
+                        "Every 30 minutes"
+                      ],
+                      [
+                        "Route 3",
+                        "Hotel Belmonte and Avery Plaza Hotel",
+                        "7:00 A.M.",
+                        "9:00 A.M.",
+                        "Every 20 minutes"
+                      ],
+                      [
+                        "Route 4",
+                        "Parking Lot C",
+                        "7:00 A.M.",
+                        "7:00 P.M.",
+                        "Every 10 minutes"
+                      ]
+                    ]
+                  },
+                  "note": "All shuttle buses are free for exhibition badge holders.\nOn October 8, the final day of the exhibition, all routes will stop running one hour earlier than shown.\nRoute 3 runs in the morning only. Return trips to the hotels can be arranged at the information desk.",
+                  "ja": {
+                    "title": "スケジュール",
+                    "text": "Westmore Expo Center — シャトルバス時刻表\n国際包装展示会、10月6日〜8日",
+                    "table": {
+                      "headers": [
+                        "路線",
+                        "出発地",
+                        "始発",
+                        "最終",
+                        "運行間隔"
+                      ],
+                      "rows": [
+                        [
+                          "1番路線",
+                          "中央駅（北口）",
+                          "午前7:30",
+                          "午後6:00",
+                          "15分ごと"
+                        ],
+                        [
+                          "2番路線",
+                          "空港第2ターミナル",
+                          "午前8:00",
+                          "午後5:00",
+                          "30分ごと"
+                        ],
+                        [
+                          "3番路線",
+                          "Hotel Belmonte および Avery Plaza Hotel",
+                          "午前7:00",
+                          "午前9:00",
+                          "20分ごと"
+                        ],
+                        [
+                          "4番路線",
+                          "C駐車場",
+                          "午前7:00",
+                          "午後7:00",
+                          "10分ごと"
+                        ]
+                      ]
+                    },
+                    "note": "展示会の入場バッジをお持ちの方は、すべてのシャトルバスを無料でご利用いただけます。\n展示会最終日の10月8日は、全路線とも表示より1時間早く運行を終了します。\n3番路線は午前のみの運行です。ホテルへの帰りの便は、案内デスクで手配できます。"
+                  }
+                },
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "Clara Jennings, Westmore Expo Center",
+                    "From": "Rafael Souza, Delmar Packaging",
+                    "Date": "September 28",
+                    "Subject": "Transportation for our booth staff"
+                  },
+                  "text": "Dear Ms. Jennings,\n\nOur company will be exhibiting at the International Packaging Exhibition, and six members of our booth staff will be staying at the Avery Plaza Hotel. We need to be at our booth by 7:45 A.M. each day to prepare before the doors open at 9:00.\n\nI have two questions. First, how long does the trip from the hotel to the Expo Center usually take? Second, on the last day, we plan to leave the exhibition hall at around 5:30 P.M. to catch a flight. Would it be possible to use the airport shuttle at that time, or should we arrange a taxi?\n\nThank you for your help.\n\nRafael Souza\nDelmar Packaging",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "Clara Jennings, Westmore Expo Center",
+                      "From": "Rafael Souza, Delmar Packaging",
+                      "Date": "9月28日",
+                      "Subject": "当社ブーススタッフの移動について"
+                    },
+                    "text": "Jennings 様\n\n当社は国際包装展示会に出展する予定で、ブーススタッフ6名が Avery Plaza Hotel に宿泊します。9時の開場前に準備をするため、毎日午前7時45分までにはブースに着いている必要があります。\n\n2点お尋ねします。1点目は、ホテルから Expo Center まで、通常どのくらい時間がかかりますか。2点目は、最終日、飛行機に間に合うよう午後5時30分ごろに展示会場を出る予定です。その時間に空港行きのシャトルを利用できますか。それとも、タクシーを手配したほうがよいでしょうか。\n\nよろしくお願いいたします。\n\nRafael Souza\nDelmar Packaging"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 181,
+                  "stem": "What is indicated about the shuttle buses?",
+                  "choices": [
+                    "They require a separate ticket.",
+                    "They are free for people with exhibition badges.",
+                    "They run every 15 minutes on all routes.",
+                    "They stop at the airport on Route 1."
+                  ],
+                  "explanation": "注記に、入場バッジを持っている人はすべてのシャトルバスが無料とある。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "別の乗車券が必要だとは書かれていない",
+                    "C": "15分ごとは1番路線だけ。路線によって間隔が違う",
+                    "D": "空港から出るのは2番路線"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "All shuttle buses are free for exhibition badge holders."
+                    }
+                  ],
+                  "stemJa": "シャトルバスについて何が示されていますか。",
+                  "choicesJa": [
+                    "別の乗車券が必要だ。",
+                    "展示会のバッジを持つ人は無料だ。",
+                    "全路線が15分ごとに運行する。",
+                    "1番路線は空港に停車する。"
+                  ]
+                },
+                {
+                  "no": 182,
+                  "stem": "Which route runs most frequently?",
+                  "choices": [
+                    "Route 1",
+                    "Route 2",
+                    "Route 3",
+                    "Route 4"
+                  ],
+                  "explanation": "運行間隔は1番が15分、2番が30分、3番が20分、4番が10分。最も本数が多いのは4番路線。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "15分ごとで、4番路線（10分ごと）より少ない",
+                    "B": "30分ごとで最も少ない",
+                    "C": "20分ごとで、しかも午前だけ"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Every 10 minutes"
+                    }
+                  ],
+                  "stemJa": "最も頻繁に運行しているのはどの路線ですか。",
+                  "choicesJa": [
+                    "1番路線",
+                    "2番路線",
+                    "3番路線",
+                    "4番路線"
+                  ]
+                },
+                {
+                  "no": 183,
+                  "stem": "Why did Mr. Souza write to Ms. Jennings?",
+                  "choices": [
+                    "To ask about transportation options",
+                    "To reserve a hotel room",
+                    "To request a larger booth",
+                    "To change the date of a flight"
+                  ],
+                  "explanation": "ホテルからの所要時間と、最終日に空港シャトルを使えるかを質問している。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "B": "ホテルはすでに決まっており、予約の依頼ではない",
+                    "C": "ブースの大きさの話はない",
+                    "D": "飛行機に間に合う方法を聞いており、便の変更ではない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "First, how long does the trip from the hotel to the Expo Center usually take?"
+                    },
+                    {
+                      "passage": 1,
+                      "quote": "Would it be possible to use the airport shuttle at that time, or should we arrange a taxi?"
+                    }
+                  ],
+                  "stemJa": "Mr. Souza はなぜ Ms. Jennings にメールを書きましたか。",
+                  "choicesJa": [
+                    "移動手段について尋ねるため",
+                    "ホテルの部屋を予約するため",
+                    "より大きなブースを頼むため",
+                    "飛行機の日付を変えるため"
+                  ]
+                },
+                {
+                  "no": 184,
+                  "stem": "Which route will Mr. Souza's staff most likely take in the morning?",
+                  "choices": [
+                    "Route 1",
+                    "Route 2",
+                    "Route 3",
+                    "Route 4"
+                  ],
+                  "explanation": "スタッフは Avery Plaza Hotel に泊まる（メール）。時刻表では、そのホテルから出るのは3番路線（2文書参照）。始発7:00 なので7:45 にも間に合う。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "1番路線は中央駅から出る",
+                    "B": "2番路線は空港から出る",
+                    "D": "4番路線は駐車場から出る"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "six members of our booth staff will be staying at the Avery Plaza Hotel"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "Hotel Belmonte and Avery Plaza Hotel"
+                    }
+                  ],
+                  "stemJa": "Mr. Souza のスタッフは、午前中にどの路線を利用すると考えられますか。",
+                  "choicesJa": [
+                    "1番路線",
+                    "2番路線",
+                    "3番路線",
+                    "4番路線"
+                  ]
+                },
+                {
+                  "no": 185,
+                  "stem": "What is suggested about Mr. Souza's plan for October 8?",
+                  "choices": [
+                    "His staff will need to leave before the exhibition opens.",
+                    "The hotel shuttle will be available at 5:30 P.M.",
+                    "His staff can take a shuttle directly from the hall to the airport.",
+                    "The airport shuttle will not be running when his staff want to leave."
+                  ],
+                  "explanation": "空港行きの2番路線の最終は午後5時だが、最終日の10月8日は1時間早く終わる（午後4時）。5時30分に出る予定なので、空港シャトルは運行していない（2文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "会場を出るのは午後5時30分ごろで、開場前ではない",
+                    "B": "3番路線（ホテル行き）は午前のみの運行",
+                    "C": "最終日は2番路線が午後4時に終わるので、5時30分には乗れない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "on the last day, we plan to leave the exhibition hall at around 5:30 P.M. to catch a flight"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "On October 8, the final day of the exhibition, all routes will stop running one hour earlier than shown."
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "5:00 P.M."
+                    }
+                  ],
+                  "stemJa": "10月8日の Mr. Souza の予定について何が示唆されていますか。",
+                  "choicesJa": [
+                    "スタッフは展示会が始まる前に出発しなければならない。",
+                    "午後5時30分にホテル行きのシャトルが利用できる。",
+                    "スタッフは会場から空港へ直接シャトルで行ける。",
+                    "スタッフが出発したい時間には、空港行きのシャトルが運行していない。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問181〜185は、次のスケジュールとEメールに関するものです。"
+            },
+            {
+              "id": "p7-13",
+              "type": "triple",
+              "directions": "Questions 186-190 refer to the following Web page, booking confirmation, and e-mail.",
+              "passages": [
+                {
+                  "kind": "webpage",
+                  "title": "Web page",
+                  "text": "Stratton Business Center\nMeeting Room Rates",
+                  "table": {
+                    "headers": [
+                      "Room",
+                      "Capacity",
+                      "Half day (4 hours)",
+                      "Full day (8 hours)"
+                    ],
+                    "rows": [
+                      [
+                        "Oak Room",
+                        "8 people",
+                        "$120",
+                        "$200"
+                      ],
+                      [
+                        "Cedar Room",
+                        "16 people",
+                        "$180",
+                        "$320"
+                      ],
+                      [
+                        "Birch Hall",
+                        "40 people",
+                        "$350",
+                        "$600"
+                      ],
+                      [
+                        "Summit Suite",
+                        "80 people",
+                        "$600",
+                        "$1,050"
+                      ]
+                    ]
+                  },
+                  "note": "All rooms include Wi-Fi, a projector, and a whiteboard.\nCoffee and tea service: $6 per person per half day.\nBookings canceled less than 48 hours in advance will be charged 50 percent of the room fee.",
+                  "ja": {
+                    "title": "ウェブページ",
+                    "text": "Stratton Business Center\n会議室の料金",
+                    "table": {
+                      "headers": [
+                        "部屋",
+                        "定員",
+                        "半日（4時間）",
+                        "終日（8時間）"
+                      ],
+                      "rows": [
+                        [
+                          "Oak Room",
+                          "8名",
+                          "$120",
+                          "$200"
+                        ],
+                        [
+                          "Cedar Room",
+                          "16名",
+                          "$180",
+                          "$320"
+                        ],
+                        [
+                          "Birch Hall",
+                          "40名",
+                          "$350",
+                          "$600"
+                        ],
+                        [
+                          "Summit Suite",
+                          "80名",
+                          "$600",
+                          "$1,050"
+                        ]
+                      ]
+                    },
+                    "note": "すべての部屋に、Wi-Fi、プロジェクター、ホワイトボードが備わっています。\nコーヒー・紅茶サービス：半日につき1人6ドル。\n48時間前を過ぎてからのキャンセルには、部屋代の50パーセントを申し受けます。"
+                  }
+                },
+                {
+                  "kind": "form",
+                  "title": "Booking confirmation",
+                  "text": "Stratton Business Center — Booking Confirmation\nConfirmation No. SB-20417",
+                  "table": {
+                    "headers": [
+                      "",
+                      ""
+                    ],
+                    "rows": [
+                      [
+                        "Client",
+                        "Mireille Fontaine, Orbis Consulting"
+                      ],
+                      [
+                        "Date",
+                        "Wednesday, March 11"
+                      ],
+                      [
+                        "Time",
+                        "9:00 A.M. – 1:00 P.M."
+                      ],
+                      [
+                        "Room",
+                        "Cedar Room"
+                      ],
+                      [
+                        "Attendees",
+                        "14"
+                      ],
+                      [
+                        "Coffee and tea service",
+                        "[x] Yes   [ ] No"
+                      ],
+                      [
+                        "Estimated total",
+                        "$264"
+                      ]
+                    ]
+                  },
+                  "note": "Please present this confirmation at the reception desk when you arrive. Changes may be requested by e-mail up to 48 hours before your booking.",
+                  "ja": {
+                    "title": "予約確認書",
+                    "text": "Stratton Business Center — 予約確認書\n確認番号 SB-20417",
+                    "table": {
+                      "headers": [
+                        "",
+                        ""
+                      ],
+                      "rows": [
+                        [
+                          "お客様",
+                          "Mireille Fontaine, Orbis Consulting"
+                        ],
+                        [
+                          "日付",
+                          "3月11日（水）"
+                        ],
+                        [
+                          "時間",
+                          "午前9:00〜午後1:00"
+                        ],
+                        [
+                          "部屋",
+                          "Cedar Room"
+                        ],
+                        [
+                          "参加人数",
+                          "14"
+                        ],
+                        [
+                          "コーヒー・紅茶サービス",
+                          "[x] あり   [ ] なし"
+                        ],
+                        [
+                          "見積もり合計",
+                          "$264"
+                        ]
+                      ]
+                    },
+                    "note": "ご来館の際は、受付でこの確認書をご提示ください。変更は、ご予約の48時間前までメールで承ります。"
+                  }
+                },
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "bookings@strattonbc.com",
+                    "From": "Mireille Fontaine",
+                    "Date": "March 6",
+                    "Subject": "Booking SB-20417"
+                  },
+                  "text": "Hello,\n\nI have a room booked for a client workshop on March 11. Since I made the original reservation, we have had more interest than expected, and the number of participants has grown to 30. I would therefore like to move to a larger room, if one is available.\n\nIn addition, the session will now continue into the afternoon, so we will need the room for the full day instead. Please keep the coffee and tea service for all participants.\n\nCould you send me an updated estimate?\n\nBest regards,\nMireille Fontaine",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "bookings@strattonbc.com",
+                      "From": "Mireille Fontaine",
+                      "Date": "3月6日",
+                      "Subject": "予約 SB-20417 について"
+                    },
+                    "text": "こんにちは。\n\n3月11日の顧客向けワークショップのために部屋を予約しています。最初に予約してから、予想以上に関心が集まり、参加者が30名に増えました。そのため、空いていれば、より広い部屋に移りたいと考えています。\n\nまた、セッションが午後まで続くことになったので、代わりに終日部屋を使う必要があります。コーヒー・紅茶サービスは、参加者全員分をそのままお願いします。\n\n新しい見積もりを送っていただけますか。\n\nよろしくお願いいたします。\nMireille Fontaine"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 186,
+                  "stem": "According to the Web page, what is included with every room?",
+                  "choices": [
+                    "Coffee and tea",
+                    "A parking space",
+                    "Presentation equipment",
+                    "Free cancellation"
+                  ],
+                  "explanation": "すべての部屋に Wi-Fi、プロジェクター、ホワイトボードがある。プロジェクターを presentation equipment と言い換えている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "コーヒー・紅茶は1人6ドルの有料サービス",
+                    "B": "駐車場の話は出ていない",
+                    "D": "48時間を切ってからのキャンセルは50パーセントかかる"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "All rooms include Wi-Fi, a projector, and a whiteboard."
+                    }
+                  ],
+                  "stemJa": "ウェブページによると、すべての部屋に含まれているものは何ですか。",
+                  "choicesJa": [
+                    "コーヒーと紅茶",
+                    "駐車スペース",
+                    "発表用の機器",
+                    "無料のキャンセル"
+                  ]
+                },
+                {
+                  "no": 187,
+                  "stem": "What is indicated about Ms. Fontaine's original booking?",
+                  "choices": [
+                    "It was for a full day.",
+                    "It was for a half day.",
+                    "It did not include refreshments.",
+                    "It was for the Oak Room."
+                  ],
+                  "explanation": "確認書の時間は午前9時〜午後1時の4時間。ウェブページでは4時間が半日料金にあたる。Cedar Room の半日180ドル＋コーヒー14人×6ドル＝264ドルとも一致する（2文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "終日は8時間。予約は4時間",
+                    "C": "コーヒー・紅茶サービスに [x] Yes が付いている",
+                    "D": "予約した部屋は Cedar Room"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "9:00 A.M. – 1:00 P.M."
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "$180"
+                    },
+                    {
+                      "passage": 1,
+                      "quote": "$264"
+                    }
+                  ],
+                  "stemJa": "Ms. Fontaine の最初の予約について何が示されていますか。",
+                  "choicesJa": [
+                    "終日の予約だった。",
+                    "半日の予約だった。",
+                    "飲み物が含まれていなかった。",
+                    "Oak Room の予約だった。"
+                  ]
+                },
+                {
+                  "no": 188,
+                  "stem": "Why did Ms. Fontaine send the e-mail?",
+                  "choices": [
+                    "To change the details of a booking",
+                    "To cancel a workshop",
+                    "To complain about a room",
+                    "To ask about payment methods"
+                  ],
+                  "explanation": "参加者が増えたので広い部屋に移り、終日に延ばしたいと、予約内容の変更を頼んでいる。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "B": "ワークショップは中止せず、規模が大きくなる",
+                    "C": "部屋への苦情ではない",
+                    "D": "支払い方法ではなく、新しい見積もりを頼んでいる"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 2,
+                      "quote": "I would therefore like to move to a larger room, if one is available."
+                    }
+                  ],
+                  "stemJa": "Ms. Fontaine はなぜEメールを送りましたか。",
+                  "choicesJa": [
+                    "予約の内容を変更するため",
+                    "ワークショップを中止するため",
+                    "部屋について苦情を言うため",
+                    "支払い方法について尋ねるため"
+                  ]
+                },
+                {
+                  "no": 189,
+                  "stem": "Which room will Ms. Fontaine most likely be moved to?",
+                  "choices": [
+                    "Oak Room",
+                    "Cedar Room",
+                    "Summit Suite",
+                    "Birch Hall"
+                  ],
+                  "explanation": "参加者は30名（メール）。ウェブページで30名が入る部屋のうち、より大きい部屋で最も小さいのは定員40名の Birch Hall（2文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "定員8名で、30名は入らない",
+                    "B": "今の部屋（定員16名）で、30名は入らない",
+                    "C": "定員80名で入るが、30名には大きすぎ、料金も高い"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 2,
+                      "quote": "the number of participants has grown to 30"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "40 people"
+                    }
+                  ],
+                  "stemJa": "Ms. Fontaine はどの部屋に移ると考えられますか。",
+                  "choicesJa": [
+                    "Oak Room",
+                    "Cedar Room",
+                    "Summit Suite",
+                    "Birch Hall"
+                  ]
+                },
+                {
+                  "no": 190,
+                  "stem": "What is suggested about Ms. Fontaine's request?",
+                  "choices": [
+                    "It will result in a cancellation fee.",
+                    "It must be made in person.",
+                    "It was made within the allowed time.",
+                    "It will reduce the total cost."
+                  ],
+                  "explanation": "確認書では、変更は予約の48時間前までメールで受け付ける。メールは3月6日で、予約日（3月11日）の5日前なので期限内（2文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "キャンセルではなく変更で、48時間より前に連絡している",
+                    "B": "変更はメールで受け付けると書いてある",
+                    "D": "広い部屋・終日・人数増なので、費用は上がる"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 2,
+                      "quote": "I have a room booked for a client workshop on March 11."
+                    },
+                    {
+                      "passage": 1,
+                      "quote": "Changes may be requested by e-mail up to 48 hours before your booking."
+                    }
+                  ],
+                  "stemJa": "Ms. Fontaine の依頼について何が示唆されていますか。",
+                  "choicesJa": [
+                    "キャンセル料がかかる。",
+                    "直接出向いて依頼しなければならない。",
+                    "認められた期限内に行われた。",
+                    "合計金額が下がる。"
+                  ]
+                }
+              ],
+              "directionsJa": "設問186〜190は、次のウェブページ、予約確認書、Eメールに関するものです。"
+            },
+            {
+              "id": "p7-14",
+              "type": "triple",
+              "directions": "Questions 191-195 refer to the following memo, chart, and e-mail.",
+              "passages": [
+                {
+                  "kind": "memo",
+                  "title": "Memo",
+                  "header": {
+                    "To": "All department heads",
+                    "From": "Samuel Brandt, IT Manager",
+                    "Date": "January 19",
+                    "Subject": "Printer replacement"
+                  },
+                  "text": "As many of you know, most of our office printers are more than eight years old and frequently need repairs. We have therefore decided to lease new multifunction printers for the entire office starting in March.\n\nI have narrowed the choice down to four suppliers, and a summary of their offers is attached. Because our monthly printing volume has averaged about 12,000 pages, the lease must cover at least that amount. Our priority is the lowest monthly cost that meets this requirement, but on-site repair service within 24 hours is also essential.\n\nPlease send any comments to me by January 26.",
+                  "ja": {
+                    "title": "社内通知",
+                    "header": {
+                      "To": "部門長各位",
+                      "From": "Samuel Brandt, IT マネージャー",
+                      "Date": "1月19日",
+                      "Subject": "プリンターの入れ替えについて"
+                    },
+                    "text": "ご存じの方も多いと思いますが、当社のオフィスのプリンターの多くは8年以上使っており、たびたび修理が必要になっています。そこで、3月からオフィス全体に新しい複合機をリースで導入することにしました。\n\n候補は4社に絞り込み、各社の提案の概要を添付しました。月間の印刷量は平均約12,000ページなので、リースは少なくともその量をカバーしなければなりません。この条件を満たすなかで月額費用が最も安いことを優先しますが、24時間以内の出張修理サービスも欠かせません。\n\nご意見があれば、1月26日までに私にお送りください。"
+                  }
+                },
+                {
+                  "kind": "table",
+                  "title": "Chart",
+                  "text": "Multifunction Printer Lease Offers (monthly, entire office)",
+                  "table": {
+                    "headers": [
+                      "Supplier",
+                      "Monthly fee",
+                      "Pages included per month",
+                      "Repair response time"
+                    ],
+                    "rows": [
+                      [
+                        "Corvex Office Systems",
+                        "$410",
+                        "10,000",
+                        "Within 24 hours"
+                      ],
+                      [
+                        "Printwell Solutions",
+                        "$455",
+                        "15,000",
+                        "Within 24 hours"
+                      ],
+                      [
+                        "Nexagraph",
+                        "$430",
+                        "15,000",
+                        "Within 48 hours"
+                      ],
+                      [
+                        "Tallis Imaging",
+                        "$520",
+                        "20,000",
+                        "Within 8 hours"
+                      ]
+                    ]
+                  },
+                  "ja": {
+                    "title": "比較表",
+                    "text": "複合機リースの提案（月額、オフィス全体）",
+                    "table": {
+                      "headers": [
+                        "業者",
+                        "月額料金",
+                        "月間の印刷枚数（込み）",
+                        "修理対応時間"
+                      ],
+                      "rows": [
+                        [
+                          "Corvex Office Systems",
+                          "$410",
+                          "10,000",
+                          "24時間以内"
+                        ],
+                        [
+                          "Printwell Solutions",
+                          "$455",
+                          "15,000",
+                          "24時間以内"
+                        ],
+                        [
+                          "Nexagraph",
+                          "$430",
+                          "15,000",
+                          "48時間以内"
+                        ],
+                        [
+                          "Tallis Imaging",
+                          "$520",
+                          "20,000",
+                          "8時間以内"
+                        ]
+                      ]
+                    }
+                  }
+                },
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "Samuel Brandt",
+                    "From": "Alicia Moreau, Finance Department",
+                    "Date": "January 23",
+                    "Subject": "RE: Printer replacement"
+                  },
+                  "text": "Hi Samuel,\n\nThank you for preparing the comparison. Based on the criteria in your memo, I think the choice is clear. Please note, however, that our printing volume is likely to rise this spring, when the marketing department begins producing its catalogs in-house. They estimate an additional 3,000 pages per month.\n\nEven so, the supplier that best meets your criteria should still be suitable, since its plan includes enough pages for the higher volume. Before signing, could you confirm whether the lease can be ended early if we move to a new office next year? The board is still considering that option.\n\nBest,\nAlicia",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "Samuel Brandt",
+                      "From": "Alicia Moreau, 経理部",
+                      "Date": "1月23日",
+                      "Subject": "RE: プリンターの入れ替えについて"
+                    },
+                    "text": "Samuel さん\n\n比較資料を用意してくださり、ありがとうございます。社内通知の基準に基づけば、どこを選ぶべきかは明らかだと思います。ただし、この春、マーケティング部がカタログを社内で制作し始めると、印刷量が増える見込みである点にご注意ください。同部は、月3,000ページほど増えると見積もっています。\n\nそれでも、基準に最も合う業者は、増えた量にも足りる枚数がプランに含まれているので、引き続き適していると思います。契約の前に、来年新しいオフィスに移転した場合、リースを途中で解約できるかを確認していただけますか。取締役会はまだその案を検討中です。\n\nよろしくお願いします。\nAlicia"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 191,
+                  "stem": "Why was the memo sent?",
+                  "choices": [
+                    "To explain a plan to replace equipment",
+                    "To announce an office move",
+                    "To request repairs to printers",
+                    "To introduce a new IT manager"
+                  ],
+                  "explanation": "古いプリンターを新しい複合機のリースに入れ替える計画と、業者選びの基準を説明している。",
+                  "category": "目的",
+                  "whyWrong": {
+                    "B": "移転の話はメールに出てくるだけで、しかもまだ検討中",
+                    "C": "修理を頼むのではなく、入れ替えを決めた",
+                    "D": "IT マネージャーは差出人で、新任の紹介ではない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "We have therefore decided to lease new multifunction printers for the entire office starting in March."
+                    }
+                  ],
+                  "stemJa": "この社内通知はなぜ送られましたか。",
+                  "choicesJa": [
+                    "機器を入れ替える計画を説明するため",
+                    "オフィスの移転を発表するため",
+                    "プリンターの修理を依頼するため",
+                    "新しい IT マネージャーを紹介するため"
+                  ]
+                },
+                {
+                  "no": 192,
+                  "stem": "In the memo, the word \"essential\" in paragraph 2 is closest in meaning to",
+                  "choices": [
+                    "optional",
+                    "expensive",
+                    "necessary",
+                    "efficient"
+                  ],
+                  "explanation": "on-site repair service within 24 hours is also essential は「24時間以内の出張修理も欠かせない」。necessary（必要な）が近い。",
+                  "category": "語彙（同義語）",
+                  "whyWrong": {
+                    "A": "optional は「任意の」。反対の意味",
+                    "B": "expensive は「高価な」。条件の重要さを表さない",
+                    "D": "efficient は「効率的な」。意味が違う"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "on-site repair service within 24 hours is also essential"
+                    }
+                  ],
+                  "stemJa": "社内通知の第2段落にある \"essential\" という語に最も意味が近いのは",
+                  "choicesJa": [
+                    "任意の",
+                    "高価な",
+                    "必要な",
+                    "効率的な"
+                  ]
+                },
+                {
+                  "no": 193,
+                  "stem": "Which supplier will most likely be selected?",
+                  "choices": [
+                    "Corvex Office Systems",
+                    "Printwell Solutions",
+                    "Nexagraph",
+                    "Tallis Imaging"
+                  ],
+                  "explanation": "条件は、月12,000ページ以上・24時間以内の修理・その中で最も安いこと（社内通知）。比較表で条件を満たすのは Printwell（455ドル）と Tallis（520ドル）で、安いのは Printwell。メールの「増えた量（約15,000ページ）にも足りる」とも合う（3文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "月10,000ページで、12,000ページに足りない",
+                    "C": "修理対応が48時間以内で、24時間の条件を満たさない",
+                    "D": "条件は満たすが、Printwell より月額が高い"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "the lease must cover at least that amount"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "on-site repair service within 24 hours is also essential"
+                    },
+                    {
+                      "passage": 1,
+                      "quote": "$455"
+                    },
+                    {
+                      "passage": 2,
+                      "quote": "since its plan includes enough pages for the higher volume"
+                    }
+                  ],
+                  "stemJa": "どの業者が選ばれると考えられますか。",
+                  "choicesJa": [
+                    "Corvex Office Systems",
+                    "Printwell Solutions",
+                    "Nexagraph",
+                    "Tallis Imaging"
+                  ]
+                },
+                {
+                  "no": 194,
+                  "stem": "What is suggested about the marketing department?",
+                  "choices": [
+                    "It has requested a new printer.",
+                    "It is planning to hire more staff.",
+                    "It produces catalogs every month.",
+                    "It currently has its catalogs printed elsewhere."
+                  ],
+                  "explanation": "この春からカタログを「社内で（in-house）」作り始めるとあるので、今は外部に印刷を頼んでいると考えられる。",
+                  "category": "推測",
+                  "whyWrong": {
+                    "A": "新しいプリンターを頼んだとは書かれていない",
+                    "B": "人を雇う話は出ていない",
+                    "C": "カタログを毎月作っているとは書かれていない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 2,
+                      "quote": "when the marketing department begins producing its catalogs in-house"
+                    }
+                  ],
+                  "stemJa": "マーケティング部について何が示唆されていますか。",
+                  "choicesJa": [
+                    "新しいプリンターを要望した。",
+                    "職員を増やす予定だ。",
+                    "毎月カタログを制作している。",
+                    "現在はカタログの印刷を外部に頼んでいる。"
+                  ]
+                },
+                {
+                  "no": 195,
+                  "stem": "What does Ms. Moreau ask Mr. Brandt to find out?",
+                  "choices": [
+                    "Whether a contract can be canceled early",
+                    "How many pages the marketing department prints",
+                    "When the printers can be delivered",
+                    "Whether repairs are included in the fee"
+                  ],
+                  "explanation": "来年移転する場合に、リースを途中で終了できるか確認してほしいと頼んでいる。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "B": "マーケティング部の枚数（月3,000ページ）はすでに書いている",
+                    "C": "納入時期の確認は頼んでいない",
+                    "D": "修理費が料金に含まれるかは聞いていない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 2,
+                      "quote": "could you confirm whether the lease can be ended early if we move to a new office next year?"
+                    }
+                  ],
+                  "stemJa": "Ms. Moreau は Mr. Brandt に何を確認するよう頼んでいますか。",
+                  "choicesJa": [
+                    "契約を途中で解約できるかどうか",
+                    "マーケティング部の印刷枚数",
+                    "プリンターが納入される時期",
+                    "修理が料金に含まれるかどうか"
+                  ]
+                }
+              ],
+              "directionsJa": "設問191〜195は、次の社内通知、比較表、Eメールに関するものです。"
+            },
+            {
+              "id": "p7-15",
+              "type": "triple",
+              "directions": "Questions 196-200 refer to the following Web page and e-mails.",
+              "passages": [
+                {
+                  "kind": "webpage",
+                  "title": "Web page",
+                  "text": "Kingsbridge Language Institute\nSpring Term Business English Courses (April 6 – June 26)",
+                  "table": {
+                    "headers": [
+                      "Course",
+                      "Level",
+                      "Schedule",
+                      "Fee"
+                    ],
+                    "rows": [
+                      [
+                        "Business Writing",
+                        "Intermediate",
+                        "Mon. & Wed., 6:30–8:00 P.M.",
+                        "$480"
+                      ],
+                      [
+                        "Presentation Skills",
+                        "Intermediate",
+                        "Tue. & Thu., 6:30–8:00 P.M.",
+                        "$480"
+                      ],
+                      [
+                        "Negotiation Strategies",
+                        "Advanced",
+                        "Saturdays, 10:00 A.M.–1:00 P.M.",
+                        "$540"
+                      ],
+                      [
+                        "Meetings and Telephone English",
+                        "Pre-intermediate",
+                        "Mon. & Wed., 7:00–8:30 A.M.",
+                        "$420"
+                      ]
+                    ]
+                  },
+                  "note": "Students who enroll in two courses receive $60 off the total fee.\nNew students must take a free placement test before enrolling.\nCourse changes are free until April 17; after that date, a $25 administration fee applies.",
+                  "ja": {
+                    "title": "ウェブページ",
+                    "text": "Kingsbridge Language Institute\n春学期 ビジネス英語コース（4月6日〜6月26日）",
+                    "table": {
+                      "headers": [
+                        "コース",
+                        "レベル",
+                        "日程",
+                        "受講料"
+                      ],
+                      "rows": [
+                        [
+                          "ビジネスライティング",
+                          "中級",
+                          "月・水、午後6:30〜8:00",
+                          "$480"
+                        ],
+                        [
+                          "プレゼンテーション技能",
+                          "中級",
+                          "火・木、午後6:30〜8:00",
+                          "$480"
+                        ],
+                        [
+                          "交渉戦略",
+                          "上級",
+                          "毎週土曜日、午前10:00〜午後1:00",
+                          "$540"
+                        ],
+                        [
+                          "会議・電話の英語",
+                          "初中級",
+                          "月・水、午前7:00〜8:30",
+                          "$420"
+                        ]
+                      ]
+                    },
+                    "note": "2コースを受講する方は、受講料の合計から60ドル引きになります。\n新しい受講生は、申し込みの前に無料のクラス分けテストを受ける必要があります。\nコースの変更は4月17日までは無料です。それ以降は25ドルの事務手数料がかかります。"
+                  }
+                },
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "info@kingsbridgeli.com",
+                    "From": "Daniela Ferro",
+                    "Date": "April 20",
+                    "Subject": "Changing courses"
+                  },
+                  "text": "Hello,\n\nI am currently enrolled in Business Writing. Unfortunately, my company has just changed my working hours, and I now have to stay at the office until 7:00 P.M. on Mondays and Wednesdays.\n\nMy placement test result last month was \"Advanced,\" and my manager has asked me to improve my negotiation skills before our team begins talks with a new overseas partner in July. Could I transfer to a course that fits my new schedule? I understand that there may be a fee for this.\n\nThank you,\nDaniela Ferro",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "info@kingsbridgeli.com",
+                      "From": "Daniela Ferro",
+                      "Date": "4月20日",
+                      "Subject": "コースの変更について"
+                    },
+                    "text": "こんにちは。\n\n私は現在、ビジネスライティングを受講しています。あいにく、会社で勤務時間が変わったばかりで、月曜日と水曜日は午後7時まで会社にいなければならなくなりました。\n\n先月のクラス分けテストの結果は「上級」でした。また、7月にチームが新しい海外の取引先と交渉を始める前に、交渉の技能を高めるよう上司から言われています。新しい予定に合うコースに移ることはできますか。手数料がかかるかもしれないことは承知しています。\n\nよろしくお願いします。\nDaniela Ferro"
+                  }
+                },
+                {
+                  "kind": "email",
+                  "title": "E-mail",
+                  "header": {
+                    "To": "Daniela Ferro",
+                    "From": "Graham Pike, Student Services",
+                    "Date": "April 21",
+                    "Subject": "RE: Changing courses"
+                  },
+                  "text": "Dear Ms. Ferro,\n\nThank you for contacting us. I have moved you into the course you requested, starting this Saturday. Because the fee for your new course is higher, you will need to pay the difference, as well as the administration fee mentioned on our Web site. You can pay online through your student account.\n\nPlease note that this course is taught by Dr. Helen Asante, who recommends that students bring examples of real contracts or proposals from their work. Of course, any confidential information should be removed first.\n\nSincerely,\nGraham Pike\nStudent Services",
+                  "ja": {
+                    "title": "メール",
+                    "header": {
+                      "To": "Daniela Ferro",
+                      "From": "Graham Pike, 受講生サービス課",
+                      "Date": "4月21日",
+                      "Subject": "RE: コースの変更について"
+                    },
+                    "text": "Ferro 様\n\nお問い合わせいただき、ありがとうございます。ご希望のコースに、今週の土曜日から移っていただけるよう手続きしました。新しいコースのほうが受講料が高いため、その差額と、当校のウェブサイトに記載の事務手数料をお支払いいただく必要があります。お支払いは、受講生アカウントからオンラインで行えます。\n\nなお、このコースの講師は Dr. Helen Asante で、受講生には仕事で使っている実際の契約書や提案書の例を持参するようすすめています。もちろん、機密情報は事前に削除してください。\n\n敬具\nGraham Pike\n受講生サービス課"
+                  }
+                }
+              ],
+              "questions": [
+                {
+                  "no": 196,
+                  "stem": "What is indicated about the courses?",
+                  "choices": [
+                    "They are all taught on weekday evenings.",
+                    "They run during the same period.",
+                    "They are open to beginners.",
+                    "They each cost the same amount."
+                  ],
+                  "explanation": "見出しに春学期（4月6日〜6月26日）のコースとあり、4コースとも同じ期間に行われる。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "土曜日の午前や平日の朝のコースもある",
+                    "C": "レベルは初中級・中級・上級で、初心者向けのコースはない",
+                    "D": "受講料は420ドル〜540ドルで、同じではない"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 0,
+                      "quote": "Spring Term Business English Courses (April 6 – June 26)"
+                    }
+                  ],
+                  "stemJa": "コースについて何が示されていますか。",
+                  "choicesJa": [
+                    "すべて平日の夜に行われる。",
+                    "同じ期間に行われる。",
+                    "初心者も受講できる。",
+                    "どれも同じ料金だ。"
+                  ]
+                },
+                {
+                  "no": 197,
+                  "stem": "Why does Ms. Ferro want to change courses?",
+                  "choices": [
+                    "She failed a placement test.",
+                    "She found her class too easy.",
+                    "Her company will pay for only one course.",
+                    "Her work schedule has changed."
+                  ],
+                  "explanation": "会社で勤務時間が変わり、月・水は午後7時まで会社にいなければならなくなったと書いている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "クラス分けテストの結果は「上級」",
+                    "B": "授業が簡単すぎるとは書いていない",
+                    "C": "会社が1コースしか払わないという話はない"
+                  },
+                  "answer": "D",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "my company has just changed my working hours, and I now have to stay at the office until 7:00 P.M. on Mondays and Wednesdays"
+                    }
+                  ],
+                  "stemJa": "Ms. Ferro はなぜコースを変更したいのですか。",
+                  "choicesJa": [
+                    "クラス分けテストに合格しなかったから。",
+                    "授業が簡単すぎると感じたから。",
+                    "会社が1コース分しか支払わないから。",
+                    "勤務の予定が変わったから。"
+                  ]
+                },
+                {
+                  "no": 198,
+                  "stem": "Which course will Ms. Ferro most likely take?",
+                  "choices": [
+                    "Business Writing",
+                    "Presentation Skills",
+                    "Negotiation Strategies",
+                    "Meetings and Telephone English"
+                  ],
+                  "explanation": "Ms. Ferro は上級で、交渉の技能を高めたい（1通目のメール）。返信では新しいコースは「今週の土曜日から」で受講料が高い。ウェブページで土曜日・上級・540ドルなのは交渉戦略（3文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "A": "今受講しているコースで、月・水の夜は通えなくなった",
+                    "B": "受講料が今と同じ480ドルで、差額は出ない。土曜日のコースでもない",
+                    "D": "受講料が今より安く、土曜日のコースでもない"
+                  },
+                  "answer": "C",
+                  "evidence": [
+                    {
+                      "passage": 1,
+                      "quote": "my manager has asked me to improve my negotiation skills"
+                    },
+                    {
+                      "passage": 2,
+                      "quote": "I have moved you into the course you requested, starting this Saturday."
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "Saturdays, 10:00 A.M.–1:00 P.M."
+                    }
+                  ],
+                  "stemJa": "Ms. Ferro はどのコースを受講すると考えられますか。",
+                  "choicesJa": [
+                    "ビジネスライティング",
+                    "プレゼンテーション技能",
+                    "交渉戦略",
+                    "会議・電話の英語"
+                  ]
+                },
+                {
+                  "no": 199,
+                  "stem": "How much will Ms. Ferro most likely pay to change courses?",
+                  "choices": [
+                    "$85",
+                    "$60",
+                    "$25",
+                    "$145"
+                  ],
+                  "explanation": "差額は540ドル−480ドル＝60ドル。メールは4月20日で、4月17日を過ぎているので事務手数料25ドルもかかる。合計85ドル（3文書参照）。",
+                  "category": "複数文書参照",
+                  "whyWrong": {
+                    "B": "差額だけで、事務手数料25ドルが入っていない",
+                    "C": "事務手数料だけで、受講料の差額が入っていない",
+                    "D": "差額60ドルに、さらに60ドル（2コース割引の額）を足した計算で、合わない"
+                  },
+                  "answer": "A",
+                  "evidence": [
+                    {
+                      "passage": 2,
+                      "quote": "you will need to pay the difference, as well as the administration fee mentioned on our Web site"
+                    },
+                    {
+                      "passage": 0,
+                      "quote": "Course changes are free until April 17; after that date, a $25 administration fee applies."
+                    },
+                    {
+                      "passage": 1,
+                      "quote": "Could I transfer to a course that fits my new schedule?"
+                    }
+                  ],
+                  "stemJa": "Ms. Ferro がコースの変更のために支払う金額はいくらだと考えられますか。",
+                  "choicesJa": [
+                    "$85",
+                    "$60",
+                    "$25",
+                    "$145"
+                  ]
+                },
+                {
+                  "no": 200,
+                  "stem": "What does Dr. Asante suggest that students do?",
+                  "choices": [
+                    "Remove their names from course materials",
+                    "Bring documents from their jobs",
+                    "Take a placement test",
+                    "Pay their fees online"
+                  ],
+                  "explanation": "Dr. Asante は、仕事で使う実際の契約書や提案書の例を持ってくるようすすめている。",
+                  "category": "詳細",
+                  "whyWrong": {
+                    "A": "削除するよう言っているのは機密情報で、名前ではない。またこれは Mr. Pike の補足",
+                    "C": "クラス分けテストは新しい受講生の条件で、Dr. Asante のすすめではない",
+                    "D": "オンラインで支払えると書いているのは Mr. Pike"
+                  },
+                  "answer": "B",
+                  "evidence": [
+                    {
+                      "passage": 2,
+                      "quote": "who recommends that students bring examples of real contracts or proposals from their work"
+                    }
+                  ],
+                  "stemJa": "Dr. Asante は受講生に何をするようすすめていますか。",
+                  "choicesJa": [
+                    "教材から自分の名前を消す",
+                    "仕事の書類を持ってくる",
+                    "クラス分けテストを受ける",
+                    "受講料をオンラインで支払う"
                   ]
                 }
               ],
