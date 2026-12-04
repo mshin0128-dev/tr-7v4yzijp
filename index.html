@@ -389,7 +389,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <div id="toast" hidden></div>
 <script>
 'use strict';
-const APP_VERSION='v2026.12.04a';
+const APP_VERSION='v2026.12.04b';
 const K={settings:'toeicrd_settings',state:'toeicrd_state',history:'toeicrd_history',review:'toeicrd_review',vocab:'toeicrd_vocab'};
 const DEF_SET={fs:'m',theme:'auto',showTimer:true,practiceTimer:false,practiceDict:true,autoExplain:true,split:0.5};
 const L4=['A','B','C','D'];
@@ -963,9 +963,8 @@ function practiceHTML(){
   let h='';const ex=curExam();
   h+='<div class="card"><h2>'+ic('book','sm')+'<span>模試</span></h2>'+examChips('pexam',ex)+'</div>';
   h+='<div class="card"><h2>'+ic('play','sm')+'<span>続きから</span></h2>';
-  /* 復習の途中セッションがあるときだけ、今までの1行を先頭に残す */
-  /* v2026.12.03d: 選んでいない模試の途中の練習も、同じ1行（模試ラベルつき）で再開できるようにする */
-  if(state.practice&&(state.practice.scope==='review'||(state.practice.ex||DEF_EX)!==ex)){const P=state.practice;h+='<button class="listbtn" style="margin:0 0 8px" data-act="resume-practice"><span class="grow"><span class="t">'+esc(sessTitle(P))+'</span><span class="sub">答え合わせ済み '+Object.keys(P.checked).length+' / '+P.nos.length+'</span></span><span class="chev">'+ic('right')+'</span></button>';}
+  /* 復習の途中セッションがあるときだけ、今までの1行を先頭に残す。選んでいない模試の途中はここには出さない（Part行の「途中」で出す） */
+  if(state.practice&&state.practice.scope==='review'){const P=state.practice;h+='<button class="listbtn" style="margin:0 0 8px" data-act="resume-practice"><span class="grow"><span class="t">'+esc(sessTitle(P))+'</span><span class="sub">答え合わせ済み '+Object.keys(P.checked).length+' / '+P.nos.length+'</span></span><span class="chev">'+ic('right')+'</span></button>';}
   h+=[5,6,7].filter(p=>exOf(ex).PARTS[p]).map(p=>prowHTML(ex,p)).join('')+'</div>';
   h+='<div class="card"><h2>'+ic('doc','sm')+'<span>問題数</span></h2>';
   [5,6,7].forEach((p,pi)=>{const scope='p'+p;const cc=curCount(ex,scope);const doc=scope!=='p5';const u=doc?'文書':'問';
