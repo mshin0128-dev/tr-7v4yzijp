@@ -1,5 +1,5 @@
 /* TOEIC リーディング service worker */
-const CACHE = 'toeicrd-v2026.12.08b';
+const CACHE = 'toeicrd-v2026.12.08c';
 const FILES = [
   './index.html',
   './【TOEIC読解】index.html',
@@ -10,6 +10,7 @@ const FILES = [
   './glossary.json',
   './【TOEIC読解】glossary.json',
   './【TOEIC文章】glossary.json',
+  './sync.js',
   './manifest.webmanifest',
   './apple-touch-icon.png',
   './icon-192.png',

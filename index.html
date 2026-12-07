@@ -101,6 +101,9 @@ body.appbar #hGear[aria-pressed="true"]{color:var(--accent);background:var(--acc
 }
 .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .btns.three{grid-template-columns:1fr 1fr 1fr}
+.synccode .cg{display:inline-block;white-space:nowrap}
+.synccode{font-family:ui-monospace,Menlo,monospace;letter-spacing:.04em;overflow-wrap:anywhere;font-size:1.05rem;font-weight:700;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;line-height:1.6}
+#syncCodeIn{width:100%;box-sizing:border-box;min-height:46px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:16px;font-family:ui-monospace,Menlo,monospace;letter-spacing:.04em}
 .listbtn{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:12px;border-radius:14px;background:var(--surface);border:1px solid var(--line);margin-top:8px;min-width:0}
 .listbtn .t{font-weight:700}
 .listbtn .grow{display:flex;flex-direction:column}
@@ -431,9 +434,10 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <div id="card" hidden></div>
 <div id="modal" hidden></div>
 <div id="toast" hidden></div>
+<script src="sync.js"></script>
 <script>
 'use strict';
-const APP_VERSION='v2026.12.08b';
+const APP_VERSION='v2026.12.08c';
 const K={settings:'toeicrd_settings',state:'toeicrd_state',history:'toeicrd_history',review:'toeicrd_review',vocab:'toeicrd_vocab'};
 const DEF_SET={fs:'m',theme:'auto',showTimer:true,practiceTimer:false,practiceDict:true,autoExplain:true,split:0.5};
 const L4=['A','B','C','D'];
@@ -462,7 +466,8 @@ const IP={
   doc:'<path d="M6 3h8.5L19 7.5V21H6z"/><path d="M14 3v5h5"/><path d="M9 12h7M9 15.5h7"/>',
   check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
   stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',
-  book:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/>'
+  book:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/>',
+  cloud:'<path d="M7 18h10a4 4 0 0 0 .4-7.98 5.5 5.5 0 0 0-10.4-1.98A4.5 4.5 0 0 0 7 18z"/>'
 };
 function ic(n,c){return '<svg class="i'+(c?' '+c:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+IP[n]+'</svg>';}
 
@@ -476,11 +481,25 @@ let state=loadObj(K.state);
 let history=(()=>{const v=load(K.history,[]);return Array.isArray(v)?v:[];})();
 let reviewStore=loadObj(K.review);
 let vocab=loadObj(K.vocab);
-function saveSettings(){save(K.settings,settings);}
-function saveState(){save(K.state,state);}
-function saveHistory(){save(K.history,history);}
-function saveReview(){save(K.review,reviewStore);}
-function saveVocab(){save(K.vocab,vocab);}
+function saveSettings(){save(K.settings,settings);syncTouch('settings');}
+/* 進行中セッションの u（最後に操作した時刻）。タイマーの進みや再読み込みでは更新せず、答え・位置などが変わったときだけ更新する */
+const sessSig={};
+function stampSess(kind){
+  const S=state[kind];if(!isObj(S)){delete sessSig[kind];return;}
+  const c=Object.assign({},S);delete c.u;delete c.remainingMs;delete c.timers;
+  const sig=S.id+'|'+JSON.stringify(c);
+  if(sessSig[kind]===undefined){if(!S.u)S.u=Date.now();}
+  else if(sessSig[kind]!==sig)S.u=Date.now();
+  sessSig[kind]=sig;
+}
+function saveState(){
+  if(syncMeta.code){stampSess('practice');stampSess('exam');}
+  save(K.state,state);
+  syncTouch('state');
+}
+function saveHistory(){save(K.history,history);syncTouch('history');}
+function saveReview(){save(K.review,reviewStore);syncTouch('review');}
+function saveVocab(){save(K.vocab,vocab);syncTouch('vocab');}
 
 /* ---------- utils ---------- */
 const $=s=>document.querySelector(s);
@@ -1366,7 +1385,8 @@ function settingsHTML(){
   h+='<div class="sub">「全部」は、残りをすべて出します。</div>';
   h+='</div><div class="card"><div class="set"><div class="lbl">練習の周</div><div class="sub" style="margin-bottom:10px">'+jw(exLabel(ex)+'の選んだパートを1周目に戻します（履歴・復習・分からなかった語は残ります）。')+'</div>';
   h+='<div class="btns">'+[['5','Part 5'],['6','Part 6'],['7','Part 7'],['all','すべて']].map(x=>'<button class="btn ghost" data-act="reset-laps" data-part="'+x[0]+'">'+x[1]+'</button>').join('')+'</div></div>';
-  h+='</div><div class="card"><div class="set"><div class="lbl">学習記録のリセット</div><div class="sub" style="margin-bottom:10px">'+jw('進行中の解答・履歴・見直し・自信なし・練習の周・分からなかった語を消します（設定は残ります）。')+'</div><button class="btn danger" style="width:100%" data-act="reset">学習記録をリセット</button></div></div>';
+  h+='</div><div class="card" id="syncCard">'+syncCardHTML()+'</div>';
+  h+='<div class="card"><div class="set"><div class="lbl">学習記録のリセット</div><div class="sub" style="margin-bottom:10px">'+jw('進行中の解答・履歴・見直し・自信なし・練習の周・分からなかった語を消します（設定は残ります）。')+'</div><button class="btn danger" style="width:100%" data-act="reset">学習記録をリセット</button></div></div>';
   h+='<div class="sub" style="text-align:center">'+APP_VERSION+' ・ 問題 '+esc(DATA_VERSION)+' ・ 辞書 '+esc(GL.version)+'</div>';
   return h;
 }
@@ -1683,9 +1703,20 @@ document.addEventListener('click',async e=>{
       finishPractice();break;}
     case 'set':settings[a.dataset.k]=a.dataset.v;saveSettings();applyTheme();render();break;
     case 'toggle':settings[a.dataset.k]=!settings[a.dataset.k];saveSettings();render();break;
-    case 'reset':{const ok=await ask('学習記録を消しますか？','リセットする',true,['<span class="nw">進行中の解答・履歴・</span><span class="nw">見直し・自信なし・</span><span class="nw">分からなかった語を</span><span class="nw">すべて消します。</span>','<span class="nw">元に戻せません。</span>']);
+    case 'reset':{const notes=['<span class="nw">進行中の解答・履歴・</span><span class="nw">見直し・自信なし・</span><span class="nw">分からなかった語を</span><span class="nw">すべて消します。</span>'];
+      if(syncMeta.code)notes.push('<span class="nw">同期している他の端末の</span><span class="nw">記録も消えます。</span>');
+      notes.push('<span class="nw">元に戻せません。</span>');
+      const ok=await ask('学習記録を消しますか？','リセットする',true,notes);
       if(!ok)return;[K.state,K.history,K.review,K.vocab].forEach(k=>{try{localStorage.removeItem(k);}catch(e){}});
-      state={};history=[];reviewStore={};vocab={};toast('学習記録をリセットしました');render();break;}
+      state={};history=[];reviewStore={};vocab={};
+      if(syncMeta.code){syncMeta.floor=Date.now();syncMeta.reviewDel={};syncMeta.vocabDel={};syncMeta.lapsT={};saveSyncMeta();snapAll();syncNow('push');}
+      toast('学習記録をリセットしました');render();break;}
+    case 'sync-start':syncStart();break;
+    case 'sync-connect-open':syncShowConnect=true;renderSyncCard();break;
+    case 'sync-connect':{const el=$('#syncCodeIn');syncConnect(el?el.value:'');break;}
+    case 'sync-copy':syncCopyCode();break;
+    case 'sync-now':syncNow('manual');break;
+    case 'sync-stop':syncStop();break;
     case 'close-card':closeCard();break;
   }
 });
@@ -1832,6 +1863,365 @@ document.addEventListener('keydown',e=>{
   }
 });
 
+/* ---------- sync ---------- */
+const TRS=(typeof window!=='undefined'&&window.TRSync)||null;
+K.sync='toeicrd_sync';
+const SYNC_CFG={apiKey:'AIzaSyBip0A4gfweAIyNq9HRoyRpK0ck2g8pxGY',projectId:'toeic-reading-sync'};
+const SYNC_SET_KEYS=['showTimer','practiceTimer','practiceDict','autoExplain','practiceExam','practiceCounts','practiceCount','practiceScope','examExam'];
+function defSyncMeta(){return {code:null,rt:null,uid:null,last:0,reviewDel:{},vocabDel:{},lapsT:{},setT:{},floor:0};}
+function normSyncMeta(m){
+  const d=defSyncMeta();
+  if(!isObj(m))return d;
+  return {
+    code:(typeof m.code==='string'&&m.code)?m.code:null,
+    rt:m.rt!=null?m.rt:null,
+    uid:m.uid!=null?m.uid:null,
+    last:(typeof m.last==='number'&&isFinite(m.last))?m.last:0,
+    reviewDel:isObj(m.reviewDel)?m.reviewDel:{},
+    vocabDel:isObj(m.vocabDel)?m.vocabDel:{},
+    lapsT:isObj(m.lapsT)?m.lapsT:{},
+    setT:isObj(m.setT)?m.setT:{},
+    floor:(typeof m.floor==='number'&&isFinite(m.floor))?m.floor:0
+  };
+}
+let syncMeta=normSyncMeta(load(K.sync,null));
+function saveSyncMeta(){save(K.sync,syncMeta);}
+
+/* 変更追跡のスナップショット（同期が有効なときだけ使う。起動時の migrate のあとと、同期の適用直後に作り直す） */
+let snap={review:new Set(),vocab:new Set(),laps:{},set:{}};
+function snapAll(){
+  const laps={},set={};
+  const L=isObj(state.laps)?state.laps:{};
+  Object.keys(L).forEach(k=>{laps[k]=JSON.stringify(L[k]);});
+  SYNC_SET_KEYS.forEach(k=>{set[k]=JSON.stringify(settings[k]);});
+  snap={review:new Set(Object.keys(reviewStore)),vocab:new Set(Object.keys(vocab)),laps:laps,set:set};
+}
+function syncTouch(kind){
+  if(!syncMeta.code)return;
+  try{
+    const now=Date.now();
+    if(kind==='review'){
+      snap.review.forEach(k=>{if(!(k in reviewStore))syncMeta.reviewDel[k]=now;});
+      Object.keys(reviewStore).forEach(k=>{delete syncMeta.reviewDel[k];});
+      snap.review=new Set(Object.keys(reviewStore));
+    }else if(kind==='vocab'){
+      snap.vocab.forEach(k=>{if(!(k in vocab))syncMeta.vocabDel[k]=now;});
+      Object.keys(vocab).forEach(k=>{delete syncMeta.vocabDel[k];});
+      snap.vocab=new Set(Object.keys(vocab));
+    }else if(kind==='state'){
+      const L=isObj(state.laps)?state.laps:{};
+      Object.keys(L).forEach(k=>{
+        const s=JSON.stringify(L[k]);
+        if(snap.laps[k]!==s){syncMeta.lapsT[k]=now;snap.laps[k]=s;}
+      });
+    }else if(kind==='settings'){
+      SYNC_SET_KEYS.forEach(k=>{
+        const s=JSON.stringify(settings[k]);
+        if(snap.set[k]!==s){syncMeta.setT[k]=now;snap.set[k]=s;}
+      });
+    }
+    saveSyncMeta();
+  }catch(e){}
+  schedulePush(kind==='state'?8000:2000);
+}
+
+/* D（sync.js のマージ形式）の作成・適用 */
+function collectD(){
+  const vocabOut={};
+  Object.keys(vocab).forEach(id=>{const x=vocab[id];if(isObj(x)&&x.id&&x.text)vocabOut[id]=x;});
+  const lapsOut={};
+  const L=isObj(state.laps)?state.laps:{};
+  Object.keys(L).forEach(k=>{if(lapOk(L[k]))lapsOut[k]={t:syncMeta.lapsT[k]||0,v:L[k]};});
+  const setOut={};
+  SYNC_SET_KEYS.forEach(k=>{if(k in settings)setOut[k]={t:syncMeta.setT[k]||0,v:settings[k]};});
+  return {
+    v:1,
+    floor:syncMeta.floor||0,
+    history:history.filter(okRec),
+    review:reviewStore,
+    reviewDel:syncMeta.reviewDel,
+    vocab:vocabOut,
+    vocabDel:syncMeta.vocabDel,
+    laps:lapsOut,
+    seen:Array.isArray(state.seenSets)?state.seenSets:[],
+    settings:setOut,
+    practice:state.practice||null,
+    exam:state.exam||null
+  };
+}
+function applyD(M){
+  if(!TRS)return;
+  try{
+    const before=collectD();
+    const v0=cur();const solvingName=SOLVE[v0.name]?v0.name:null;
+    const doneIds=new Set(M.history.map(r=>r.id));
+    function pickOne(kind,localS,remoteS){
+      if(solvingName===kind&&localS&&!doneIds.has(localS.id)){
+        const B=(remoteS&&!doneIds.has(remoteS.id)&&remoteS.id!==localS.id)?remoteS:null;
+        return {win:localS,lose:B};
+      }
+      return TRS.pickSession(localS,remoteS,doneIds);
+    }
+    const pPick=pickOne('practice',state.practice,M.practice);
+    const ePick=pickOne('exam',state.exam,M.exam);
+    let newHistory=M.history.slice();
+    if(pPick.lose&&!doneIds.has(pPick.lose.id)){
+      const rec=practiceRec(pPick.lose);
+      if(rec&&Date.parse(rec.date)>=(M.floor||0)&&!newHistory.some(r=>r.id===rec.id))newHistory.push(rec);
+    }
+    const addedRec=newHistory.length>M.history.length;
+    newHistory=newHistory.map(normRec);
+
+    history=newHistory;
+    reviewStore=M.review;
+    vocab=M.vocab;
+    const lapsOut={};
+    Object.keys(M.laps).forEach(k=>{lapsOut[k]=M.laps[k].v;});
+    if(Object.keys(lapsOut).length)state.laps=lapsOut;
+    else if(!isObj(state.laps))state.laps={};
+    state.seenSets=Array.isArray(M.seen)?M.seen.slice():[];
+    SYNC_SET_KEYS.forEach(k=>{if(M.settings[k])settings[k]=M.settings[k].v;});
+    if(pPick.win)state.practice=pPick.win;else delete state.practice;
+    if(ePick.win)state.exam=ePick.win;else delete state.exam;
+    delete sessSig.practice;delete sessSig.exam; /* 受け取ったセッションの u はそのまま（次の保存で署名だけ覚え直す） */
+
+    save(K.history,history);
+    save(K.review,reviewStore);
+    save(K.vocab,vocab);
+    save(K.state,state);
+    save(K.settings,settings);
+
+    syncMeta.reviewDel=isObj(M.reviewDel)?M.reviewDel:{};
+    syncMeta.vocabDel=isObj(M.vocabDel)?M.vocabDel:{};
+    syncMeta.lapsT={};
+    Object.keys(M.laps).forEach(k=>{syncMeta.lapsT[k]=M.laps[k].t||0;});
+    syncMeta.setT={};
+    Object.keys(M.settings).forEach(k=>{syncMeta.setT[k]=M.settings[k].t||0;});
+    syncMeta.floor=M.floor||0;
+    saveSyncMeta();
+    snapAll();
+    if(addedRec)schedulePush(); /* 負けた練習を履歴に足したので、次の同期で送る */
+
+    const changed=!TRS.same(before,M);
+    const v=cur();
+    const dialogOpen=!$('#modal').hidden||!$('#card').hidden;
+    if(SOLVE[v.name]){
+      /* 解いている最中は画面を作り直さない */
+    }else if(v.name==='settings'){
+      renderSyncCard();
+    }else if(!dialogOpen&&changed){
+      render();
+    }
+  }catch(e){}
+}
+
+/* 同期エンジン */
+let syncSt={phase:'idle',msg:''};
+let syncBusy=false,syncAgain=false,syncLastAttempt=0,syncShowConnect=false;
+let pushTimer=null,syncRetryTimer=null,syncRetryIdx=0;
+const SYNC_RETRY_STEPS=[30000,60000,120000,300000];
+const client=TRS?TRS.createClient(SYNC_CFG,{
+  get:()=>({rt:syncMeta.rt,uid:syncMeta.uid}),
+  set:o=>{syncMeta.rt=o.rt;syncMeta.uid=o.uid;saveSyncMeta();}
+}):null;
+function clearSyncRetry(){if(syncRetryTimer){clearTimeout(syncRetryTimer);syncRetryTimer=null;}syncRetryIdx=0;}
+function scheduleSyncRetry(){
+  if(syncRetryTimer)return;
+  const d=SYNC_RETRY_STEPS[Math.min(syncRetryIdx,SYNC_RETRY_STEPS.length-1)];
+  syncRetryIdx=Math.min(syncRetryIdx+1,SYNC_RETRY_STEPS.length-1);
+  syncRetryTimer=setTimeout(()=>{syncRetryTimer=null;syncNow('timer');},d);
+}
+let pushDue=0;
+function schedulePush(delay){
+  if(!syncMeta.code)return;
+  delay=delay||2000;
+  const due=Date.now()+delay;
+  /* すでに予約があり、それが十分早いならそのまま（タイマーが毎秒 saveState しても送信が先延ばしにならない） */
+  if(pushTimer&&pushDue<=due)return;
+  if(pushTimer)clearTimeout(pushTimer);
+  pushDue=due;
+  pushTimer=setTimeout(()=>{pushTimer=null;syncNow('push');},delay);
+}
+async function syncNow(reason,mode){
+  if(!TRS||!client||!syncMeta.code)return {ok:false};
+  mode=mode||'sync';
+  if(syncBusy){syncAgain=true;return {ok:false,busy:true};}
+  syncBusy=true;syncLastAttempt=Date.now();
+  syncSt={phase:'busy',msg:''};renderSyncCard();
+  let out;
+  try{
+    const r=await TRS.cycle(client,syncMeta.code,collectD(),mode);
+    applyD(r.merged);
+    syncMeta.last=Date.now();saveSyncMeta();
+    syncSt={phase:'ok',msg:''};
+    clearSyncRetry();
+    out={ok:true};
+  }catch(e){
+    if(e&&e.exists){
+      out={ok:false,exists:true};
+      syncSt={phase:'idle',msg:''};
+    }else if(e&&e.notFound){
+      out={ok:false,notFound:true};
+      if(mode==='connect'){syncSt={phase:'idle',msg:''};}
+      else{syncSt={phase:'error',msg:''};scheduleSyncRetry();}
+    }else if(e&&e.tooBig){
+      out={ok:false,tooBig:true};
+      syncSt={phase:'full',msg:''};
+    }else if((e&&e.status===0)||(typeof navigator!=='undefined'&&navigator.onLine===false)){
+      out={ok:false,offline:true};
+      syncSt={phase:'offline',msg:''};
+      scheduleSyncRetry();
+    }else{
+      out={ok:false,error:true};
+      syncSt={phase:'error',msg:''};
+      scheduleSyncRetry();
+    }
+  }
+  syncBusy=false;
+  renderSyncCard();
+  if(syncAgain){syncAgain=false;syncNow('push');}
+  return out;
+}
+async function syncStart(){
+  if(!TRS||!client)return;
+  const prev=syncMeta.code;
+  snapAll();syncMeta.code=TRS.makeCode();
+  /* 始めた端末の設定を、みんなの基準にする（時刻を付ける） */
+  SYNC_SET_KEYS.forEach(k=>{if(k in settings&&!syncMeta.setT[k])syncMeta.setT[k]=Date.now();});
+  saveSyncMeta();
+  let r=await syncNow('connect','start');
+  if(!r.ok&&r.exists){
+    syncMeta.code=TRS.makeCode();saveSyncMeta();
+    r=await syncNow('connect','start');
+  }
+  if(!r.ok){syncMeta.code=prev;saveSyncMeta();clearSyncRetry();syncSt={phase:'idle',msg:'つながりませんでした。通信を確かめて、もう一度お試しください。'};}
+  renderSyncCard();
+}
+async function syncConnect(input){
+  if(!TRS||!client)return;
+  if(!TRS.isValidCode(input)){
+    syncSt={phase:'error',msg:'コードを確かめてください'};
+    renderSyncCard();
+    return;
+  }
+  const prev=syncMeta.code;
+  snapAll();syncMeta.code=TRS.normCode(input);saveSyncMeta();
+  const r=await syncNow('connect','connect');
+  if(!r.ok&&r.notFound){
+    syncMeta.code=prev;saveSyncMeta();
+    clearSyncRetry();
+    syncSt={phase:'error',msg:'そのコードの同期データが見つかりません'};
+    renderSyncCard();
+    return;
+  }
+  if(!r.ok){
+    syncMeta.code=prev;saveSyncMeta();clearSyncRetry();
+    syncSt={phase:'error',msg:'つながりませんでした。通信を確かめて、もう一度お試しください。'};
+    renderSyncCard();
+    return;
+  }
+  if(r.ok){
+    syncShowConnect=false;
+    toast('記録を合わせました');
+  }
+  renderSyncCard();
+}
+async function syncStop(){
+  const ok=await ask('同期をやめますか？','やめる',true,['<span class="nw">この端末の記録は</span><span class="nw">残ります。</span>','<span class="nw">ほかの端末とは</span><span class="nw">つながらなくなります。</span>']);
+  if(!ok)return;
+  clearSyncRetry();
+  if(pushTimer){clearTimeout(pushTimer);pushTimer=null;}
+  syncMeta.code=null;syncMeta.reviewDel={};syncMeta.vocabDel={};syncMeta.lapsT={};syncMeta.setT={};
+  saveSyncMeta();
+  syncShowConnect=false;
+  syncSt={phase:'idle',msg:''};
+  renderSyncCard();
+}
+
+/* 同期欄（設定画面） */
+function fmtLastSync(ms){
+  const t=jstParts(new Date(ms).toISOString());
+  if(!t)return '';
+  const parts=t.ymd.split('-');
+  return (+parts[1])+'月'+(+parts[2])+'日 '+t.hm+'（日本時間）';
+}
+function syncStatusText(){
+  const labels={idle:'未接続',busy:'同期中…',ok:'同期済み',offline:'オフライン（あとで自動で再試行）',error:'うまくいきませんでした（自動で再試行）',full:'容量がいっぱいです'};
+  const last=syncMeta.last?('最終同期: '+fmtLastSync(syncMeta.last)):'まだ同期していません';
+  return '状態: '+(labels[syncSt.phase]||labels.ok)+'<br>'+last;
+}
+function syncCardHTML(){
+  if(!TRS){
+    return '<h2>'+ic('cloud','sm')+'<span>同期</span></h2><div class="sub">'+jw('この端末では同期を使えません。')+'</div>';
+  }
+  let h='<h2>'+ic('cloud','sm')+'<span>同期</span></h2>';
+  if(!syncMeta.code){
+    h+='<div class="sub">'+jw('Mac と iPhone の学習記録を自動でそろえます。')+'</div>';
+    h+='<div class="btns" style="margin-top:10px"><button class="btn primary" data-act="sync-start">同期を始める</button><button class="btn ghost" data-act="sync-connect-open">コードでつなぐ</button></div>';
+    if(syncShowConnect){
+      h+='<div style="margin-top:10px"><input type="text" id="syncCodeIn" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" placeholder="コードをここに貼り付け"><button class="btn primary" style="width:100%;margin-top:8px" data-act="sync-connect">つなぐ</button></div>';
+    }
+    h+='<div class="sub" id="syncInlineMsg" style="margin-top:8px;color:var(--ng)">'+(syncSt.msg?jw(syncSt.msg):'')+'</div>';
+  }else{
+    h+='<div class="synccode" id="syncCodeTxt">'+TRS.groupCode(syncMeta.code).split('-').map((g,i,arr)=>'<span class="cg">'+esc(g)+(i<arr.length-1?'-':'')+'</span>').join('')+'</div>';
+    h+='<div class="btns" style="margin-top:8px"><button class="btn ghost" data-act="sync-copy">コピー</button><button class="btn ghost" data-act="sync-now"'+(syncSt.phase==='busy'?' disabled':'')+'>今すぐ同期</button></div>';
+    h+='<div class="sub" id="syncStatusLine" style="margin-top:10px">'+syncStatusText()+'</div>';
+    h+='<div class="sub" style="margin-top:8px">'+jw('このコードを知っている人は記録を読み書きできます。人に見せないでください。')+'</div>';
+    h+='<button class="btn ghost" style="width:100%;margin-top:10px" data-act="sync-stop">同期をやめる</button>';
+    h+='<div class="sub" style="margin-top:6px">'+jw('やめても、この端末の記録は残ります。')+'</div>';
+  }
+  return h;
+}
+function renderSyncCard(){
+  const el=$('#syncCard');if(!el)return;
+  const ae=document.activeElement;
+  if(ae&&ae.id==='syncCodeIn'){
+    const msgEl=el.querySelector('#syncInlineMsg');
+    if(msgEl)msgEl.innerHTML=syncSt.msg?jw(syncSt.msg):'';
+    return;
+  }
+  el.innerHTML=syncCardHTML();
+}
+async function syncCopyCode(){
+  if(!syncMeta.code||!TRS)return;
+  const text=TRS.groupCode(syncMeta.code);
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(text);
+      toast('コピーしました');
+      return;
+    }
+    throw new Error('no clipboard api');
+  }catch(e){
+    try{
+      const ta=document.createElement('textarea');
+      ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';
+      document.body.appendChild(ta);ta.focus();ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('コピーしました');
+    }catch(e2){}
+  }
+}
+
+document.addEventListener('visibilitychange',()=>{
+  try{
+    if(!syncMeta.code)return;
+    if(document.hidden){
+      if(pushTimer){clearTimeout(pushTimer);pushTimer=null;syncNow('push');}
+    }else{
+      if(Date.now()-syncLastAttempt>=10000)syncNow('visible');
+    }
+  }catch(e){}
+});
+window.addEventListener('online',()=>{try{syncNow('online');}catch(e){}});
+document.addEventListener('keydown',e=>{
+  if(e.target&&e.target.id==='syncCodeIn'&&e.key==='Enter'){
+    e.preventDefault();
+    syncConnect(e.target.value);
+  }
+});
+
 /* ---------- boot ---------- */
 applyTheme();
 (async()=>{
@@ -1842,8 +2232,11 @@ applyTheme();
     GL=isObj(g)?g:{};GL.tokens=GL.tokens||{};GL.phrases=GL.phrases||{};GL.lemmas=GL.lemmas||{};
     DATA_VERSION=(d&&d.version)||'';indexData(d);
     if(!EXAMS.length)throw new Error('問題データの形式が読めません');
+    snapAll();
     migrate();
+    snapAll();
     render();
+    if(syncMeta.code)syncNow('open');
   }catch(err){$('#main').innerHTML='<div id="boot">データを読み込めませんでした。<br>'+esc(err.message)+'</div>';}
 })();
 if('serviceWorker' in navigator&&location.protocol!=='file:'){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{});});}
