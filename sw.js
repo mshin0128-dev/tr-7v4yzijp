@@ -1,5 +1,5 @@
 /* TOEIC リーディング service worker */
-const CACHE = 'toeicrd-v2026.12.04b';
+const CACHE = 'toeicrd-v2026.12.07a';
 const FILES = [
   './index.html',
   './【TOEIC読解】index.html',

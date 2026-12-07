@@ -374,6 +374,38 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 .nm .k{color:var(--sub);font-size:.8rem;font-weight:600}
 .lapnote{font-size:.84rem;color:var(--accent);font-weight:700;margin-top:10px}
 @media (prefers-reduced-motion: reduce){.prow:not(.done):active{transform:none}}
+/* v2026.12.07a: 900px以上の横長レイアウト（900px未満の見た目・動きは変えない） */
+@media (min-width:900px){
+  #tabs{top:calc(var(--hdr) + var(--st));left:0;right:auto;bottom:0;width:96px;max-width:none;margin:0;flex-direction:column;justify-content:flex-start;gap:6px;padding:12px 8px;border-radius:0;border:0;border-right:1px solid var(--line);box-shadow:none;background:var(--surface)}
+  #tabs button{flex:none;min-height:64px}
+  body.hastabs #main{left:96px}
+  .scroll{padding-top:24px;padding-bottom:40px}
+  .scroll.notab{padding-bottom:40px}
+  body[data-screen="practice-tab"] .scroll,body[data-screen="stats"] .scroll{padding-left:max(24px,calc((100% - 1120px)/2));padding-right:max(24px,calc((100% - 1120px)/2))}
+  body[data-screen="exam-tab"] .scroll,body[data-screen="review"] .scroll,body[data-screen="result"] .scroll,body[data-screen="sheet"] .scroll,body[data-screen="settings"] .scroll{padding-left:max(24px,calc((100% - 820px)/2));padding-right:max(24px,calc((100% - 820px)/2))}
+  body[data-screen="practice-tab"] .scroll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;align-content:start;align-items:start}
+  body[data-screen="practice-tab"] .scroll>:nth-child(1){grid-column:1/-1}
+  body[data-screen="practice-tab"] .scroll>:nth-child(2){grid-column:1;grid-row:2}
+  body[data-screen="practice-tab"] .scroll>:nth-child(3){grid-column:2;grid-row:2/span 3}
+  body[data-screen="practice-tab"] .scroll>:nth-child(4){grid-column:1;grid-row:3}
+  body[data-screen="practice-tab"] .scroll>:nth-child(5){grid-column:1;grid-row:4}
+  body[data-screen="practice-tab"] .scroll>:nth-child(6){grid-column:1/-1}
+  body[data-screen="stats"] .pcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  body[data-screen="sheet"] .grid{grid-template-columns:repeat(10,minmax(0,1fr))}
+  .solve{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;max-width:1480px;margin:0 auto;left:0;right:0;background:var(--bg)}
+  .sbar{grid-column:1/-1;grid-row:1}
+  .pane-p{grid-column:1;grid-row:2;border-right:1px solid var(--line);padding:0 28px 24px}
+  .pane-q{grid-column:2;grid-row:2;padding:20px 28px 28px}
+  .divider{display:none}
+  .sfoot{grid-column:1/-1;grid-row:3;justify-content:center}
+  .sbar{padding-left:28px;padding-right:28px}
+  .sfoot .mid{flex:0 1 460px}
+  .solve.nop{grid-template-columns:minmax(0,1fr)}
+  .solve.nop .pane-q{grid-column:1;padding:24px max(24px,calc((100% - 760px)/2)) 32px}
+  #card{left:50%;right:auto;width:min(680px,calc(100vw - 48px));transform:translateX(-50%)}
+  #modal .box{max-width:420px}
+  body.hastabs #toast{bottom:32px}
+}
 </style>
 </head>
 <body>
@@ -389,7 +421,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <div id="toast" hidden></div>
 <script>
 'use strict';
-const APP_VERSION='v2026.12.04b';
+const APP_VERSION='v2026.12.07a';
 const K={settings:'toeicrd_settings',state:'toeicrd_state',history:'toeicrd_history',review:'toeicrd_review',vocab:'toeicrd_vocab'};
 const DEF_SET={fs:'m',theme:'auto',showTimer:true,practiceTimer:false,practiceDict:true,autoExplain:true,split:0.5};
 const L4=['A','B','C','D'];
@@ -895,6 +927,7 @@ function setHeader(title,canBack,gear){
 }
 function setTabs(show,active){
   const t=$('#tabs');t.classList.toggle('off',!show);
+  document.body.classList.toggle('hastabs',!!show);
   t.innerHTML=TABS.map(x=>'<button data-act="navtab" data-tab="'+x[0]+'" class="'+(x[0]===active?'on':'')+'"'+(x[0]===active?' aria-current="page"':'')+'>'+ic(x[2])+'<span>'+x[1]+'</span></button>').join('');
 }
 function render(){
@@ -1612,6 +1645,31 @@ document.addEventListener('touchend',e=>{
 },{passive:false});
 document.addEventListener('dblclick',e=>{if(e.target.closest&&e.target.closest('input,textarea,select'))return;e.preventDefault();},{passive:false});
 document.addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});
+
+/* ---------- keyboard (900px以上だけ) ---------- */
+document.addEventListener('keydown',e=>{
+  if(e.defaultPrevented||e.repeat||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(window.innerWidth<900)return;
+  const ae=document.activeElement;
+  if(ae&&(/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName)||ae.isContentEditable))return;
+  if(!$('#modal').hidden)return;
+  const v=cur();if(!SOLVE[v.name])return;
+  const k=e.key;const L=/^[1-4]$/.test(k)?L4[+k-1]:/^[a-dA-D]$/.test(k)?k.toUpperCase():null;
+  if(L){
+    if(document.querySelector('.choice[data-act="choose"]')){
+      const ch=document.querySelector('.choice[data-l="'+L+'"]');
+      if(ch){e.preventDefault();ch.click();}
+    }
+    return;
+  }
+  if(k==='Enter'){
+    if(ae&&ae.matches&&ae.matches('button,a,[role="button"]'))return;
+    const mid=document.querySelector('.sfoot .mid');if(!mid)return;
+    const act=mid.dataset.act;
+    if(!mid.disabled&&(act==='check'||act==='next'||act==='end-practice')){e.preventDefault();mid.click();}
+    else if(act==='sheet'||act==='back'){const nx=document.querySelector('.sfoot [data-act="next"]:not([disabled])');if(nx){e.preventDefault();nx.click();}}
+  }
+});
 
 /* ---------- boot ---------- */
 applyTheme();
