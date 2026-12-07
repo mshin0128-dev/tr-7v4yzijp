@@ -176,6 +176,9 @@ body.appbar #hGear[aria-pressed="true"]{color:var(--accent);background:var(--acc
 .blank{display:inline;color:var(--sub);font-weight:700;white-space:nowrap;border-radius:4px;padding:0 2px}
 .blank.on{color:var(--accent);background:var(--accent-soft)}
 .pos{display:inline-block;font-weight:800;color:var(--accent);font-size:.86em;padding:0 2px}
+/* v2026.12.08b: 復習で前回正解した空欄・文挿入を埋めて表示 */
+.fillin{border-bottom:2px dotted var(--accent);background:var(--accent-soft);border-radius:4px;padding:0 3px;color:var(--text);font-weight:600}
+.fillnote{font-size:.76rem;color:var(--sub);margin:4px 2px 0}
 mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 .w{border-radius:4px}
 .dict .w{cursor:pointer}
@@ -413,6 +416,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
   #card{left:50%;right:auto;width:min(680px,calc(100vw - 48px));transform:translateX(-50%)}
   #modal .box{max-width:420px}
   body.hastabs #toast{bottom:32px}
+  .vdate{margin-top:18px}
 }
 </style>
 </head>
@@ -429,7 +433,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <div id="toast" hidden></div>
 <script>
 'use strict';
-const APP_VERSION='v2026.12.08a';
+const APP_VERSION='v2026.12.08b';
 const K={settings:'toeicrd_settings',state:'toeicrd_state',history:'toeicrd_history',review:'toeicrd_review',vocab:'toeicrd_vocab'};
 const DEF_SET={fs:'m',theme:'auto',showTimer:true,practiceTimer:false,practiceDict:true,autoExplain:true,split:0.5};
 const L4=['A','B','C','D'];
@@ -492,6 +496,16 @@ function jw(str){
 }
 function fmtTime(ms){ms=Math.max(0,Math.round(ms/1000));const m=Math.floor(ms/60),s=ms%60;return m+':'+String(s).padStart(2,'0');}
 function fmtDate(iso){const d=new Date(iso);if(isNaN(d))return '';return (d.getMonth()+1)+'/'+d.getDate()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0');}
+/* 端末のタイムゾーンに関係なく日本時間（UTC+9固定）で読む */
+const JST_WD='日月火水木金土';
+function jstParts(iso){
+  const t=Date.parse(iso);if(isNaN(t))return null;
+  const d=new Date(t+9*3600000);
+  const y=d.getUTCFullYear(),mo=d.getUTCMonth()+1,da=d.getUTCDate(),wd=d.getUTCDay();
+  return {ymd:y+'-'+String(mo).padStart(2,'0')+'-'+String(da).padStart(2,'0'),
+    label:y+'年'+mo+'月'+da+'日（'+JST_WD[wd]+'）',
+    hm:String(d.getUTCHours()).padStart(2,'0')+':'+String(d.getUTCMinutes()).padStart(2,'0')};
+}
 function pct(a,b){return b?Math.round(a*100/b):0;}
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
 
@@ -659,12 +673,35 @@ function markify(str,start,hl){
     out+=esc(str.slice(p-start,s-start))+'<mark class="ev">'+esc(str.slice(s-start,e-start))+'</mark>';p=e;}
   return out+esc(str.slice(p-start));
 }
+/* 復習で前回正解した空欄・文挿入を埋めるための文脈。null か {q:{番号:語句}, pos:{n:文}}。
+   solve の描画中（renderPassage を呼ぶ間）だけ入る。decorate() がこれを見て、埋める問いは答えを出し、クリックできる空欄にしない */
+let FILLCTX=null;
+function buildFillCtx(S,set){
+  const q={},pos={};
+  set.keys.forEach(k=>{
+    if(!S.fill||!S.fill[k])return;
+    const o=Q[k],qq=o.q,ci=L4.indexOf(correctOf(k));if(ci<0||!Array.isArray(qq.choices))return;
+    if(o.part===6){if(qq.choices[ci]!=null)q[o.no]=qq.choices[ci];}
+    else if(o.part===7&&qq.category==='文挿入'){
+      const pm=/^\[(\d)\]$/.exec(qq.choices[ci]||'');if(!pm)return;
+      const sm=/\n["“]([^"”]+)["”]\s*$/.exec(qq.stem||'');if(sm)pos[+pm[1]]=sm[1];
+    }
+  });
+  return (Object.keys(q).length||Object.keys(pos).length)?{q:q,pos:pos}:null;
+}
 function decorate(ch,start,hl,activeQ){
   const re=/-------\((\d+)\)-------|\[(\d)\]/g;let out='',last=0,m;
   while((m=re.exec(ch))){
     out+=markify(ch.slice(last,m.index),start+last,hl);
-    if(m[1])out+='<span class="blank'+(+m[1]===activeQ?' on':'')+'" data-act="goq" data-no="'+m[1]+'">'+esc(m[0])+'</span>';
-    else out+='<span class="pos">'+esc(m[0])+'</span>';
+    if(m[1]){
+      const fv=FILLCTX&&FILLCTX.q?FILLCTX.q[m[1]]:null;
+      if(fv!=null)out+='<span class="fillin">'+esc(fv)+'</span>';
+      else out+='<span class="blank'+(+m[1]===activeQ?' on':'')+'" data-act="goq" data-no="'+m[1]+'">'+esc(m[0])+'</span>';
+    }else{
+      const posMap=FILLCTX&&FILLCTX.pos;
+      if(posMap&&Object.keys(posMap).length){const fv=posMap[m[2]];out+=fv!=null?'<span class="fillin">'+esc(fv)+'</span>':'';}
+      else out+='<span class="pos">'+esc(m[0])+'</span>';
+    }
     last=m.index+m[0].length;
   }
   return out+markify(ch.slice(last),start+last,hl);
@@ -870,7 +907,7 @@ function sessFor(v){
   return v.s;
 }
 function sessTitle(P){const L=exLabel(P.ex);return (L?L+' ':'')+(P.title||'練習');}
-function revealed(S,k){if(S.mode==='exam')return false;if(S.mode==='view')return true;return !!S.checked[k];}
+function revealed(S,k){if(S.mode==='exam')return false;if(S.mode==='view')return true;if(S.fill&&S.fill[k])return true;return !!S.checked[k];}
 function dictOn(S){if(!S)return false;if(S.mode==='exam')return false;if(S.mode==='view')return true;return !!settings.practiceDict;}
 function perQSec(ex,part){const P=exOf(ex).PARTS[part];return P&&P.count?P.guideMinutes*60/P.count:60;}
 
@@ -1072,8 +1109,22 @@ function reviewItems(f){
   return Object.keys(reviewStore).filter(k=>Q[k]&&isObj(reviewStore[k])).filter(k=>{const e=reviewStore[k];
     return f==='all'||(f==='wrong'&&e.wrong)||(f==='flag'&&e.flag)||(f==='unsure'&&e.unsure);}).sort(keyCmp);
 }
-/* Part 6・7 は文書の全問、Part 5 はその問だけ */
-function expandDocs(keys){const out=new Set();keys.forEach(k=>{const o=Q[k];if(o.part===5||o.set.keys.length<2)out.add(k);else o.set.keys.forEach(x=>out.add(x));});return [...out].sort(keyCmp);}
+/* 前回正解済み（settled）: 印が付いていない（reviewStore に無い）Part 6・7 の問いで、履歴のいちばん新しい回答が正解のもの。
+   履歴に回答が無ければ settled にしない（これまでどおり出す） */
+function settledOf(k){
+  const o=Q[k];if(!o||o.part===5||isObj(reviewStore[k]))return false;
+  let last=null,lastT=-Infinity;
+  hist().forEach(r=>{if(!r.nos.includes(k))return;const a=r.answers[k];if(!a)return;
+    const t=tms(r);const tv=t==null?-Infinity:t;if(!last||tv>=lastT){last=a;lastT=tv;}});
+  return last!=null&&isRight(k,last);
+}
+/* Part 5 はその問だけ。Part 6・7 は文書ごとに、settled でない問いだけを nos に、settled な問いは fill に入れる */
+function reviewPlan(keys){
+  const nos=new Set(),fill={},docs=new Set();
+  keys.forEach(k=>{const o=Q[k];if(o.part===5||o.set.keys.length<2)nos.add(k);else docs.add(o.set.uid);});
+  docs.forEach(uid=>{SETS[uid].keys.forEach(k=>{if(settledOf(k))fill[k]=true;else nos.add(k);});});
+  return {nos:[...nos].sort(keyCmp),fill:fill};
+}
 function sameEx(keys){const e=keys.length?Q[keys[0]].ex:null;return keys.every(k=>Q[k].ex===e)?e:null;}
 function missCounts(){const m={};hist().forEach(r=>r.nos.forEach(k=>{const a=r.answers[k];if(a&&!isRight(k,a))m[k]=(m[k]||0)+1;}));return m;}
 function clueOf(k){
@@ -1120,9 +1171,9 @@ function reviewHTML(v){
     h+=g.keys.map(k=>rqRow(k,miss,false)).join('');
     h+='<button class="btn line rbtn" data-act="redo-set" data-set="'+esc(s.uid)+'">'+ic('redo','sm')+'この文書を解き直す</button></div>';
   });
-  if(items.length){const ex=expandDocs(items);
-    h+='<button class="btn primary" style="width:100%;margin-top:10px" data-act="start-review" data-f="'+f+'">'+ic('play','sm')+ex.length+'問を解き直す</button>';
-    if(ex.length>items.length)h+='<div class="hint">'+jw('Part 6・7 は、文書のほかの問いもいっしょに出ます。')+'</div>';}
+  if(items.length){const plan=reviewPlan(items);const hasDoc=items.some(k=>Q[k].part!==5&&Q[k].set.keys.length>1);
+    h+='<button class="btn primary" style="width:100%;margin-top:10px" data-act="start-review" data-f="'+f+'">'+ic('play','sm')+plan.nos.length+'問を解き直す</button>';
+    if(hasDoc)h+='<div class="hint">'+jw('Part 6・7 は、前回正解した空欄は答えを入れて表示し、間違えた・印をつけた問いだけを出します。')+'</div>';}
   return h+'</div>';
 }
 /* 分からなかった語 */
@@ -1134,19 +1185,26 @@ function vocabPending(x){
 }
 function srcText(x){const s=x.src||{};const L=exLabel(s.ex);const k=s.ex&&s.no?s.ex+':'+s.no:null;return (L?L+' ':'')+(s.no?s.no+'番':'')+(k&&Q[k]?'（Part '+Q[k].part+'）':'');}
 function wordsHTML(v,vs){
-  let h='<div class="card"><h2>'+ic('book','sm')+'<span>分からなかった語</span></h2><div class="sub">'+jw('練習や見直しで単語を押し、カードの「分からなかった」を押した語だけが残ります。新しい順。')+'</div></div>';
+  let h='<div class="card"><h2>'+ic('book','sm')+'<span>分からなかった語</span></h2><div class="sub">'+jw('練習や見直しで単語を押し、カードの「分からなかった」を押した語だけが残ります。記録した日ごとに、新しい順で並びます。')+'</div></div>';
   if(!vs.length)return h+'<div class="card"><div class="empty">記録した語はありません</div></div>';
   h+='<div class="card">';
-  vs.forEach(x=>{const open=v.open===x.id;const pend=vocabPending(x);
-    h+='<div class="vitem"><button class="vrow" data-act="vopen" data-id="'+esc(x.id)+'" aria-expanded="'+open+'"><span class="grow"><span class="t">'+esc(x.text)+'</span><span class="sub">'+(x.kind==='phrase'?'<span class="nw">熟語</span> ・ ':(x.pos?'<span class="nw">'+esc(x.pos)+'</span> ・ ':''))+'<span class="nw">'+esc(srcText(x))+'</span></span></span><span class="chev">'+ic('right','sm')+'</span></button>';
-    if(open){h+='<div class="vdet">';
-      if(x.ipa)h+='<div class="sub">'+esc(x.ipa)+'</div>';
-      if(pend)h+='<div class="sub">'+jw('訳は、この問いを答え合わせしたあとに出ます。')+'</div>';
-      else{if(x.ctx)h+='<div class="ctx">'+jw(x.ctx)+'</div>';if(x.ja&&x.ja!==x.ctx)h+='<div class="sub">'+jw(x.ja)+'</div>';}
-      if(x.tangoNo)h+='<div class="sub">単語帳 No.'+esc(x.tangoNo)+'</div>';
-      h+='<div class="sub">出典: <span class="nw">'+esc(srcText(x))+'</span></div>';
-      h+='<div class="btns"><button class="btn ghost" data-act="vsrc" data-id="'+esc(x.id)+'">問題を見直す</button><button class="btn line" data-act="vdone" data-id="'+esc(x.id)+'">'+ic('check','sm')+'覚えた</button></div></div>';}
-    h+='</div>';});
+  const groups=[];const gi={};
+  vs.forEach(x=>{const jp=jstParts(x.at);const gk=jp?jp.ymd:'';
+    if(!(gk in gi)){gi[gk]=groups.length;groups.push({ymd:gk,label:jp?jp.label:'日付なし（以前の記録）',items:[]});}
+    groups[gi[gk]].items.push(x);});
+  groups.forEach(g=>{
+    h+='<div class="parthd vdate" data-ymd="'+esc(g.ymd)+'">'+esc(g.label)+' ・ '+g.items.length+'語</div>';
+    g.items.forEach(x=>{const open=v.open===x.id;const pend=vocabPending(x);const jp=jstParts(x.at);
+      h+='<div class="vitem"><button class="vrow" data-act="vopen" data-id="'+esc(x.id)+'" aria-expanded="'+open+'"><span class="grow"><span class="t">'+esc(x.text)+'</span><span class="sub">'+(x.kind==='phrase'?'<span class="nw">熟語</span> ・ ':(x.pos?'<span class="nw">'+esc(x.pos)+'</span> ・ ':''))+'<span class="nw">'+esc(srcText(x))+'</span>'+(jp?' ・ <span class="nw">'+esc(jp.hm)+'</span>':'')+'</span></span><span class="chev">'+ic('right','sm')+'</span></button>';
+      if(open){h+='<div class="vdet">';
+        if(x.ipa)h+='<div class="sub">'+esc(x.ipa)+'</div>';
+        if(pend)h+='<div class="sub">'+jw('訳は、この問いを答え合わせしたあとに出ます。')+'</div>';
+        else{if(x.ctx)h+='<div class="ctx">'+jw(x.ctx)+'</div>';if(x.ja&&x.ja!==x.ctx)h+='<div class="sub">'+jw(x.ja)+'</div>';}
+        if(x.tangoNo)h+='<div class="sub">単語帳 No.'+esc(x.tangoNo)+'</div>';
+        h+='<div class="sub">出典: <span class="nw">'+esc(srcText(x))+'</span></div>';
+        if(jp)h+='<div class="sub">'+jw('記録した日: '+jp.label+jp.hm)+'</div>';
+        h+='<div class="btns"><button class="btn ghost" data-act="vsrc" data-id="'+esc(x.id)+'">問題を見直す</button><button class="btn line" data-act="vdone" data-id="'+esc(x.id)+'">'+ic('check','sm')+'覚えた</button></div></div>';}
+      h+='</div>';});});
   return h+'</div>';
 }
 
@@ -1335,11 +1393,14 @@ function renderSolveScreen(v){
   const jaBtn=jaOK?'<button class="jabtn" data-act="ja" aria-expanded="'+jaOn+'">'+ic('book','sm')+'<span class="t">日本語訳</span>'+(jaOn?'<span class="st">表示中</span>':'')+'<span class="chev">'+ic('right','sm')+'</span></button>':'';
   let ph='';
   if(hasP){
-    ph+=jaBtn+'<div class="dirs">'+esc(set.directions||'')+'</div>';
+    const fillNote=S.fill&&set.keys.some(k=>S.fill[k])?'<div class="fillnote">'+jw('点線の部分は、前回正解した答えを入れています。')+'</div>':'';
+    ph+=jaBtn+fillNote+'<div class="dirs">'+esc(set.directions||'')+'</div>';
     if(jaOn&&nz(set.directionsJa))ph+=jaDiv(set.directionsJa);
     if(set.passages.length>1){const evP=new Set(rev?(q.evidence||[]).map(e=>e.passage):[]);
       ph+='<div class="dtabs">'+set.passages.map((p,i)=>'<button data-act="doctab" data-i="'+i+'" class="'+(i===tabI?'on':'')+(evP.has(i)?' ev':'')+'"><b>文書'+(i+1)+'</b><small>'+esc(p.title||p.kind)+'</small></button>').join('')+'</div>';}
+    FILLCTX=S.fill?buildFillCtx(S,set):null;
     ph+=renderPassage(set,tabI,hl,o.part===6?no:null,jaOn);
+    FILLCTX=null;
   }
   /* question */
   let qh=hasP?'':jaBtn;
@@ -1499,6 +1560,7 @@ async function startPractice(o){
     saveSettings();
   }
   newPractice(ex,o.scope,nos,o.title);
+  if(o.fill&&Object.keys(o.fill).length){state.practice.fill=o.fill;saveState();}
   stack=o.scope==='review'?[{name:rootName()},{name:'practice'}]:[{name:'practice-tab'},{name:'range',ex:ex},{name:'practice'}];
   render();
 }
@@ -1572,8 +1634,8 @@ document.addEventListener('click',async e=>{
     case 'rkind':replace({name:'review',k:a.dataset.k==='words'?'words':'questions',f:v.f,s:v.s});break;
     case 'rfilter':rerenderKeep({name:'review',k:'questions',f:a.dataset.f,s:v.s});break;
     case 'rsort':rerenderKeep({name:'review',k:'questions',f:v.f,s:a.dataset.v});break;
-    case 'start-review':{const ns=expandDocs(reviewItems(a.dataset.f||'all'));if(ns.length)startPractice({scope:'review',nos:ns,ex:sameEx(ns),title:'復習'});break;}
-    case 'redo-set':{const s=SETS[a.dataset.set];if(s)startPractice({scope:'review',nos:s.keys.slice(),ex:s.ex,title:'復習'});break;}
+    case 'start-review':{const p=reviewPlan(reviewItems(a.dataset.f||'all'));if(p.nos.length)startPractice({scope:'review',nos:p.nos,ex:sameEx(p.nos),title:'復習',fill:p.fill});break;}
+    case 'redo-set':{const s=SETS[a.dataset.set];if(s){const p=reviewPlan(s.keys.slice());if(p.nos.length)startPractice({scope:'review',nos:p.nos,ex:s.ex,title:'復習',fill:p.fill});}break;}
     case 'vopen':rerenderKeep(Object.assign({},v,{open:v.open===a.dataset.id?null:a.dataset.id}));break;
     case 'vsrc':{const x=vocab[a.dataset.id];if(x)openSource(x);break;}
     case 'vdone':{if(vocab[a.dataset.id]){delete vocab[a.dataset.id];saveVocab();toast('一覧から外しました');}rerenderKeep(Object.assign({},v,{open:null}));break;}
@@ -1602,7 +1664,8 @@ document.addEventListener('click',async e=>{
       saveState();
       v.focusEv=true;v.scrollExp=true;closeCard();render();break;}
     case 'ja':{if(!S)return;const k=S.nos[S.cur];if(!jaAllowed(S,k))return;const m=jaOpenSet(S);const id=Q[k].set.uid;
-      if(m.has(id))m.delete(id);else m.add(id);closeCard();render();break;}
+      if(m.has(id))m.delete(id);else m.add(id);closeCard();render();
+      const sel=window.getSelection&&window.getSelection();if(sel)sel.removeAllRanges();break;}
     case 'smode':rerenderKeep({name:'stats',m:a.dataset.m==='practice'?'practice':'exam'});break;
     case 'show-exp':{if(!S)return;S.exp=S.exp||{};S.exp[S.nos[S.cur]]=true;saveState();render();break;}
     case 'prev':if(S)moveTo(S,S.cur-1,v);break;
@@ -1720,11 +1783,26 @@ function ask(msg,okLabel,danger,notes){
 let toastT=null;
 function toast(s){const t=$('#toast');t.textContent=s;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true;},2200);}
 
-/* ---------- double-tap zoom guard ---------- */
-let lastTouchEnd=0;
+/* ---------- double-tap zoom guard ----------
+   スクロール・ドラッグで終わった touchend は数えない。「動いていない・押していた時間が短い」タップだけを数え、
+   直前のタップと近い時刻・近い座標のときだけ preventDefault する（ほんとうのダブルタップだけを防ぐ） */
+let touchStart=null,lastTap=null;
+document.addEventListener('touchstart',e=>{
+  if(e.touches.length!==1){touchStart=null;return;}
+  const t=e.touches[0];touchStart={x:t.clientX,y:t.clientY,t:Date.now(),moved:false};
+},{passive:true});
+document.addEventListener('touchmove',e=>{
+  if(!touchStart||!e.touches.length)return;const t=e.touches[0];
+  if(Math.hypot(t.clientX-touchStart.x,t.clientY-touchStart.y)>10)touchStart.moved=true;
+},{passive:true});
+document.addEventListener('touchcancel',()=>{touchStart=null;});
 document.addEventListener('touchend',e=>{
-  if(e.target.closest&&e.target.closest('input,textarea,select,[contenteditable="true"]'))return;
-  const now=Date.now();if(now-lastTouchEnd<=300)e.preventDefault();lastTouchEnd=now;
+  if(e.target.closest&&e.target.closest('input,textarea,select,[contenteditable="true"]')){touchStart=null;return;}
+  const ts=touchStart;touchStart=null;
+  if(!ts||ts.moved||Date.now()-ts.t>=500)return;
+  const now=Date.now();
+  if(lastTap&&now-lastTap.t<=300&&Math.hypot(ts.x-lastTap.x,ts.y-lastTap.y)<=40)e.preventDefault();
+  lastTap={x:ts.x,y:ts.y,t:now};
 },{passive:false});
 document.addEventListener('dblclick',e=>{if(e.target.closest&&e.target.closest('input,textarea,select'))return;e.preventDefault();},{passive:false});
 document.addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});
