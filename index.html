@@ -374,6 +374,20 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 .nm .k{color:var(--sub);font-size:.8rem;font-weight:600}
 .lapnote{font-size:.84rem;color:var(--accent);font-weight:700;margin-top:10px}
 @media (prefers-reduced-motion: reduce){.prow:not(.done):active{transform:none}}
+/* v2026.12.08a: ①回をえらぶ・②範囲をえらぶ */
+.homehint{margin:0 0 12px}
+.xlist{display:flex;flex-direction:column;gap:10px}
+.xcard{display:flex;align-items:center;gap:12px;width:100%;min-height:72px;padding:14px 16px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-card);text-align:left;min-width:0}
+.xcard .grow{display:flex;flex-direction:column;min-width:0}
+.xcard .t{font-size:1.15rem;font-weight:800}
+.xcard .chev{color:var(--sub)}
+.xcard:active{transform:scale(.98)}
+@media (prefers-reduced-motion: reduce){.xcard:active{transform:none}}
+.rcount{font-variant-numeric:tabular-nums;color:var(--sub);font-size:.86rem}
+.rcount b{color:var(--text);font-size:1.05rem}
+.rback{display:flex;justify-content:center;margin-top:8px}
+.rback .btn{min-width:160px;border-radius:999px}
+.prow[data-part="all"]{border-color:var(--accent)}
 /* v2026.12.07a: 900px以上の横長レイアウト（900px未満の見た目・動きは変えない） */
 @media (min-width:900px){
   #tabs{top:calc(var(--hdr) + var(--st));left:0;right:auto;bottom:0;width:96px;max-width:none;margin:0;flex-direction:column;justify-content:flex-start;gap:6px;padding:12px 8px;border-radius:0;border:0;border-right:1px solid var(--line);box-shadow:none;background:var(--surface)}
@@ -381,15 +395,9 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
   body.hastabs #main{left:96px}
   .scroll{padding-top:24px;padding-bottom:40px}
   .scroll.notab{padding-bottom:40px}
-  body[data-screen="practice-tab"] .scroll,body[data-screen="stats"] .scroll{padding-left:max(24px,calc((100% - 1120px)/2));padding-right:max(24px,calc((100% - 1120px)/2))}
-  body[data-screen="exam-tab"] .scroll,body[data-screen="review"] .scroll,body[data-screen="result"] .scroll,body[data-screen="sheet"] .scroll,body[data-screen="settings"] .scroll{padding-left:max(24px,calc((100% - 820px)/2));padding-right:max(24px,calc((100% - 820px)/2))}
-  body[data-screen="practice-tab"] .scroll{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;align-content:start;align-items:start}
-  body[data-screen="practice-tab"] .scroll>:nth-child(1){grid-column:1/-1}
-  body[data-screen="practice-tab"] .scroll>:nth-child(2){grid-column:1;grid-row:2}
-  body[data-screen="practice-tab"] .scroll>:nth-child(3){grid-column:2;grid-row:2/span 3}
-  body[data-screen="practice-tab"] .scroll>:nth-child(4){grid-column:1;grid-row:3}
-  body[data-screen="practice-tab"] .scroll>:nth-child(5){grid-column:1;grid-row:4}
-  body[data-screen="practice-tab"] .scroll>:nth-child(6){grid-column:1/-1}
+  body[data-screen="stats"] .scroll{padding-left:max(24px,calc((100% - 1120px)/2));padding-right:max(24px,calc((100% - 1120px)/2))}
+  body[data-screen="exam-tab"] .scroll,body[data-screen="review"] .scroll,body[data-screen="result"] .scroll,body[data-screen="sheet"] .scroll,body[data-screen="settings"] .scroll,body[data-screen="practice-tab"] .scroll,body[data-screen="range"] .scroll{padding-left:max(24px,calc((100% - 820px)/2));padding-right:max(24px,calc((100% - 820px)/2))}
+  body[data-screen="practice-tab"] .xlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   body[data-screen="stats"] .pcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   body[data-screen="sheet"] .grid{grid-template-columns:repeat(10,minmax(0,1fr))}
   .solve{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;max-width:1480px;margin:0 auto;left:0;right:0;background:var(--bg)}
@@ -411,7 +419,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <body>
 <header id="hdr">
   <button class="hbtn" id="hBack" data-act="back" aria-label="戻る"></button>
-  <div id="hText"><h1 id="hTitle">TOEIC リーディング</h1><p id="hSub">TOEIC · 100 QUESTIONS</p></div>
+  <div id="hText"><h1 id="hTitle">TOEIC 読解</h1><p id="hSub">TOEIC · 100 QUESTIONS</p></div>
   <button class="hbtn" id="hGear" data-act="settings" aria-label="設定"></button>
 </header>
 <main id="main"><div id="boot">読み込み中…</div></main>
@@ -421,7 +429,7 @@ mark.ev{background:var(--mark);color:var(--mark-ink);border-radius:0;padding:0}
 <div id="toast" hidden></div>
 <script>
 'use strict';
-const APP_VERSION='v2026.12.07a';
+const APP_VERSION='v2026.12.08a';
 const K={settings:'toeicrd_settings',state:'toeicrd_state',history:'toeicrd_history',review:'toeicrd_review',vocab:'toeicrd_vocab'};
 const DEF_SET={fs:'m',theme:'auto',showTimer:true,practiceTimer:false,practiceDict:true,autoExplain:true,split:0.5};
 const L4=['A','B','C','D'];
@@ -568,7 +576,7 @@ function migrate(){
     saveState();
   }
   /* 進行中の練習に part と lap が無ければ補う */
-  if(state.practice&&state.practice.part==null&&state.practice.scope!=='review'&&SCOPE_TITLE[state.practice.scope]){
+  if(state.practice&&state.practice.part==null&&state.practice.scope!=='review'&&state.practice.scope!=='all'&&SCOPE_TITLE[state.practice.scope]){
     const P=state.practice;P.part=scopePart(P.scope);P.lap=lapGet(P.ex||DEF_EX,P.part).length;saveState();}
   /* v2026.12.03d: 進行中の練習の答え合わせ済みも周に入れる（最初の移行では履歴のあと。laps が既にある起動でも毎回）。
      lapRecord は対象外・記録済みを無視するので、何度起動しても数字は同じ */
@@ -596,8 +604,11 @@ function lapRecord(ex,p,key,right,sid){const a=lapArr(ex,p),L=a[a.length-1],T=la
 function absorbPractice(P){
   if(!P||P.scope==='review'||P.noAbsorb||!Array.isArray(P.nos)||!isObj(P.checked))return 0;let n=0;
   /* 今の周が、この練習を始めたときの周のときだけ流す。周が進んでいたら（この練習の途中で周が埋まった）流さない */
-  const ex=P.ex||DEF_EX;if(P.part&&P.lap!=null&&lapGet(ex,P.part).length!==P.lap)return 0;
-  P.nos.forEach(k=>{if(!P.checked[k]||!Q[k])return;if(lapRecord(Q[k].ex,Q[k].part,k,isRight(k,(P.answers||{})[k]),P.id))n++;});
+  const ex=P.ex||DEF_EX;
+  if(P.scope!=='all'&&P.part&&P.lap!=null&&lapGet(ex,P.part).length!==P.lap)return 0;
+  P.nos.forEach(k=>{if(!P.checked[k]||!Q[k])return;
+    if(P.scope==='all'&&P.laps&&P.laps[Q[k].part]!=null&&lapGet(ex,Q[k].part).length!==P.laps[Q[k].part])return;
+    if(lapRecord(Q[k].ex,Q[k].part,k,isRight(k,(P.answers||{})[k]),P.id))n++;});
   return n;}
 function lapComplete(ex,p){const a=lapGet(ex,p),s=lapStat(ex,p,a.length-1);return s.done&&s.ok===s.total;}
 function lapRemaining(ex,p){const a=lapGet(ex,p),L=a[a.length-1];return lapTarget(ex,p,L).filter(k=>L.r[k]==null);}
@@ -787,9 +798,9 @@ if(mq&&mq.addEventListener)mq.addEventListener('change',applyTheme);
 /* ---------- navigation ---------- */
 /* 下のタブは 練習 / 本番 / 復習 / 成績。ホームと設定タブは置かない（設定はヘッダーの歯車だけ） */
 let stack=[{name:'practice-tab'}];
-const TABS=[['practice','練習','pen'],['exam','本番','clock'],['review','復習','redo'],['stats','成績','chart']];
-const TAB_ROOT={practice:'practice-tab',exam:'exam-tab',review:'review',stats:'stats'};
-const ROOT_TAB={'practice-tab':'practice','exam-tab':'exam',review:'review',stats:'stats'};
+const TABS=[['practice','練習','pen'],['review','復習','redo'],['stats','成績','chart']];
+const TAB_ROOT={practice:'practice-tab',review:'review',stats:'stats'};
+const ROOT_TAB={'practice-tab':'practice',review:'review',stats:'stats'};
 const cur=()=>stack[stack.length-1];
 function go(v){closeCard();stack.push(v);render();}
 function replace(v){closeCard();stack[stack.length-1]=v;render();}
@@ -845,10 +856,12 @@ function docKeys(S,k){const set=Q[k].set;return S.nos.filter(n=>Q[n].set===set);
 /* 文書ごとの採点: 練習で、同じ文書の問いが2つ以上セッションに入っているとき */
 function docMode(S,k){return !!S&&S.mode==='practice'&&docKeys(S,k).length>1;}
 function newPractice(ex,scope,nos,title){
-  /* 練習（復習以外）は part（5/6/7）と lap（開始時の周の番号。1始まり）を持つ */
-  const part=scope==='review'?null:scopePart(scope);
+  /* 練習（復習・全部以外）は part（5/6/7）と lap（開始時の周の番号。1始まり）を持つ */
+  const part=(scope==='review'||scope==='all')?null:scopePart(scope);
   state.practice={mode:'practice',ex:ex||null,id:uid(),scope:scope,title:title||SCOPE_TITLE[scope]||'練習',nos:nos,cur:0,answers:{},checked:{},unsure:{},tabs:{},timers:{},exp:{},startedAt:new Date().toISOString()};
   if(part){state.practice.part=part;state.practice.lap=lapGet(ex||DEF_EX,part).length;}
+  /* 全部: パートごとの開始時の周を覚えておき、周が進んだ分は absorbPractice で流さない */
+  if(scope==='all'){state.practice.laps={};[5,6,7].forEach(p=>{if(exOf(ex||DEF_EX).PARTS[p])state.practice.laps[p]=lapGet(ex||DEF_EX,p).length;});}
   saveState();
 }
 function sessFor(v){
@@ -919,7 +932,7 @@ function setHeader(title,canBack,gear){
     b.classList.remove('gone');b.classList.toggle('off',!canBack);$('#hdr').classList.remove('withback');
     g.classList.toggle('off',!gear);g.removeAttribute('aria-pressed');
   }else{
-    $('#hTitle').textContent='TOEIC リーディング';
+    $('#hTitle').textContent='TOEIC 読解';
     b.classList.remove('off');b.classList.toggle('gone',!canBack||onSet);
     $('#hdr').classList.toggle('withback',canBack&&!onSet);
     g.classList.remove('off');g.setAttribute('aria-pressed',onSet?'true':'false');
@@ -937,7 +950,7 @@ function render(){
   let title='',html='',tabsOn=true;
   switch(v.name){
     case 'practice-tab':title='練習';html=practiceHTML();break;
-    case 'exam-tab':title='本番';html=examTabHTML();break;
+    case 'range':{if(!EXB[v.ex]){stack=[{name:'practice-tab'}];render();return;}title=exLabel(v.ex);html=rangeHTML(v.ex);tabsOn=false;break;}
     case 'review':title='復習';html=reviewHTML(v);break;
     case 'stats':title='成績';html=statsHTML(v);break;
     case 'settings':title='設定';html=settingsHTML();tabsOn=false;break;
@@ -982,32 +995,57 @@ function examChips(act,sel){
 }
 
 /* ---------- 練習タブ ---------- */
-/* 続きから: パート別の行（選択中の模試の今の周）。途中の練習があるパートは「途中」で再開、完了は薄く・タップ無効 */
+/* ①ホーム: その模試の Part 5・6・7 を今の周で合計した進み（N / M 問） */
+function examProgress(ex){
+  const X=exOf(ex);const t={total:0,ans:0};
+  [5,6,7].forEach(p=>{if(!X.PARTS[p])return;const s=lapCur(ex,p);t.total+=s.total;t.ans+=s.ans;});
+  return t;
+}
+function practiceHTML(){
+  let h='<div class="sub homehint">回をえらんでください</div>';
+  h+='<div class="xlist">'+EXAMS.map(X=>{const pr=examProgress(X.id);
+    return '<button class="xcard" data-act="pick-exam" data-exam="'+esc(X.id)+'"><span class="grow"><span class="t">'+esc(X.label)+'</span><span class="sub">'+pr.ans+' / '+pr.total+' 問</span></span><span class="chev">'+ic('right')+'</span></button>';
+  }).join('')+'</div>';
+  /* 復習の途中セッションがあるときだけ、続きからの1行を出す */
+  if(state.practice&&state.practice.scope==='review'){const P=state.practice;
+    h+='<div class="card"><button class="listbtn" style="margin:0" data-act="resume-practice"><span class="grow"><span class="t">'+esc(sessTitle(P))+'</span><span class="sub">答え合わせ済み '+Object.keys(P.checked).length+' / '+P.nos.length+'</span></span><span class="chev">'+ic('right')+'</span></button></div>';}
+  h+='<div class="sub" style="text-align:center">'+APP_VERSION+'</div>';
+  return h;
+}
+
+/* ---------- ②範囲をえらぶ ---------- */
+/* パート行: 選択中の模試の今の周。途中の練習があれば「途中」で再開、完了は薄く・タップ無効 */
 function prowHTML(ex,p){
   const s=lapCur(ex,p);const done=lapComplete(ex,p);const P=state.practice;
-  const mid=!done&&!!P&&P.scope!=='review'&&(P.ex||DEF_EX)===ex&&(P.part||scopePart(P.scope))===p;
+  const mid=!done&&!!P&&P.scope!=='review'&&P.scope!=='all'&&(P.ex||DEF_EX)===ex&&(P.part||scopePart(P.scope))===p;
   const kd=partKind(ex,p);
   return '<button class="prow'+(done?' done':'')+'" data-part="'+p+'" data-act="'+(mid?'resume-practice':'start-part')+'"'+(done?' aria-disabled="true"':'')+'>'
     +'<span class="grow"><span class="lap-top"><span class="nm"><b>Part '+p+'</b>'+(kd?'<span class="k">'+esc(kd)+'</span>':'')+'</span>'
-    +'<span class="nm">'+(mid?'<span class="pill acc">途中</span>':'')+(done?'<span class="pill ok">完了</span>':'')+'<b>'+s.lap+'周目</b></span></span>'
-    +'<span class="lap-top">'+lapNums(s)+'</span>'+lbarHTML(s,true)+'</span><span class="chev">'+ic('right')+'</span></button>';
+    +'<span class="nm">'+(mid?'<span class="pill acc">途中</span>':'')+(done?'<span class="pill ok">完了</span>':'')+(s.lap>1?'<b>'+s.lap+'周目</b>':'')+'</span></span>'
+    +'<span class="lap-top"><span class="rcount"><b>'+s.ans+'</b> / '+s.total+'</span></span>'+lbarHTML(s,true)+'</span><span class="chev">'+ic('right')+'</span></button>';
 }
-function practiceHTML(){
-  let h='';const ex=curExam();
-  h+='<div class="card"><h2>'+ic('book','sm')+'<span>模試</span></h2>'+examChips('pexam',ex)+'</div>';
-  h+='<div class="card"><h2>'+ic('play','sm')+'<span>続きから</span></h2>';
-  /* 復習の途中セッションがあるときだけ、今までの1行を先頭に残す。選んでいない模試の途中はここには出さない（Part行の「途中」で出す） */
-  if(state.practice&&state.practice.scope==='review'){const P=state.practice;h+='<button class="listbtn" style="margin:0 0 8px" data-act="resume-practice"><span class="grow"><span class="t">'+esc(sessTitle(P))+'</span><span class="sub">答え合わせ済み '+Object.keys(P.checked).length+' / '+P.nos.length+'</span></span><span class="chev">'+ic('right')+'</span></button>';}
-  h+=[5,6,7].filter(p=>exOf(ex).PARTS[p]).map(p=>prowHTML(ex,p)).join('')+'</div>';
-  h+='<div class="card"><h2>'+ic('doc','sm')+'<span>問題数</span></h2>';
-  [5,6,7].forEach((p,pi)=>{const scope='p'+p;const cc=curCount(ex,scope);const doc=scope!=='p5';const u=doc?'文書':'問';
-    h+='<div class="sub" style="margin-top:'+(pi?'14px':'0')+'">Part '+p+'（'+u+'）</div><div class="filt">'+countOpts(scope).map(n=>'<button data-act="pcount" data-scope="'+scope+'" data-n="'+n+'" class="'+(n===cc?'on':'')+'"'+(n===cc?' aria-pressed="true"':' aria-pressed="false"')+'>'+(n==='all'?'残り全部':n+u)+'</button>').join('')+'</div>';});
+/* 「全部」行: Part 5・6・7 の今の周を合計した状態 */
+function allCur(ex){
+  const X=exOf(ex);const t={total:0,ans:0,ok:0};
+  [5,6,7].forEach(p=>{if(!X.PARTS[p])return;const s=lapCur(ex,p);t.total+=s.total;t.ans+=s.ans;t.ok+=s.ok;});
+  return t;
+}
+function allComplete(ex){return [5,6,7].every(p=>!exOf(ex).PARTS[p]||lapComplete(ex,p));}
+function allRowHTML(ex){
+  const s=allCur(ex);const done=allComplete(ex);
+  const resuming=!!state.practice&&state.practice.scope==='all'&&(state.practice.ex||DEF_EX)===ex;
+  const act=resuming?'resume-practice':'start-all';
+  return '<button class="prow'+(done?' done':'')+'" data-part="all" data-act="'+act+'"'+(done?' aria-disabled="true"':'')+'>'
+    +'<span class="grow"><span class="lap-top"><span class="nm"><b>全部</b><span class="k">Part 5 → 6 → 7</span></span>'
+    +'<span class="nm">'+(resuming&&!done?'<span class="pill acc">途中</span>':'')+(done?'<span class="pill ok">完了</span>':'')+'</span></span>'
+    +'<span class="lap-top"><span class="rcount"><b>'+s.ans+'</b> / '+s.total+'</span></span>'+lbarHTML(s,true)+'</span><span class="chev">'+ic('right')+'</span></button>';
+}
+function rangeHTML(ex){
+  let h='<div class="card">';
+  h+=allRowHTML(ex);
+  h+=[5,6,7].filter(p=>exOf(ex).PARTS[p]).map(p=>prowHTML(ex,p)).join('');
   h+='</div>';
-  const on=!!settings.practiceTimer;
-  h+='<div class="card"><h2>'+ic('clock','sm')+'<span>制限時間</span></h2><div class="seg">'+[['0','なし',!on],['1','あり',on]].map(o=>'<button data-act="ptimer" data-on="'+o[0]+'" class="'+(o[2]?'on':'')+'" aria-pressed="'+o[2]+'">'+o[1]+'</button>').join('')+'</div>';
-  if(on)h+='<div class="sub" style="margin-top:8px"><span class="nw">Part 5 約'+Math.round(perQSec(ex,5))+'秒</span>・<span class="nw">Part 6 約'+Math.round(perQSec(ex,6))+'秒</span>・<span class="nw">Part 7 約'+Math.round(perQSec(ex,7))+'秒／問</span></div>';
-  h+='</div>';
-  h+='<div class="sub" style="text-align:center">'+APP_VERSION+'</div>';
+  h+='<div class="rback"><button class="btn ghost" data-act="back">戻る</button></div>';
   return h;
 }
 
@@ -1121,8 +1159,10 @@ function statsHTML(v){
   const none=!H.length&&!anyLapProgress();
   if(none)h+='<div class="card"><div class="empty">'+jw('まだ結果がありません。本番モードか練習で答え合わせをすると、ここに記録されます。')+'</div></div>';
   const exams=H.filter(r=>r.mode==='exam');
-  /* Part 別: 「本番のみ」（初期）／「練習のみ」。切替はその場の表示だけ（設定に残さない） */
-  const mode=v&&v.m==='practice'?'practice':'exam';const R=mode==='exam'?exams:H.filter(r=>r.mode==='practice');
+  /* Part 別: 「練習のみ」（初期）／「本番のみ」。切替はその場の表示だけ（設定に残さない）。本番の記録が無ければ切替自体を出さない */
+  const hasExam=exams.length>0;
+  const mode=(hasExam&&v&&v.m==='exam')?'exam':'practice';
+  const R=mode==='exam'?exams:H.filter(r=>r.mode==='practice');
   if(mode==='exam'&&!none){
     h+='<div class="card"><h2>'+ic('chart','sm')+'<span>本番モード（模試ごと）</span></h2>';
     EXAMS.forEach(X=>{const rs=exams.filter(r=>(r.ex||DEF_EX)===X.id);const best=rs.length?Math.max(...rs.map(recScore)):null;
@@ -1131,7 +1171,7 @@ function statsHTML(v){
     h+='<div class="sub" style="margin-top:10px">'+jw('正答数で表示。スコアの目安は本番の結果画面に出します（非公式）。')+'</div></div>';
   }
   h+='<div class="card"><h2><span>Part 別<span class="nw">'+(mode==='exam'?'（本番のみ）':'（練習のみ）')+'</span></span></h2>';
-  h+='<div class="filt" role="group" aria-label="集計の範囲">'+[['exam','本番のみ'],['practice','練習のみ']].map(x=>'<button data-act="smode" data-m="'+x[0]+'" class="'+(mode===x[0]?'on':'')+'" aria-pressed="'+(mode===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
+  if(hasExam)h+='<div class="filt" role="group" aria-label="集計の範囲">'+[['exam','本番のみ'],['practice','練習のみ']].map(x=>'<button data-act="smode" data-m="'+x[0]+'" class="'+(mode===x[0]?'on':'')+'" aria-pressed="'+(mode===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
   const cnt=a=>'<span class="nw">正解 '+a[0]+' / 延べ '+a[1]+' 問</span><span class="nw">（'+pct(a[0],a[1])+'%）</span>';
   if(mode==='exam'){
     if(none){}
@@ -1180,15 +1220,21 @@ function statsHTML(v){
 
 /* ---------- result ---------- */
 /* 練習の結果（復習以外）: そのパートの全周のバー。周が終わった練習（L.by === rec.id）のときだけ1行を添える */
-function progressHTML(r){
-  if(!r||r.mode!=='practice'||r.scope==='review')return '';
-  const p=+r.part||(SCOPE_TITLE[r.scope]?scopePart(r.scope):0);const ex=r.ex||(Q[r.nos[0]]?Q[r.nos[0]].ex:DEF_EX);
-  if(!p||!EXB[ex]||!EXB[ex].PARTS[p])return '';
+function partProgressHTML(r,ex,p){
+  if(!EXB[ex]||!EXB[ex].PARTS[p])return '';
   const a=lapGet(ex,p);let fin=-1;a.forEach((L,i)=>{if(L.by&&L.by===r.id)fin=i;});
   let note='';
   if(fin>=0){const s=lapStat(ex,p,fin);const wrong=s.total-s.ok;
     note=wrong?(s.lap+'周目が終わりました。'+(s.lap+1)+'周目は間違えた '+wrong+'問です。'):('Part '+p+' は全問正解で完了です。');}
   return '<div class="card"><h2><span>Part '+p+' の進み</span></h2>'+LAP_LGD+lapsHTML(ex,p)+(note?'<div class="lapnote">'+jw(note)+'</div>':'')+'</div>';
+}
+function progressHTML(r){
+  if(!r||r.mode!=='practice'||r.scope==='review')return '';
+  const ex=r.ex||(Q[r.nos[0]]?Q[r.nos[0]].ex:DEF_EX);if(!EXB[ex])return '';
+  if(r.scope==='all')return [5,6,7].filter(p=>r.nos.some(k=>Q[k]&&Q[k].part===p)).map(p=>partProgressHTML(r,ex,p)).join('');
+  const p=+r.part||(SCOPE_TITLE[r.scope]?scopePart(r.scope):0);
+  if(!p)return '';
+  return partProgressHTML(r,ex,p);
 }
 function resultHTML(v){
   const r=hist().find(x=>x.id===v.id);if(!r)return '<div class="card"><div class="empty">記録が見つかりません</div></div>';
@@ -1253,11 +1299,13 @@ function settingsHTML(){
   h+='<div class="set"><div class="lbl">文字サイズ</div>'+seg('fs',[['s','小'],['m','中'],['l','大']])+'</div>';
   h+='<div class="set"><div class="lbl">テーマ</div>'+seg('theme',[['auto','自動'],['light','ライト'],['dark','ダーク']])+'</div>';
   h+='</div><div class="card">';
-  h+='<div class="set">'+tg('showTimer','本番の残り時間を表示',jw('0になると自動で終了します（非表示でも）'))+'</div>';
-  h+='</div><div class="card">';
   h+='<div class="set">'+tg('practiceTimer','練習の制限時間','Part ごとの目安時間 ÷ 問題数（<span class="nw">Part 5 約'+Math.round(perQSec(ex,5))+'秒</span>・<span class="nw">Part 6 約'+Math.round(perQSec(ex,6))+'秒</span>・<span class="nw">Part 7 約'+Math.round(perQSec(ex,7))+'秒／問</span>）')+'</div>';
-  h+='<div class="set">'+tg('practiceDict','練習中のタップ辞書',jw('本番モードでは解答を出すまで使えません'))+'</div>';
+  h+='<div class="set">'+tg('practiceDict','練習中のタップ辞書')+'</div>';
   h+='<div class="set">'+tg('autoExplain','練習で解説を自動で開く')+'</div>';
+  h+='</div><div class="card"><h2>'+ic('doc','sm')+'<span>1回に出す問題数</span></h2>';
+  [5,6,7].forEach((p,pi)=>{const scope='p'+p;const cc=curCount(ex,scope);const doc=scope!=='p5';const u=doc?'文書':'問';
+    h+='<div class="sub" style="margin-top:'+(pi?'14px':'0')+'">Part '+p+'（'+u+'）</div><div class="filt">'+countOpts(scope).map(n=>'<button data-act="pcount" data-scope="'+scope+'" data-n="'+n+'" class="'+(n===cc?'on':'')+'"'+(n===cc?' aria-pressed="true"':' aria-pressed="false"')+'>'+(n==='all'?'残り全部':n+u)+'</button>').join('')+'</div>';});
+  h+='<div class="sub">「全部」は、残りをすべて出します。</div>';
   h+='</div><div class="card"><div class="set"><div class="lbl">練習の周</div><div class="sub" style="margin-bottom:10px">'+jw(exLabel(ex)+'の選んだパートを1周目に戻します（履歴・復習・分からなかった語は残ります）。')+'</div>';
   h+='<div class="btns">'+[['5','Part 5'],['6','Part 6'],['7','Part 7'],['all','すべて']].map(x=>'<button class="btn ghost" data-act="reset-laps" data-part="'+x[0]+'">'+x[1]+'</button>').join('')+'</div></div>';
   h+='</div><div class="card"><div class="set"><div class="lbl">学習記録のリセット</div><div class="sub" style="margin-bottom:10px">'+jw('進行中の解答・履歴・見直し・自信なし・練習の周・分からなかった語を消します（設定は残ります）。')+'</div><button class="btn danger" style="width:100%" data-act="reset">学習記録をリセット</button></div></div>';
@@ -1413,23 +1461,46 @@ function practiceRec(P){const done=P.nos.filter(k=>P.checked[k]);if(!done.length
   return rec;}
 function finishPractice(){
   const P=state.practice;if(!P)return;
+  const review=P.scope==='review';const ex=P.ex||curExam();
   absorbPractice(P);
   const rec=practiceRec(P);if(rec){history.push(rec);saveHistory();}
   delete state.practice;saveState();
-  const root=SOLVE[rootName()]?'practice-tab':rootName();
-  if(rec){stack=[{name:root},{name:'result',id:rec.id}];render();}else{stack=[{name:root}];render();}
+  if(review){
+    const root=SOLVE[rootName()]?'practice-tab':rootName();
+    stack=rec?[{name:root},{name:'result',id:rec.id}]:[{name:root}];
+  }else{
+    stack=rec?[{name:'practice-tab'},{name:'range',ex:ex},{name:'result',id:rec.id}]:[{name:'practice-tab'},{name:'range',ex:ex}];
+  }
+  render();
 }
 function pick(o,keys){const r={};keys.forEach(k=>{if(o&&o[k]!=null)r[k]=o[k];});return r;}
 async function startPractice(o){
+  if(o.scope==='all'&&!o.title)o.title='全部 練習';
   /* 周の練習: 完了したパート、またはこの周の残りが無い範囲は始めない */
-  if(!o.nos){const ex0=curExam();if(!canStart(ex0,o.scope)){toast(lapComplete(ex0,scopePart(o.scope))?'このパートは完了しています':'この周の残りはありません');render();return;}}
+  if(!o.nos){
+    const ex0=curExam();
+    if(o.scope==='all'){
+      if(!['p5','p6','p7'].some(sc=>exOf(ex0).PARTS[scopePart(sc)]&&canStart(ex0,sc))){toast('すべて完了しています');render();return;}
+    }else if(!canStart(ex0,o.scope)){toast(lapComplete(ex0,scopePart(o.scope))?'このパートは完了しています':'この周の残りはありません');render();return;}
+  }
   if(state.practice){const ok=await ask('新しい練習を始めますか？','新しく始める',false,['<span class="nw">途中の練習</span><span class="nw">（'+esc(sessTitle(state.practice))+'）は</span><span class="nw">終わります。</span>','<span class="nw">答え合わせ済みの問題は、</span><span class="nw">成績に残ります。</span>']);if(!ok)return;
     absorbPractice(state.practice);
     const rec=practiceRec(state.practice);if(rec){history.push(rec);saveHistory();}}
   let nos=o.nos,ex=o.ex;
-  if(!nos){ex=curExam();const cnt=curCount(ex,o.scope);settings.practiceExam=ex;settings.practiceScope=o.scope;
-    if(!isObj(settings.practiceCounts))settings.practiceCounts={};settings.practiceCounts[o.scope]=cnt;saveSettings();nos=buildPracticeNos(ex,o.scope,cnt);}
-  newPractice(ex,o.scope,nos,o.title);stack=[{name:rootName()},{name:'practice'}];render();
+  if(!nos){
+    ex=curExam();settings.practiceExam=ex;
+    if(o.scope==='all'){
+      nos=['p5','p6','p7'].filter(sc=>exOf(ex).PARTS[scopePart(sc)]).flatMap(sc=>buildPracticeNos(ex,sc,'all'));
+    }else{
+      const cnt=curCount(ex,o.scope);settings.practiceScope=o.scope;
+      if(!isObj(settings.practiceCounts))settings.practiceCounts={};settings.practiceCounts[o.scope]=cnt;
+      nos=buildPracticeNos(ex,o.scope,cnt);
+    }
+    saveSettings();
+  }
+  newPractice(ex,o.scope,nos,o.title);
+  stack=o.scope==='review'?[{name:rootName()},{name:'practice'}]:[{name:'practice-tab'},{name:'range',ex:ex},{name:'practice'}];
+  render();
 }
 function openSource(x){
   const s=x.src||{};const k=s.ex&&s.no?s.ex+':'+s.no:null;
@@ -1458,7 +1529,12 @@ document.addEventListener('click',async e=>{
   switch(act){
     case 'back':
       if(v.name==='exam'){stack=[{name:'exam-tab'}];render();toast('本番モードは続きから再開できます');}
-      else if(v.name==='practice'){stack=[{name:SOLVE[rootName()]?'practice-tab':rootName()}];render();}
+      else if(v.name==='practice'){
+        const P=state.practice;
+        if(P&&P.scope!=='review')stack=[{name:'practice-tab'},{name:'range',ex:(P.ex||curExam())}];
+        else stack=[{name:SOLVE[rootName()]?'practice-tab':rootName()}];
+        render();
+      }
       else back();break;
     case 'settings':if(v.name!=='settings')go({name:'settings'});break;
     case 'navtab':tab(a.dataset.tab);break;
@@ -1467,10 +1543,17 @@ document.addEventListener('click',async e=>{
       startExam(ex);break;}
     case 'resume-exam':if(state.exam)go({name:'exam'});break;
     case 'resume-practice':if(state.practice)go({name:'practice'});break;
-    case 'start-part':{/* 続きからの行: そのパート（p5/p6/p7）を、今の問題数設定で始める。完了は開始しない */
-      const p=+a.dataset.part;if(![5,6,7].includes(p)||a.getAttribute('aria-disabled')==='true'||lapComplete(curExam(),p))return;
+    case 'pick-exam':{const id=a.dataset.exam;if(!EXB[id])return;settings.practiceExam=id;saveSettings();go({name:'range',ex:id});break;}
+    case 'start-part':{/* 範囲の行: そのパート（p5/p6/p7）を、今の問題数設定で始める。完了は開始しない */
+      const p=+a.dataset.part;if(![5,6,7].includes(p)||a.getAttribute('aria-disabled')==='true')return;
+      if(v.name==='range'&&v.ex&&v.ex!==curExam()){settings.practiceExam=v.ex;saveSettings();}
+      if(lapComplete(curExam(),p))return;
       const sc='p'+p;if(settings.practiceScope!==sc){settings.practiceScope=sc;saveSettings();}
       startPractice({scope:sc});break;}
+    case 'start-all':{/* 範囲の「全部」行: Part 5 → 6 → 7 の順に通しで始める */
+      if(a.getAttribute('aria-disabled')==='true')return;
+      if(v.name==='range'&&v.ex&&v.ex!==curExam()){settings.practiceExam=v.ex;saveSettings();}
+      startPractice({scope:'all'});break;}
     case 'pexam':if(EXB[a.dataset.exam]&&settings.practiceExam!==a.dataset.exam){settings.practiceExam=a.dataset.exam;saveSettings();}rerenderKeep();break;
     case 'eexam':if(EXB[a.dataset.exam]&&settings.examExam!==a.dataset.exam){settings.examExam=a.dataset.exam;saveSettings();}rerenderKeep();break;
     case 'pscope':break;/* パートカードは無い。設定に残る古い値を読むだけで、このボタンは画面に出さない */
@@ -1484,7 +1567,7 @@ document.addEventListener('click',async e=>{
       const what=d==='all'?'すべてのパート':'Part '+d;
       const ok=await ask(what+' を1周目からやり直しますか？','やり直す',false,['<span class="nw">'+esc(exLabel(ex))+'の'+esc(what)+'の周が</span><span class="nw">1周目に戻ります。</span>','<span class="nw">履歴・復習・</span><span class="nw">分からなかった語は残ります。</span>']);if(!ok)return;
       ps.forEach(p=>{if(exOf(ex).PARTS[p])lapArr(ex,p).splice(0,Infinity,newLap(null));});
-      {const P=state.practice;if(P&&P.scope!=='review'&&(P.ex||DEF_EX)===ex&&(d==='all'||P.part===+d))P.noAbsorb=true;}
+      {const P=state.practice;if(P&&P.scope!=='review'&&(P.ex||DEF_EX)===ex&&(d==='all'||P.part===+d||P.scope==='all'))P.noAbsorb=true;}
       saveState();toast(what+'を1周目に戻しました');render();break;}
     case 'rkind':replace({name:'review',k:a.dataset.k==='words'?'words':'questions',f:v.f,s:v.s});break;
     case 'rfilter':rerenderKeep({name:'review',k:'questions',f:a.dataset.f,s:v.s});break;
